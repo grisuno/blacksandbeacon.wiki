@@ -1,0 +1,97 @@
+# Symbols (page 3 of 3)
+Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
+
+| Symbol | Kind | File:Line | Signature |
+|--------|------|-----------|-----------|
+| `bsb_bof_t` | struct | [`include/config.h:55`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L55) | `` |
+| `bsb_c2_t` | struct | [`include/config.h:30`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L30) | `` |
+| `bsb_config_load` | function | [`include/config.h:77`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L77) | `int bsb_config_load(const char *path, bsb_config_t *cfg, char *err, size_t errlen);` |
+| `bsb_config_load_default` | function | [`include/config.h:80`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L80) | `int bsb_config_load_default(bsb_config_t *cfg, char *err, size_t errlen);` |
+| `bsb_config_sleep_seconds` | function | [`include/config.h:83`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L83) | `int bsb_config_sleep_seconds(const bsb_config_t *cfg);` |
+| `bsb_config_t` | struct | [`include/config.h:65`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L65) | `` |
+| `bsb_crypto_t` | struct | [`include/config.h:37`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L37) | `` |
+| `bsb_network_t` | struct | [`include/config.h:49`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L49) | `` |
+| `bsb_timing_t` | struct | [`include/config.h:42`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L42) | `` |
+| `_deep_merge` | function | [`include/config_py.py:55`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config_py.py#L55) | `def _deep_merge(base, overlay)` |
+| `load_config` | function | [`include/config_py.py:65`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config_py.py#L65) | `def load_config(path)` |
+| `AT_FDCWD` | macro | [`issudo.c:19`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L19) | `#define AT_FDCWD` |
+| `BeaconOutput` | function | [`issudo.c:11`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L11) | `extern void BeaconOutput(int, const char*, int);` |
+| `BeaconPrintf` | function | [`issudo.c:10`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L10) | `extern void BeaconPrintf(int, const char*, ...);` |
+| `CALLBACK_OUTPUT` | macro | [`issudo.c:3`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L3) | `#define CALLBACK_OUTPUT` |
+| `NULL` | macro | [`issudo.c:2`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L2) | `#define NULL` |
+| `SYS_close` | macro | [`issudo.c:16`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L16) | `#define SYS_close` |
+| `SYS_getpwuid_r` | macro | [`issudo.c:18`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L18) | `#define SYS_getpwuid_r` |
+| `SYS_getuid` | macro | [`issudo.c:17`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L17) | `#define SYS_getuid` |
+| `SYS_openat` | macro | [`issudo.c:14`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L14) | `#define SYS_openat` |
+| `SYS_read` | macro | [`issudo.c:15`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L15) | `#define SYS_read` |
+| `get_username_from_uid` | function | [`issudo.c:52`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L52) | `static int get_username_from_uid(long uid, char *buf, int buf_size)` |
+| `go` | function | [`issudo.c:108`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L108) | `void go(char *args, int alen)` |
+| `size_t` | type_alias | [`issudo.c:6`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L6) | `typedef unsigned long size_t;` |
+| `ssize_t` | type_alias | [`issudo.c:7`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L7) | `typedef long ssize_t;` |
+| `strcmp` | function | [`issudo.c:43`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L43) | `static int strcmp(const char *s1, const char *s2)` |
+| `syscall1` | function | [`issudo.c:32`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L32) | `static inline long syscall1(long n, long a1)` |
+| `syscall3` | function | [`issudo.c:22`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/issudo.c#L22) | `static inline long syscall3(long n, long a1, long a2, long a3)` |
+| `main` | function | [`tests/config_harness.c:22`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/config_harness.c#L22) | `int main(void)` |
+| `hex_to_bytes` | function | [`tests/crypto_harness.c:12`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/crypto_harness.c#L12) | `static int hex_to_bytes(const char *hex, unsigned char *out, size_t outlen)` |
+| `main` | function | [`tests/crypto_harness.c:23`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/crypto_harness.c#L23) | `int main(int argc, char **argv)` |
+| `compile_beacon` | function | [`tests/test_beacon_build.py:43`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_beacon_build.py#L43) | `def compile_beacon()` |
+| `ensure_beacon` | function | [`tests/test_beacon_build.py:70`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_beacon_build.py#L70) | `def ensure_beacon()` |
+| `have_headers` | function | [`tests/test_beacon_build.py:29`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_beacon_build.py#L29) | `def have_headers()` |
+| `inspect_binary` | function | [`tests/test_beacon_build.py:65`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_beacon_build.py#L65) | `def inspect_binary()` |
+| `main` | function | [`tests/test_beacon_build.py:123`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_beacon_build.py#L123) | `def main()` |
+| `test_beacon_compiles_and_links` | function | [`tests/test_beacon_build.py:84`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_beacon_build.py#L84) | `def test_beacon_compiles_and_links()` |
+| `test_beacon_exposes_bof_api` | function | [`tests/test_beacon_build.py:93`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_beacon_build.py#L93) | `def test_beacon_exposes_bof_api()` |
+| `test_beacon_exposes_elf_loader` | function | [`tests/test_beacon_build.py:113`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_beacon_build.py#L113) | `def test_beacon_exposes_elf_loader()` |
+| `compile_bof` | function | [`tests/test_bof_compile.py:21`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_bof_compile.py#L21) | `def compile_bof(name)` |
+| `inspect_symbols` | function | [`tests/test_bof_compile.py:35`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_bof_compile.py#L35) | `def inspect_symbols(obj_path)` |
+| `main` | function | [`tests/test_bof_compile.py:91`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_bof_compile.py#L91) | `def main()` |
+| `test_compile_all` | function | [`tests/test_bof_compile.py:53`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_bof_compile.py#L53) | `def test_compile_all()` |
+| `test_export_go` | function | [`tests/test_bof_compile.py:60`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_bof_compile.py#L60) | `def test_export_go()` |
+| `test_no_libc_leak` | function | [`tests/test_bof_compile.py:80`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_bof_compile.py#L80) | `def test_no_libc_leak()` |
+| `test_unresolved_beacon_api` | function | [`tests/test_bof_compile.py:68`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_bof_compile.py#L68) | `def test_unresolved_beacon_api()` |
+| `_free_port` | function | [`tests/test_c2_http_e2e.py:43`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L43) | `def _free_port()` |
+| `_recv_response` | function | [`tests/test_c2_http_e2e.py:51`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L51) | `def _recv_response(sock, timeout)` |
+| `encode` | function | [`tests/test_c2_http_e2e.py:274`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L274) | `def encode(s)` |
+| `main` | function | [`tests/test_c2_http_e2e.py:399`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L399) | `def main()` |
+| `test_fragmented_post_is_dispatched_as_http` | function | [`tests/test_c2_http_e2e.py:326`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L326) | `def test_fragmented_post_is_dispatched_as_http()` |
+| `test_gopher_legacy_still_works` | function | [`tests/test_c2_http_e2e.py:183`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L183) | `def test_gopher_legacy_still_works()` |
+| `test_http_get_poll_returns_encrypted_command` | function | [`tests/test_c2_http_e2e.py:65`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L65) | `def test_http_get_poll_returns_encrypted_command()` |
+| `test_http_post_report_writes_log` | function | [`tests/test_c2_http_e2e.py:115`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L115) | `def test_http_post_report_writes_log()` |
+| `test_http_post_with_url_encoded_b64_payload` | function | [`tests/test_c2_http_e2e.py:233`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_http_e2e.py#L233) | `def test_http_post_with_url_encoded_b64_payload()` |
+| `main` | function | [`tests/test_c2_server.py:134`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L134) | `def main()` |
+| `make_state` | function | [`tests/test_c2_server.py:39`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L39) | `def make_state(tmp)` |
+| `test_bof_not_found` | function | [`tests/test_c2_server.py:85`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L85) | `def test_bof_not_found()` |
+| `test_bof_serves_existing_file` | function | [`tests/test_c2_server.py:92`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L92) | `def test_bof_serves_existing_file()` |
+| `test_get_command_empty` | function | [`tests/test_c2_server.py:46`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L46) | `def test_get_command_empty()` |
+| `test_get_command_queued` | function | [`tests/test_c2_server.py:58`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L58) | `def test_get_command_queued()` |
+| `test_path_traversal_in_bof_name` | function | [`tests/test_c2_server.py:111`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L111) | `def test_path_traversal_in_bof_name()` |
+| `test_report_writes_log` | function | [`tests/test_c2_server.py:69`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L69) | `def test_report_writes_log()` |
+| `test_roundtrip_empty` | function | [`tests/test_c2_server.py:120`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L120) | `def test_roundtrip_empty()` |
+| `test_roundtrip_text` | function | [`tests/test_c2_server.py:127`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L127) | `def test_roundtrip_text()` |
+| `test_unknown_selector` | function | [`tests/test_c2_server.py:104`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_c2_server.py#L104) | `def test_unknown_selector()` |
+| `compile_harness` | function | [`tests/test_config.py:24`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L24) | `def compile_harness()` |
+| `main` | function | [`tests/test_config.py:156`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L156) | `def main()` |
+| `run_harness` | function | [`tests/test_config.py:38`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L38) | `def run_harness(config_text)` |
+| `test_bad_hex_key` | function | [`tests/test_config.py:141`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L141) | `def test_bad_hex_key()` |
+| `test_default_load` | function | [`tests/test_config.py:55`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L55) | `def test_default_load()` |
+| `test_missing_file` | function | [`tests/test_config.py:90`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L90) | `def test_missing_file()` |
+| `test_overrides` | function | [`tests/test_config.py:73`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L73) | `def test_overrides()` |
+| `test_search_order_env_wins` | function | [`tests/test_config.py:98`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L98) | `def test_search_order_env_wins()` |
+| `test_search_order_falls_back_to_cwd_default` | function | [`tests/test_config.py:115`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_config.py#L115) | `def test_search_order_falls_back_to_cwd_default()` |
+| `compile_harness` | function | [`tests/test_crypto.py:27`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_crypto.py#L27) | `def compile_harness()` |
+| `main` | function | [`tests/test_crypto.py:126`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_crypto.py#L126) | `def main()` |
+| `run` | function | [`tests/test_crypto.py:50`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_crypto.py#L50) | `def run(plaintext, key_hex)` |
+| `test_block_boundary` | function | [`tests/test_crypto.py:63`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_crypto.py#L63) | `def test_block_boundary()` |
+| `test_known_ciphertext` | function | [`tests/test_crypto.py:74`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_crypto.py#L74) | `def test_known_ciphertext()` |
+| `test_longer_than_block` | function | [`tests/test_crypto.py:68`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_crypto.py#L68) | `def test_longer_than_block()` |
+| `test_python_can_decrypt_c_ciphertext` | function | [`tests/test_crypto.py:93`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_crypto.py#L93) | `def test_python_can_decrypt_c_ciphertext()` |
+| `test_short` | function | [`tests/test_crypto.py:59`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_crypto.py#L59) | `def test_short()` |
+| `main` | function | [`tests/test_install_deploy.py:120`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_install_deploy.py#L120) | `def main()` |
+| `make_all` | function | [`tests/test_install_deploy.py:23`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_install_deploy.py#L23) | `def make_all()` |
+| `run_beacon` | function | [`tests/test_install_deploy.py:29`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_install_deploy.py#L29) | `def run_beacon(binary, cwd)` |
+| `test_build_beacon_lands_alongside_config` | function | [`tests/test_install_deploy.py:56`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_install_deploy.py#L56) | `def test_build_beacon_lands_alongside_config()` |
+| `test_clean_removes_everything` | function | [`tests/test_install_deploy.py:98`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_install_deploy.py#L98) | `def test_clean_removes_everything()` |
+| `test_staged_beacon_runs_from_any_cwd` | function | [`tests/test_install_deploy.py:75`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_install_deploy.py#L75) | `def test_staged_beacon_runs_from_any_cwd()` |
+| `test_staged_bofs_are_present` | function | [`tests/test_install_deploy.py:90`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_install_deploy.py#L90) | `def test_staged_bofs_are_present()` |
+| `test_staged_files_have_correct_modes` | function | [`tests/test_install_deploy.py:67`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/test_install_deploy.py#L67) | `def test_staged_files_have_correct_modes()` |
+
