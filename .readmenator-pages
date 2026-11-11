@@ -11,13 +11,12 @@ Agent-KB_cat.md
 Agent-KB_include.md
 Agent-KB_include_p2.md
 Agent-KB_is_sudo.md
+Agent-KB_legacy.md
 Agent-KB_misc.md
 Agent-KB_root.md
-Agent-KB_root_p2.md
 Agent-KB_src.md
 Agent-KB_tests.md
 Agent-KB_userenum.md
-Agent-KB_v1.md
 Agent-KB_whoami.md
 Agent-MEMORY.md
 Agent-SECURITY.md
@@ -35,7 +34,7 @@ Recipe-fix-security.md
 Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
-community_0_root.md
+community_0_legacy.md
 community_10_mutants_src_bof_streaming_large_outputs.md
 community_11_mutants_src_c2_rest_api.md
 community_12_mutants_src_certificate_pinning_tofu.md

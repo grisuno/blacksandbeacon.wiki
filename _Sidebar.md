@@ -5,7 +5,7 @@
 
 **Wiki**
 
-- [community_0_root](community_0_root)
+- [community_0_legacy](community_0_legacy)
 - [community_10_mutants_src_bof_streaming_large_outputs](community_10_mutants_src_bof_streaming_large_outputs)
 - [community_11_mutants_src_c2_rest_api](community_11_mutants_src_c2_rest_api)
 - [community_12_mutants_src_certificate_pinning_tofu](community_12_mutants_src_certificate_pinning_tofu)
@@ -50,13 +50,12 @@
 - [KB_include](Agent-KB_include)
 - [KB_include_p2](Agent-KB_include_p2)
 - [KB_is_sudo](Agent-KB_is_sudo)
+- [KB_legacy](Agent-KB_legacy)
 - [KB_misc](Agent-KB_misc)
 - [KB_root](Agent-KB_root)
-- [KB_root_p2](Agent-KB_root_p2)
 - [KB_src](Agent-KB_src)
 - [KB_tests](Agent-KB_tests)
 - [KB_userenum](Agent-KB_userenum)
-- [KB_v1](Agent-KB_v1)
 - [KB_whoami](Agent-KB_whoami)
 - [MEMORY](Agent-MEMORY)
 - [SECURITY](Agent-SECURITY)

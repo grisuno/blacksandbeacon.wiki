@@ -5,7 +5,7 @@
 - Language: c
 - Symbols:
   - `main` (function, line 24) `int main(void)`
-- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.h)
+- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config.h)
 
 ## tests/crypto_harness.c
 - Layer: testing
@@ -13,7 +13,7 @@
 - Symbols:
   - `hex_to_bytes` (function, line 12) `static int hex_to_bytes(const char *hex, unsigned char *out, size_t outlen)`
   - `main` (function, line 27) `int main(int argc, char **argv)`
-- Depends on: [`include/aes_cfb.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/aes_cfb.h)
+- Depends on: [`include/aes_cfb.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/aes_cfb.h)
 
 ## tests/test_beacon_build.py
 - Doc: Sanity build test: compile the v1 beacon against include/config.c and verify the binary links...
@@ -65,7 +65,7 @@
   - `test_realpath_prefix_check_not_mutated` (method, line 186) `def test_realpath_prefix_check_not_mutated(self)`
   - `test_case_sensitivity_on_linux` (method, line 216) `def test_case_sensitivity_on_linux(self)`
   - `test_unicode_normalization_not_mutated` (method, line 234) `def test_unicode_normalization_not_mutated(self)`
-- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/server.py)
+- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py)
 
 ## tests/test_c2_beacon_bof_integration.py
 - Doc: End-to-end integration test: C2 Server + Beacon + BOF execution.
@@ -73,16 +73,16 @@
 - Language: py
 - Symbols:
   - `TestC2BeaconBOFIntegration` (class, line 34) `class TestC2BeaconBOFIntegration`
-  - `test_c2_beacon_bof_integration` (function, line 292) `def test_c2_beacon_bof_integration()`
+  - `test_c2_beacon_bof_integration` (function, line 300) `def test_c2_beacon_bof_integration()`
   - `setup_method` (method, line 37) `def setup_method(self)`
   - `teardown_method` (method, line 71) `def teardown_method(self)`
   - `_free_port` (method, line 76) `def _free_port(self)`
   - `_wait_for_server_ready` (method, line 84) `def _wait_for_server_ready(self, host, port, timeout)`
   - `_wait_for_bof_result` (method, line 98) `def _wait_for_bof_result(self, state, client_id, timeout)`
   - `test_beacon_executes_whoami_bof` (method, line 118) `def test_beacon_executes_whoami_bof(self)`
-  - `_run_server` (method, line 275) `def _run_server(self, cfg, state)`
-  - `_wait_for_server_ready` (method, line 278) `def _wait_for_server_ready(self, host, port, timeout)`
-- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/server.py), [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config_py.py)
+  - `_run_server` (method, line 283) `def _run_server(self, cfg, state)`
+  - `_wait_for_server_ready` (method, line 286) `def _wait_for_server_ready(self, host, port, timeout)`
+- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py), [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config_py.py)
 
 ## tests/test_c2_http_e2e.py
 - Doc: End-to-end test: a real HTTP/1.1 client talks to a real TCP socket bound by server.serve(), and...
@@ -98,7 +98,7 @@
   - `test_fragmented_post_is_dispatched_as_http` (function, line 347) `def test_fragmented_post_is_dispatched_as_http()`
   - `main` (function, line 422) `def main()`
   - `encode` (function, line 288) `def encode(s)`
-- Depends on: [`c2/__init__.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/__init__.py), [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/server.py)
+- Depends on: [`c2/__init__.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/__init__.py), [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py)
 
 ## tests/test_c2_server.py
 - Doc: Unit tests for the C2 server dispatcher.
@@ -116,7 +116,7 @@
   - `test_roundtrip_empty` (function, line 131) `def test_roundtrip_empty()`
   - `test_roundtrip_text` (function, line 138) `def test_roundtrip_text()`
   - `main` (function, line 145) `def main()`
-- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/server.py)
+- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py)
 
 ## tests/test_certificate_pinning.py
 - Doc: Tests for Certificate Pinning / TOFU (Contract: Certificate Pinning / TOFU)  BDD Scenarios: 1.
@@ -139,7 +139,7 @@
   - `test_fingerprint_empty_check_not_mutated_to_always_true` (method, line 129) `def test_fingerprint_empty_check_not_mutated_to_always_true(self)`
   - `test_fingerprint_hex_validation_not_mutated` (method, line 139) `def test_fingerprint_hex_validation_not_mutated(self)`
   - `test_pin_option_set_only_when_fingerprint_present` (method, line 151) `def test_pin_option_set_only_when_fingerprint_present(self)`
-- Depends on: [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config_py.py)
+- Depends on: [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config_py.py)
 
 ## tests/test_certificate_pinning_c.c
 - Doc: test_cert_fingerprint_defaults_to_empty: #include <stdarg.h> #include <stddef.h> #include...
@@ -151,7 +151,7 @@
   - `test_cert_fingerprint_invalid_length_fails` (function, line 55) `static void test_cert_fingerprint_invalid_length_fails(void **state)`
   - `test_network_struct_has_fingerprint_field` (function, line 82) `static void test_network_struct_has_fingerprint_field(void **state)`
   - `main` (function, line 90) `int main(void)`
-- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.h)
+- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config.h)
 
 ## tests/test_config.py
 - Doc: Unit tests for the BSB JSON config loader.
@@ -182,7 +182,7 @@
   - `test_python_can_decrypt_c_ciphertext` (function, line 104) `def test_python_can_decrypt_c_ciphertext()`
   - `test_c_replay_encrypt_python_decrypt` (function, line 136) `def test_c_replay_encrypt_python_decrypt()`
   - `main` (function, line 167) `def main()`
-- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/server.py)
+- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py)
 
 ## tests/test_execve_command.py
 - Doc: Tests for Command Execution via execve (Contract: Command Execution via execve)  BDD Scenarios: 1.
@@ -226,7 +226,7 @@
   - `test_info_strings_are_enc_and_hmac_not_mutated` (method, line 238) `def test_info_strings_are_enc_and_hmac_not_mutated(self)`
   - `test_key_length_is_32_bytes_not_mutated` (method, line 263) `def test_key_length_is_32_bytes_not_mutated(self)`
   - `test_sha256_not_mutated_to_sha1_or_md5` (method, line 277) `def test_sha256_not_mutated_to_sha1_or_md5(self)`
-- Depends on: [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config_py.py)
+- Depends on: [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config_py.py)
 
 ## tests/test_hkdf_key_derivation_c.c
 - Doc: test_master_key_hex_loads_from_config: #include <stdarg.h> #include <stddef.h> #include...
@@ -244,7 +244,7 @@
   - `assert_memory_equal` (function, line 208) `assert_memory_equal(crypto.encryption_key, (uint8_t[BSB_AES_KEY_BYTES])`
   - `assert_memory_equal` (function, line 209) `assert_memory_equal(crypto.hmac_key, (uint8_t[BSB_AES_KEY_BYTES])`
   - `main` (function, line 212) `int main(void)`
-- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.h)
+- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config.h)
 
 ## tests/test_install_deploy.py
 - Doc: End-to-end test for the "make beacon && ./build/beacon" workflow.
@@ -282,7 +282,7 @@
   - `test_urandom_blocks_on_low_entropy` (method, line 163) `def test_urandom_blocks_on_low_entropy(self)`
   - `test_rand_bytes_return_value_checked` (method, line 171) `def test_rand_bytes_return_value_checked(self)`
   - `test_getrandom_flags_grnd_nonblock` (method, line 177) `def test_getrandom_flags_grnd_nonblock(self)`
-- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/server.py), [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config_py.py)
+- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py), [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config_py.py)
 
 ## tests/test_iv_generation_c.c
 - Doc: test_generate_secure_iv_success: #include <stdarg.h> #include <stddef.h> #include <setjmp.h>...
@@ -296,7 +296,7 @@
   - `test_beacon_common_has_iv_function` (function, line 71) `static void test_beacon_common_has_iv_function(void **state)`
   - `main` (function, line 78) `int main(void)`
   - `bsb_generate_secure_iv` (function, line 74) `extern int bsb_generate_secure_iv(unsigned char *iv_out);`
-- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/beacon_common.h)
+- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h)
 
 ## tests/test_replay_protection.py
 - Doc: Tests for Replay Protection (Contract: Replay Protection)  BDD Scenarios: 1.
@@ -331,4 +331,4 @@
   - `test_counter_increment_not_mutated` (method, line 173) `def test_counter_increment_not_mutated(self)`
   - `test_counter_reset_on_new_session` (method, line 179) `def test_counter_reset_on_new_session(self)`
   - `test_hmac_covers_counter_and_timestamp` (method, line 184) `def test_hmac_covers_counter_and_timestamp(self)`
-- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/server.py), [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config_py.py)
+- Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py), [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config_py.py)

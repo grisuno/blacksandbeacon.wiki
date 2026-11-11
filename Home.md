@@ -1,15 +1,15 @@
 # Second Brain
 
-*Last synthesized: 2026-11-10 | 175 files | 26 concept pages | offline, zero tokens*
+*Last synthesized: 2026-11-11 | 175 files | 26 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/cJSON.h), [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/aes.h), `server.py`. Architecturally it is 4 layers, dominant utility (71 files) across 26 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/cJSON.h), [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/aes.h), `server.py`. Architecturally it is 4 layers, dominant utility (71 files) across 26 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
-Surprising tissue lives between root, c2, bof/include: 2 extracted cross-community imports and 18 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
+Surprising tissue lives between legacy, c2, bof/include: 2 extracted cross-community imports and 18 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
 Open work clusters around documentation (57% file coverage), 0 security findings, 20 taint paths, and 5 suggested exploration questions in `queries.md`.
 
@@ -19,12 +19,12 @@ Open work clusters around documentation (57% file coverage), 0 security findings
 |--------|-------|
 | Files | 175 |
 | Symbols | 1521 |
-| Resolved imports | 104 |
+| Resolved imports | 89 |
 | Languages | c, h, py, sh |
 | Communities | 26 |
 | Doc coverage | 57% (99/175 files) |
 | Security findings | 0 |
-| Estimated read cost | ~30522 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~30521 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -39,7 +39,7 @@ readmenator query "<question>" --target blacksandbeacon
 
 ## Concept Wiki
 
-- [root (20 files, cohesion 0.89)](community_0_root)
+- [legacy (20 files, cohesion 0.89)](community_0_legacy)
 - [c2 (15 files, cohesion 1.00)](community_1_c2)
 - [bof/include (7 files, cohesion 1.00)](community_2_bof_include)
 - [include: aes (6 files, cohesion 0.62)](community_3_include_aes)
@@ -70,11 +70,11 @@ readmenator query "<question>" --target blacksandbeacon
 
 | File | Score |
 |------|-------|
-| [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/cJSON.h) | 28.0 |
-| [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/aes.h) | 22.1 |
-| [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/c2/server.py) | 20.1 |
-| [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/beacon_common.h) | 17.8 |
-| [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/cJSON.c) | 16.5 |
+| [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/cJSON.h) | 28.0 |
+| [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/aes.h) | 22.1 |
+| [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) | 20.1 |
+| [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h) | 17.8 |
+| [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.c) | 16.5 |
 
 ## Strongest Connections
 

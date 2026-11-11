@@ -4,52 +4,52 @@
 
 ## Definition
 
-This community groups 7 file(s) rooted at `bof/include` with dominant language c (cohesion 1.00). Central symbols: `AT_FDCWD`, `BSB_BOF_BEACON_API_H`, `BSB_BOF_SYSCALLS_H`, `BeaconDataExtract`, `BeaconDataInt`, `BeaconDataLength`, `BeaconDataParse`, `BeaconDataPtr`. Core file: [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h) (38 symbols).
+This community groups 7 file(s) rooted at `bof/include` with dominant language c (cohesion 1.00). Central symbols: `AT_FDCWD`, `BSB_BOF_BEACON_API_H`, `BSB_BOF_SYSCALLS_H`, `BeaconDataExtract`, `BeaconDataInt`, `BeaconDataLength`, `BeaconDataParse`, `BeaconDataPtr`. Core file: [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h) (38 symbols).
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`bof/cat/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/cat/bof.c) | c | utility | 1 | no |
-| [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h) | h | presentation | 14 | no |
-| [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h) | h | utility | 38 | no |
-| [`bof/is_sudo/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/is_sudo/bof.c) | c | utility | 2 | no |
-| [`bof/suid_enum/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/suid_enum/bof.c) | c | utility | 15 | no |
-| [`bof/userenum/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/userenum/bof.c) | c | utility | 2 | no |
-| [`bof/whoami/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/whoami/bof.c) | c | utility | 1 | no |
+| [`bof/cat/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/cat/bof.c) | c | utility | 1 | no |
+| [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h) | h | presentation | 14 | no |
+| [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h) | h | utility | 38 | no |
+| [`bof/is_sudo/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/is_sudo/bof.c) | c | utility | 2 | no |
+| [`bof/suid_enum/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/suid_enum/bof.c) | c | utility | 15 | no |
+| [`bof/userenum/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/userenum/bof.c) | c | utility | 2 | no |
+| [`bof/whoami/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/whoami/bof.c) | c | utility | 1 | no |
 
 ## Key Symbols
 
-- `go` (function, [`bof/cat/bof.c:15`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/cat/bof.c#L15)) `void go(char *args, int alen)`
-- `go` (function, [`bof/include/beacon_api.h:10`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L10)) `* * BOFs MUST export a function with this exact signature: * * void go(char *arg`
-- `BSB_BOF_BEACON_API_H` (macro, [`bof/include/beacon_api.h:17`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L17)) `#define BSB_BOF_BEACON_API_H`
-- `CALLBACK_OUTPUT` (macro, [`bof/include/beacon_api.h:24`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L24)) `#define CALLBACK_OUTPUT`
-- `CALLBACK_ERROR` (macro, [`bof/include/beacon_api.h:25`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L25)) `#define CALLBACK_ERROR`
-- `CALLBACK_OUTPUT_OEM` (macro, [`bof/include/beacon_api.h:26`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L26)) `#define CALLBACK_OUTPUT_OEM`
-- `datap` (struct, [`bof/include/beacon_api.h:30`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L30)) - Argument parser. BOFs that want to read structured args fill * one of these in via BeaconDataParse t
-- `BeaconDataParse` (function, [`bof/include/beacon_api.h:37`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L37)) `void BeaconDataParse(datap *parser, char *buffer, int size);`
-- `BeaconDataPtr` (function, [`bof/include/beacon_api.h:38`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L38)) `char *BeaconDataPtr(datap *parser, int size);`
-- `BeaconDataInt` (function, [`bof/include/beacon_api.h:39`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L39)) `int BeaconDataInt(datap *parser);`
-- `BeaconDataShort` (function, [`bof/include/beacon_api.h:40`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L40)) `short BeaconDataShort(datap *parser);`
-- `BeaconDataLength` (function, [`bof/include/beacon_api.h:41`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L41)) `int BeaconDataLength(datap *parser);`
-- `BeaconDataExtract` (function, [`bof/include/beacon_api.h:42`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L42)) `char *BeaconDataExtract(datap *parser, int *size);`
-- `buffer` (function, [`bof/include/beacon_api.h:45`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L45)) `* takes a raw byte buffer (len may be 0 for strlen-style strings * but the buffe`
-- `BeaconOutput` (function, [`bof/include/beacon_api.h:48`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h#L48)) `void BeaconOutput(int type, const char *data, int len);`
-- `BSB_BOF_SYSCALLS_H` (macro, [`bof/include/syscalls.h:12`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L12)) `#define BSB_BOF_SYSCALLS_H`
-- `SYS_read` (macro, [`bof/include/syscalls.h:17`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L17)) `#define SYS_read`
-- `SYS_write` (macro, [`bof/include/syscalls.h:18`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L18)) `#define SYS_write`
-- `SYS_open` (macro, [`bof/include/syscalls.h:19`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L19)) `#define SYS_open`
-- `SYS_close` (macro, [`bof/include/syscalls.h:20`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L20)) `#define SYS_close`
-- `SYS_stat` (macro, [`bof/include/syscalls.h:21`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L21)) `#define SYS_stat`
-- `SYS_fstat` (macro, [`bof/include/syscalls.h:22`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L22)) `#define SYS_fstat`
-- `SYS_lseek` (macro, [`bof/include/syscalls.h:23`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L23)) `#define SYS_lseek`
-- `SYS_mmap` (macro, [`bof/include/syscalls.h:24`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L24)) `#define SYS_mmap`
-- `SYS_munmap` (macro, [`bof/include/syscalls.h:25`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L25)) `#define SYS_munmap`
-- `SYS_brk` (macro, [`bof/include/syscalls.h:26`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L26)) `#define SYS_brk`
-- `SYS_ioctl` (macro, [`bof/include/syscalls.h:27`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L27)) `#define SYS_ioctl`
-- `SYS_access` (macro, [`bof/include/syscalls.h:28`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L28)) `#define SYS_access`
-- `SYS_pipe` (macro, [`bof/include/syscalls.h:29`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L29)) `#define SYS_pipe`
-- `SYS_dup2` (macro, [`bof/include/syscalls.h:30`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h#L30)) `#define SYS_dup2`
+- `go` (function, [`bof/cat/bof.c:15`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/cat/bof.c#L15)) `void go(char *args, int alen)`
+- `go` (function, [`bof/include/beacon_api.h:10`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L10)) `* * BOFs MUST export a function with this exact signature: * * void go(char *arg`
+- `BSB_BOF_BEACON_API_H` (macro, [`bof/include/beacon_api.h:17`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L17)) `#define BSB_BOF_BEACON_API_H`
+- `CALLBACK_OUTPUT` (macro, [`bof/include/beacon_api.h:24`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L24)) `#define CALLBACK_OUTPUT`
+- `CALLBACK_ERROR` (macro, [`bof/include/beacon_api.h:25`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L25)) `#define CALLBACK_ERROR`
+- `CALLBACK_OUTPUT_OEM` (macro, [`bof/include/beacon_api.h:26`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L26)) `#define CALLBACK_OUTPUT_OEM`
+- `datap` (struct, [`bof/include/beacon_api.h:30`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L30)) - Argument parser. BOFs that want to read structured args fill * one of these in via BeaconDataParse t
+- `BeaconDataParse` (function, [`bof/include/beacon_api.h:37`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L37)) `void BeaconDataParse(datap *parser, char *buffer, int size);`
+- `BeaconDataPtr` (function, [`bof/include/beacon_api.h:38`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L38)) `char *BeaconDataPtr(datap *parser, int size);`
+- `BeaconDataInt` (function, [`bof/include/beacon_api.h:39`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L39)) `int BeaconDataInt(datap *parser);`
+- `BeaconDataShort` (function, [`bof/include/beacon_api.h:40`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L40)) `short BeaconDataShort(datap *parser);`
+- `BeaconDataLength` (function, [`bof/include/beacon_api.h:41`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L41)) `int BeaconDataLength(datap *parser);`
+- `BeaconDataExtract` (function, [`bof/include/beacon_api.h:42`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L42)) `char *BeaconDataExtract(datap *parser, int *size);`
+- `buffer` (function, [`bof/include/beacon_api.h:45`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L45)) `* takes a raw byte buffer (len may be 0 for strlen-style strings * but the buffe`
+- `BeaconOutput` (function, [`bof/include/beacon_api.h:48`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h#L48)) `void BeaconOutput(int type, const char *data, int len);`
+- `BSB_BOF_SYSCALLS_H` (macro, [`bof/include/syscalls.h:12`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L12)) `#define BSB_BOF_SYSCALLS_H`
+- `SYS_read` (macro, [`bof/include/syscalls.h:17`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L17)) `#define SYS_read`
+- `SYS_write` (macro, [`bof/include/syscalls.h:18`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L18)) `#define SYS_write`
+- `SYS_open` (macro, [`bof/include/syscalls.h:19`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L19)) `#define SYS_open`
+- `SYS_close` (macro, [`bof/include/syscalls.h:20`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L20)) `#define SYS_close`
+- `SYS_stat` (macro, [`bof/include/syscalls.h:21`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L21)) `#define SYS_stat`
+- `SYS_fstat` (macro, [`bof/include/syscalls.h:22`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L22)) `#define SYS_fstat`
+- `SYS_lseek` (macro, [`bof/include/syscalls.h:23`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L23)) `#define SYS_lseek`
+- `SYS_mmap` (macro, [`bof/include/syscalls.h:24`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L24)) `#define SYS_mmap`
+- `SYS_munmap` (macro, [`bof/include/syscalls.h:25`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L25)) `#define SYS_munmap`
+- `SYS_brk` (macro, [`bof/include/syscalls.h:26`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L26)) `#define SYS_brk`
+- `SYS_ioctl` (macro, [`bof/include/syscalls.h:27`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L27)) `#define SYS_ioctl`
+- `SYS_access` (macro, [`bof/include/syscalls.h:28`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L28)) `#define SYS_access`
+- `SYS_pipe` (macro, [`bof/include/syscalls.h:29`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L29)) `#define SYS_pipe`
+- `SYS_dup2` (macro, [`bof/include/syscalls.h:30`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h#L30)) `#define SYS_dup2`
 
 ## Internal vs External Edges
 
@@ -58,7 +58,7 @@ This community groups 7 file(s) rooted at `bof/include` with dominant language c
 
 ## Connections
 
-- [INFERRED] shares_context community 0 <-> 2 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 0 (root) and community 2 (bof/include).
+- [INFERRED] shares_context community 0 <-> 2 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 0 (legacy) and community 2 (bof/include).
 
 ## Risks
 
@@ -66,16 +66,16 @@ This community groups 7 file(s) rooted at `bof/include` with dominant language c
 
 ## Open Questions
 
-- Why do 7 file(s) lack file-level docs (e.g. [`bof/cat/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/cat/bof.c))? What purpose do they serve?
+- Why do 7 file(s) lack file-level docs (e.g. [`bof/cat/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/cat/bof.c))? What purpose do they serve?
 - What would break if the most connected file in bof/include changed?
 - Should bof/include be split, given cohesion 1.00?
 
 ## Sources
 
-- [`bof/cat/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/cat/bof.c)
-- [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h)
-- [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h)
-- [`bof/is_sudo/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/is_sudo/bof.c)
-- [`bof/suid_enum/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/suid_enum/bof.c)
-- [`bof/userenum/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/userenum/bof.c)
-- [`bof/whoami/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/whoami/bof.c)
+- [`bof/cat/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/cat/bof.c)
+- [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h)
+- [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h)
+- [`bof/is_sudo/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/is_sudo/bof.c)
+- [`bof/suid_enum/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/suid_enum/bof.c)
+- [`bof/userenum/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/userenum/bof.c)
+- [`bof/whoami/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/whoami/bof.c)

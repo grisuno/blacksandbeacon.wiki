@@ -49,7 +49,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `getSBoxValue` (macro, line 177) `#define getSBoxValue(num)`
   - `Multiply` (macro, line 371) `#define Multiply(x, y)`
   - `getSBoxInvert` (macro, line 384) `#define getSBoxInvert(num)`
-- Depends on: [`include/aes.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/aes.h)
+- Depends on: [`include/aes.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/aes.h)
 
 ## include/aes.h
 - Doc: #define the macros below to 1/0 to enable/disable the mode of operation.
@@ -77,7 +77,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `AES_keyExpSize` (macro, line 27) `#define AES_keyExpSize`
   - `AES_KEYLEN` (macro, line 29) `#define AES_KEYLEN`
   - `AES_keyExpSize` (macro, line 30) `#define AES_keyExpSize`
-- Imported by: [`include/aes.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/aes.c), [`include/aes_cfb.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/aes_cfb.c), [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/beacon_common.c)
+- Imported by: [`include/aes.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/aes.c), [`include/aes_cfb.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/aes_cfb.c), [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.c)
 
 ## include/aes_cfb.c
 - Doc: aes256_cfb_encrypt_replay: Encrypt with replay protection: prepends counter (8 bytes LE) and...
@@ -92,7 +92,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
      ...`
   - `aes256_cfb_decrypt_replay` (function, line 126) `unsigned char *aes256_cfb_decrypt_replay(const unsigned char *key, const unsigned char *iv,
      ...`
-- Depends on: [`include/aes.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/aes.h), [`include/aes_cfb.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/aes_cfb.h)
+- Depends on: [`include/aes.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/aes.h), [`include/aes_cfb.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/aes_cfb.h)
 
 ## include/aes_cfb.h
 - Layer: utility
@@ -101,7 +101,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `aes256_cfb_encrypt` (function, line 9) `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv, const unsigned char *plaintext...`
   - `aes256_cfb_decrypt` (function, line 11) `unsigned char *aes256_cfb_decrypt(const unsigned char *key, const unsigned char *iv, const unsigned char...`
   - `BSB_AES_CFB_H` (macro, line 5) `#define BSB_AES_CFB_H`
-- Imported by: [`include/aes_cfb.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/aes_cfb.c), [`mutants/tests/crypto_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/tests/crypto_harness.c), [`tests/crypto_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/tests/crypto_harness.c)
+- Imported by: [`include/aes_cfb.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/aes_cfb.c), [`mutants/tests/crypto_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/tests/crypto_harness.c), [`tests/crypto_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/crypto_harness.c)
 
 ## include/async_i_o_for_beacon.h
 - Layer: utility
@@ -109,7 +109,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
 - Symbols:
   - `async_i_o_for_beacon_process` (function, line 4) `bool async_i_o_for_beacon_process(void);`
   - `ASYNC_I_O_FOR_BEACON_H` (macro, line 2) `#define ASYNC_I_O_FOR_BEACON_H`
-- Imported by: [`mutants/src/async_i_o_for_beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/src/async_i_o_for_beacon.c), [`src/async_i_o_for_beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/src/async_i_o_for_beacon.c)
+- Imported by: [`mutants/src/async_i_o_for_beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/async_i_o_for_beacon.c), [`src/async_i_o_for_beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/async_i_o_for_beacon.c)
 
 ## include/beacon.h
 - Doc: Tipos de callback  Estructura para parsing de datos (opcional, para comandos complejos)
@@ -135,7 +135,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
 - Layer: utility
 - Language: c
 - Symbols:
-  - `MemoryStruct` (struct, line 291)
+  - `MemoryStruct` (struct, line 297)
   - `bsb_output_meta_t` (struct, line 43)
   - `bsb_output_init` (function, line 109) `int bsb_output_init(size_t capacity)`
   - `bsb_output_cleanup` (function, line 135) `void bsb_output_cleanup(void)`
@@ -144,42 +144,42 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `BeaconOutput` (function, line 175) `void BeaconOutput(int type, const char *data, int len)`
   - `mmap_near` (function, line 193) `static void *mmap_near(void *near_hint, size_t len, int prot)`
   - `create_trampoline` (function, line 211) `void *create_trampoline(void *target, void *near_hint)`
-  - `cleanup_trampolines` (function, line 243) `void cleanup_trampolines(void)`
-  - `get_or_create_trampoline` (function, line 260) `void *get_or_create_trampoline(void *target, void *near_hint)`
-  - `WriteMemoryCallback` (function, line 297) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)`
-  - `https_request` (function, line 311) `http_response_t https_request(const bsb_config_t *cfg, const char *url, const char *method,
+  - `cleanup_trampolines` (function, line 249) `void cleanup_trampolines(void)`
+  - `get_or_create_trampoline` (function, line 266) `void *get_or_create_trampoline(void *target, void *near_hint)`
+  - `WriteMemoryCallback` (function, line 303) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)`
+  - `https_request` (function, line 317) `http_response_t https_request(const bsb_config_t *cfg, const char *url, const char *method,
      ...`
-  - `base64_encode` (function, line 381) `char *base64_encode(const unsigned char *input, int len)`
-  - `base64_decode` (function, line 398) `unsigned char *base64_decode(const char *input, int *len)`
-  - `bsb_generate_secure_iv` (function, line 428) `int bsb_generate_secure_iv(unsigned char *iv_out)`
-  - `_is_unreserved` (function, line 453) `static int _is_unreserved(unsigned char c)`
-  - `url_encode` (function, line 459) `char *url_encode(const char *in, size_t in_len, size_t *out_len)`
-  - `parse_cmd_to_argv` (function, line 491) `static char **parse_cmd_to_argv(const char *cmd, int *out_argc)`
-  - `free_argv` (function, line 567) `static void free_argv(char **argv)`
-  - `exec_cmd` (function, line 578) `char *exec_cmd(const char *cmd, int *out_len)`
-  - `bsb_backoff_init` (function, line 719) `void bsb_backoff_init(bsb_backoff_t *bo, int base, int max)`
-  - `bsb_backoff_next` (function, line 726) `int bsb_backoff_next(bsb_backoff_t *bo)`
-  - `bsb_backoff_reset` (function, line 737) `void bsb_backoff_reset(bsb_backoff_t *bo)`
-  - `get_local_ips` (function, line 743) `char *get_local_ips(void)`
-  - `download_bof` (function, line 778) `unsigned char *download_bof(const bsb_config_t *cfg, const char *url, size_t *out_size)`
-  - `init_function_pointers` (function, line 792) `static void init_function_pointers(void)`
-  - `page_align` (function, line 842) `static size_t page_align(size_t size)`
-  - `bof_crash_exit` (function, line 850) `static void bof_crash_exit(int sig)`
-  - `__attribute__` (function, line 855) `static void __attribute__((noinline)) call_bof_isolated(bof_func_t func, char *args,
+  - `base64_encode` (function, line 387) `char *base64_encode(const unsigned char *input, int len)`
+  - `base64_decode` (function, line 404) `unsigned char *base64_decode(const char *input, int *len)`
+  - `bsb_generate_secure_iv` (function, line 434) `int bsb_generate_secure_iv(unsigned char *iv_out)`
+  - `_is_unreserved` (function, line 459) `static int _is_unreserved(unsigned char c)`
+  - `url_encode` (function, line 465) `char *url_encode(const char *in, size_t in_len, size_t *out_len)`
+  - `parse_cmd_to_argv` (function, line 497) `static char **parse_cmd_to_argv(const char *cmd, int *out_argc)`
+  - `free_argv` (function, line 573) `static void free_argv(char **argv)`
+  - `exec_cmd` (function, line 584) `char *exec_cmd(const char *cmd, int *out_len)`
+  - `bsb_backoff_init` (function, line 725) `void bsb_backoff_init(bsb_backoff_t *bo, int base, int max)`
+  - `bsb_backoff_next` (function, line 732) `int bsb_backoff_next(bsb_backoff_t *bo)`
+  - `bsb_backoff_reset` (function, line 743) `void bsb_backoff_reset(bsb_backoff_t *bo)`
+  - `get_local_ips` (function, line 749) `char *get_local_ips(void)`
+  - `download_bof` (function, line 784) `unsigned char *download_bof(const bsb_config_t *cfg, const char *url, size_t *out_size)`
+  - `init_function_pointers` (function, line 816) `static void init_function_pointers(void)`
+  - `page_align` (function, line 866) `static size_t page_align(size_t size)`
+  - `bof_crash_exit` (function, line 874) `static void bof_crash_exit(int sig)`
+  - `__attribute__` (function, line 879) `static void __attribute__((noinline)) call_bof_isolated(bof_func_t func, char *args,
             ...`
-  - `RunELF` (function, line 872) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
+  - `RunELF` (function, line 896) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
            unsig...`
-  - `run_bof_and_capture` (function, line 1174) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+  - `run_bof_and_capture` (function, line 1198) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
    ...`
   - `_GNU_SOURCE` (macro, line 9) `#define _GNU_SOURCE`
-- Depends on: [`include/aes.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/aes.h), [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/beacon_common.h), [`include/cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/cJSON.h)
+- Depends on: [`include/aes.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/aes.h), [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h), [`include/cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.h)
 
 ## include/beacon_common.c_extraction.h
 - Layer: utility
 - Language: h
 - Symbols:
   - `BEACON_COMMON` (macro, line 2) `#define BEACON_COMMON`
-- Imported by: [`mutants/src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/src/beacon_common.c_extraction.c), [`src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/src/beacon_common.c_extraction.c)
+- Imported by: [`mutants/src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/beacon_common.c_extraction.c), [`src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/beacon_common.c_extraction.c)
 
 ## include/beacon_common.h
 - Doc: http_response_t: -- HTTP response wrapper --- https_request now returns a proper struct instead...
@@ -244,8 +244,8 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `_GNU_SOURCE` (macro, line 15) `#define _GNU_SOURCE`
   - `BSB_OUTPUT_BUFFER_DEFAULT` (macro, line 26) `#define BSB_OUTPUT_BUFFER_DEFAULT`
   - `BSB_OUTPUT_TRUNCATION_MARKER` (macro, line 27) `#define BSB_OUTPUT_TRUNCATION_MARKER`
-- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.h)
-- Imported by: [`beacons/v1/beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/beacons/v1/beacon.c), [`beacons/v2/beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/beacons/v2/beacon.c), [`beacons/v3/beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/beacons/v3/beacon.c), [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/beacon_common.c), [`tests/test_iv_generation_c.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/tests/test_iv_generation_c.c)
+- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config.h)
+- Imported by: [`beacons/v1/beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/beacons/v1/beacon.c), [`beacons/v2/beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/beacons/v2/beacon.c), [`beacons/v3/beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/beacons/v3/beacon.c), [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.c), [`tests/test_iv_generation_c.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/test_iv_generation_c.c)
 
 ## include/beacon_heartbeat___health_endpoint.h
 - Layer: presentation
@@ -253,7 +253,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
 - Symbols:
   - `beacon_heartbeat___health_endpoint_process` (function, line 4) `bool beacon_heartbeat___health_endpoint_process(void);`
   - `BEACON_HEARTBEAT___HEALTH_ENDPOINT_H` (macro, line 2) `#define BEACON_HEARTBEAT___HEALTH_ENDPOINT_H`
-- Imported by: [`mutants/src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/src/beacon_heartbeat___health_endpoint.c), [`src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/src/beacon_heartbeat___health_endpoint.c)
+- Imported by: [`mutants/src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/beacon_heartbeat___health_endpoint.c), [`src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/beacon_heartbeat___health_endpoint.c)
 
 ## include/bof_api_versioning.h
 - Layer: presentation
@@ -261,7 +261,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
 - Symbols:
   - `bof_api_versioning_process` (function, line 4) `bool bof_api_versioning_process(void);`
   - `BOF_API_VERSIONING_H` (macro, line 2) `#define BOF_API_VERSIONING_H`
-- Imported by: [`mutants/src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/src/bof_api_versioning.c), [`src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/src/bof_api_versioning.c)
+- Imported by: [`mutants/src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/bof_api_versioning.c), [`src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/bof_api_versioning.c)
 
 ## include/bof_path_traversal_hardening.h
 - Layer: utility
@@ -269,7 +269,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
 - Symbols:
   - `bof_path_traversal_hardening_process` (function, line 4) `bool bof_path_traversal_hardening_process(void);`
   - `BOF_PATH_TRAVERSAL_HARDENING_H` (macro, line 2) `#define BOF_PATH_TRAVERSAL_HARDENING_H`
-- Imported by: [`mutants/src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/src/bof_path_traversal_hardening.c), [`src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/src/bof_path_traversal_hardening.c)
+- Imported by: [`mutants/src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/bof_path_traversal_hardening.c), [`src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/bof_path_traversal_hardening.c)
 
 ## include/bof_streaming_(large_outputs).h
 - Layer: utility
@@ -285,7 +285,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
 - Symbols:
   - `c2_rest_api_process` (function, line 4) `bool c2_rest_api_process(void);`
   - `C2_REST_API_H` (macro, line 2) `#define C2_REST_API_H`
-- Imported by: [`mutants/src/c2_rest_api.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/src/c2_rest_api.c), [`src/c2_rest_api.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/src/c2_rest_api.c)
+- Imported by: [`mutants/src/c2_rest_api.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/c2_rest_api.c), [`src/c2_rest_api.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/c2_rest_api.c)
 
 ## include/cJSON.c
 - Doc: case_insensitive_strcmp: /* This is a safeguard to prevent copy-pasters from using incompatible...
@@ -436,7 +436,7 @@ cJSON_Compare(const cJSON *const a, const cJSON *const b, const cJSON_bo...`
   - `cannot_access_at_index` (macro, line 306) `#define cannot_access_at_index(buffer, index)`
   - `buffer_at_offset` (macro, line 308) `#define buffer_at_offset(buffer)`
   - `cjson_min` (macro, line 1256) `#define cjson_min(a, b)`
-- Depends on: [`include/cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/cJSON.h)
+- Depends on: [`include/cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.h)
 
 ## include/cJSON.h
 - Doc: cJSON: #define cJSON_Invalid (0) #define cJSON_False (1 << 0) #define cJSON_True (1 << 1)...
@@ -483,7 +483,7 @@ cJSON_Compare(const cJSON *const a, const cJSON *const b, const cJSON_bo...`
   - `cJSON_SetNumberValue` (macro, line 316) `#define cJSON_SetNumberValue(object, number)`
   - `cJSON_SetBoolValue` (macro, line 324) `#define cJSON_SetBoolValue(object, boolValue)`
   - `cJSON_ArrayForEach` (macro, line 331) `#define cJSON_ArrayForEach(element, array)`
-- Imported by: [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/beacon_common.c), [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/cJSON.c)
+- Imported by: [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.c), [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.c)
 
 ## include/certificate_pinning___tofu.h
 - Layer: utility
@@ -491,7 +491,7 @@ cJSON_Compare(const cJSON *const a, const cJSON *const b, const cJSON_bo...`
 - Symbols:
   - `certificate_pinning___tofu_process` (function, line 4) `bool certificate_pinning___tofu_process(void);`
   - `CERTIFICATE_PINNING___TOFU_H` (macro, line 2) `#define CERTIFICATE_PINNING___TOFU_H`
-- Imported by: [`mutants/src/certificate_pinning___tofu.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/src/certificate_pinning___tofu.c), [`src/certificate_pinning___tofu.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/src/certificate_pinning___tofu.c)
+- Imported by: [`mutants/src/certificate_pinning___tofu.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/certificate_pinning___tofu.c), [`src/certificate_pinning___tofu.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/certificate_pinning___tofu.c)
 
 
 Next: [KB_include_p2.md](Agent-KB_include_p2)
