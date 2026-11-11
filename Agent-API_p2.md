@@ -1,6 +1,10 @@
 # API (page 2 of 3)
 Previous: [API.md](Agent-API)
 
+## include/c2_rest_api.h
+Imported by: [`mutants/src/c2_rest_api.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/c2_rest_api.c), [`src/c2_rest_api.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/c2_rest_api.c)
+- `c2_rest_api_process` (function) [`include/c2_rest_api.h:4`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/c2_rest_api.h#L4) `bool c2_rest_api_process(void);`
+
 ## include/cJSON.c
 Depends on: [`include/cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.h)
 - `CJSON_PUBLIC` (function) [`include/cJSON.c:96`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.c#L96) `CJSON_PUBLIC(const char *) cJSON_GetErrorPtr(void)`
@@ -489,10 +493,6 @@ Depends on: [`include/async_i_o_for_beacon.h`](https://github.com/grisuno/blacks
 ## src/beacon_heartbeat___health_endpoint.c
 Depends on: [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_heartbeat___health_endpoint.h)
 - `beacon_heartbeat___health_endpoint_process` (function) [`src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/beacon_heartbeat___health_endpoint.c#L6) `bool beacon_heartbeat___health_endpoint_process(void)`
-
-## src/bof_api_versioning.c
-Depends on: [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_api_versioning.h)
-- `bof_api_versioning_process` (function) [`src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/bof_api_versioning.c#L6) `bool bof_api_versioning_process(void)`
 
 
 Next: [API_p3.md](Agent-API_p3)

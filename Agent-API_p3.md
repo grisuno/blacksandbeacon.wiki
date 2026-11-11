@@ -1,6 +1,10 @@
 # API (page 3 of 3)
 Previous: [API_p2.md](Agent-API_p2)
 
+## src/bof_api_versioning.c
+Depends on: [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_api_versioning.h)
+- `bof_api_versioning_process` (function) [`src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/bof_api_versioning.c#L6) `bool bof_api_versioning_process(void)`
+
 ## src/bof_path_traversal_hardening.c
 Depends on: [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_path_traversal_hardening.h)
 - `bof_path_traversal_hardening_process` (function) [`src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/bof_path_traversal_hardening.c#L6) `bool bof_path_traversal_hardening_process(void)`

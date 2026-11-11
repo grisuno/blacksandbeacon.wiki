@@ -18,13 +18,13 @@ Open work clusters around documentation (57% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 175 |
-| Symbols | 1521 |
-| Resolved imports | 89 |
+| Symbols | 1531 |
+| Resolved imports | 91 |
 | Languages | c, h, py, sh |
 | Communities | 26 |
 | Doc coverage | 57% (99/175 files) |
 | Security findings | 0 |
-| Estimated read cost | ~30521 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~30747 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -72,7 +72,7 @@ readmenator query "<question>" --target blacksandbeacon
 |------|-------|
 | [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/cJSON.h) | 28.0 |
 | [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/aes.h) | 22.1 |
-| [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) | 20.1 |
+| [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) | 22.1 |
 | [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h) | 17.8 |
 | [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.c) | 16.5 |
 

@@ -7,7 +7,7 @@ Generated from 175 files at commit `a1d17f5775d6`. Read this first, then [`readm
 ## 1. Purpose and domain
 
 - What it is: A Linux C2 beacon with a native in-memory ELF BOF loader, written in ([`README.md:3`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/README.md#L3))
-- Domain vocabulary (term, files): `mutants` (74), `generated` (61), `implementation` (60), `auto` (59), `beacon` (53), `bof` (51), `process` (50), `include` (49), `config` (32), `placeholder` (31), `not` (29), `output` (27), `bdd` (27), `api` (26), `style` (25)
+- Domain vocabulary (term, files): `mutants` (74), `generated` (61), `implementation` (60), `auto` (59), `beacon` (53), `bof` (52), `process` (50), `include` (49), `config` (32), `placeholder` (31), `not` (29), `output` (28), `bdd` (27), `api` (26), `run` (25)
 - Subsystem `legacy`: 20 files, core [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/cJSON.c): case_insensitive_strcmp: /* This is a safeguard to prevent copy-pasters from using incompatible...
 - Subsystem `c2`: 15 files, core [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py): Black Sand Beacon C2 Server  Gopher-style command and control server for Black Sand Beacon agents.
 - Subsystem `bof/include`: 7 files, core [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h): bsf_strlen: } static inline long syscall4(long n, long a1, long a2, long a3, long a4) { long...
@@ -59,8 +59,8 @@ Declared:
 - none declared in instruction files (add them to AGENTS.md or record them in section 7)
 
 Measured baseline:
-- c: 92 files, 841 symbols; docstrings on 28% of symbols; functions snake_case (62%); types PascalCase (60%); median file 27 lines, max 3260.
-- py: 51 files, 351 symbols; docstrings on 73% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 668.
+- c: 92 files, 843 symbols; docstrings on 28% of symbols; functions snake_case (62%); types PascalCase (60%); median file 27 lines, max 3260.
+- py: 51 files, 359 symbols; docstrings on 72% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 668.
 - h: 31 files, 329 symbols; docstrings on 15% of symbols; functions snake_case (54%); types PascalCase (10%); median file 6 lines, max 344.
 - sh: 1 files, 0 symbols; median file 34 lines, max 34.
 - Tests: 67 files under mutants/tests, tests; follow the existing naming (e.g. `test_async_i_o_for_beacon.py`).
@@ -89,4 +89,5 @@ Measured baseline:
 Append with `readmenator . remember "<note>" --kind <kind>` (kinds: business, decision, rule, workflow, style, deliverable, gotcha, todo, note) or the MCP tool `readmenator.remember`. Record business rules, decisions and their reasons, workflow changes, and anything the next session must not rediscover.
 
 <!-- readmenator:memory:notes:begin -->
+- 2026-11-11 [decision] Boy-scout round (post-HackTricks audit): fixed BOF round-trip broken by base64-encoded BOF serving not decoded in beacon download_bof (root cause of empty BOF output at C2; HackTricks' fork/COW finding was about legacy beacon3.c, current loader in include/beacon_common.c forks with MAP_SHARED output + crash guard). Trampolines now RW->RX (W^X), verified 0 RWX mappings at runtime via strace. Un-skipped tests/test_c2_beacon_bof_integration.py round-trip regression (beof:whoami -> '[whoami] uid=...
 <!-- readmenator:memory:notes:end -->

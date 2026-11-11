@@ -6,7 +6,7 @@ These files have the most connections. Changes here have high blast radius.
 
 - [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/cJSON.h) (score: 28.00, imported by 1 files)
 - [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/aes.h) (score: 22.10, imported by 1 files)
-- [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) (score: 20.10, imported by 8 files)
+- [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) (score: 22.10, imported by 9 files)
 - [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h) (score: 17.80, imported by 5 files)
 - [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.c) (score: 16.50)
 - [`beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/beacon.h) (score: 15.30, imported by 1 files)
@@ -21,7 +21,7 @@ Editing these files can break the listed number of dependents. Run their tests a
 
 - [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config_py.py) -- 7 direct, 12 total dependents
 - [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config.h) -- 6 direct, 11 total dependents
-- [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) -- 8 direct, 8 total dependents
+- [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) -- 9 direct, 9 total dependents
 - [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h) -- 5 direct, 5 total dependents
 - [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h) -- 5 direct, 5 total dependents
 - [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h) -- 5 direct, 5 total dependents
@@ -35,13 +35,13 @@ Editing these files can break the listed number of dependents. Run their tests a
 - [`legacy/beacon5.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/legacy/beacon5.c) -- complexity: 0.4, centrality: 1.0, combined: 0.7
 - [`legacy/beacon_p2p.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/legacy/beacon_p2p.c) -- complexity: 0.4, centrality: 0.9, combined: 0.7
 - [`legacy/beacon6.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/legacy/beacon6.c) -- complexity: 0.3, centrality: 0.9, combined: 0.7
-- [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.c) -- complexity: 0.3, centrality: 0.9, combined: 0.6
+- [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.c) -- complexity: 0.3, centrality: 0.9, combined: 0.7
 - [`legacy/beacon3.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/legacy/beacon3.c) -- complexity: 0.2, centrality: 0.9, combined: 0.6
+- [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) -- complexity: 0.2, centrality: 0.9, combined: 0.6
 - [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/cJSON.c) -- complexity: 1.0, centrality: 0.3, combined: 0.6
 - [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/cJSON.c) -- complexity: 1.0, centrality: 0.3, combined: 0.6
 - [`legacy/gopher_beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/legacy/gopher_beacon.c) -- complexity: 0.2, centrality: 0.8, combined: 0.6
 - [`legacy/v1_gopher_beacon.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/legacy/v1_gopher_beacon.c) -- complexity: 0.2, centrality: 0.8, combined: 0.6
-- [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py) -- complexity: 0.2, centrality: 0.8, combined: 0.6
 
 ## Dataflow Issues (INFERRED, review each lead)
 
