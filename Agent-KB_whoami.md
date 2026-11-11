@@ -5,7 +5,7 @@
 - Language: c
 - Symbols:
   - `go` (function, line 19) `void go(char *args, int alen)`
-- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/bof/include/syscalls.h)
+- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/bof/include/syscalls.h)
 
 ## bof/whoami/whoami.c
 - Doc: — LazyOwn RedTeam BOF (Linux/x64)  Tipos
@@ -16,9 +16,9 @@
   - `ssize_t` (type_alias, line 7) `typedef long ssize_t;`
   - `syscall3` (function, line 21) `static inline long syscall3(long n, long a1, long a2, long a3)`
   - `syscall1` (function, line 31) `static inline long syscall1(long n, long a1)`
-  - `go` (function, line 41) `void go(char *args, int alen)`
-  - `BeaconPrintf` (function, line 10) `extern void BeaconPrintf(int, const char*, ...);`
-  - `BeaconOutput` (function, line 11) `extern void BeaconOutput(int, const char*, int);`
+  - `go` (function, line 38) `void go(char *args, int alen)`
+  - `BeaconPrintf` (function, line 10) `extern void BeaconPrintf(int, const char *, ...);`
+  - `BeaconOutput` (function, line 11) `extern void BeaconOutput(int, const char *, int);`
   - `NULL` (macro, line 2) `#define NULL`
   - `CALLBACK_OUTPUT` (macro, line 3) `#define CALLBACK_OUTPUT`
   - `SYS_openat` (macro, line 14) `#define SYS_openat`

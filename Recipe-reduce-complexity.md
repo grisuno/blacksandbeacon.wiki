@@ -1,6 +1,6 @@
 # Recipe: Reduce File Complexity
 
-Target hotspot: [`beacon5.c`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/beacon5.c)
+Target hotspot: [`beacon5.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/beacon5.c)
 (complexity 0.4, centrality 1.0)
 
 1. Read dependents: `grep -n 'beacon5.c' readmenator-agent/ARCHITECTURE*.md`

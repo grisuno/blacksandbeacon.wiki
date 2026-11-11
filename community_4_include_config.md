@@ -1,68 +1,64 @@
 # include: config
 
-*Community 4 | 3 files | cohesion 0.67*
+*Community 4 | 6 files | cohesion 0.83*
 
 ## Definition
 
-This community groups 3 file(s) rooted at `include` with dominant language c (cohesion 0.67). Central symbols: `BSB_AES_KEY_BYTES`, `BSB_AES_KEY_HEX_LEN`, `BSB_CONFIG_H`, `BSB_CONFIG_PATH_DEFAULT`, `BSB_CONFIG_PATH_ENV`, `BSB_MAX_CLIENT_ID`, `BSB_MAX_URI`, `BSB_MAX_URL`. Core file: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h) (21 symbols).
+This community groups 6 file(s) rooted at `tests` with dominant language c (cohesion 0.83). Central symbols: `BSB_AES_KEY_BYTES`, `BSB_AES_KEY_HEX_LEN`, `BSB_CONFIG_H`, `BSB_CONFIG_PATH_DEFAULT`, `BSB_CONFIG_PATH_ENV`, `BSB_MAX_CLIENT_ID`, `BSB_MAX_URI`, `BSB_MAX_URL`. Core file: [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c) (28 symbols).
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c) | c | infrastructure | 20 | no |
-| [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h) | h | infrastructure | 21 | no |
-| [`tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/config_harness.c) | c | infrastructure | 1 | no |
+| [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c) | c | infrastructure | 28 | no |
+| [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.h) | h | infrastructure | 21 | no |
+| [`mutants/tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/tests/config_harness.c) | c | infrastructure | 1 | no |
+| [`tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/tests/config_harness.c) | c | infrastructure | 1 | no |
+| [`tests/test_certificate_pinning_c.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/tests/test_certificate_pinning_c.c) | c | testing | 5 | no |
+| [`tests/test_hkdf_key_derivation_c.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/tests/test_hkdf_key_derivation_c.c) | c | testing | 11 | no |
 
 ## Key Symbols
 
-- `_POSIX_C_SOURCE` (macro, [`include/config.c:13`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L13)) `#define _POSIX_C_SOURCE`
-- `slurp` (function, [`include/config.c:24`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L24)) `static char *slurp(const char *path, size_t *out_len)` - declared in the schema. Unknown keys are skipped. Missing sections fall back to safe defaults.  #def
-- `skip_ws` (function, [`include/config.c:41`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L41)) `static const char *skip_ws(const char *p, const char *end)` - fseek(f, 0, SEEK_END); long n = ftell(f); fseek(f, 0, SEEK_SET); if (n < 0) { fclose(f); return NULL
-- `read_string` (function, [`include/config.c:49`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L49)) `static int read_string(const char **pp, const char *end, char *out, size_t outsz` - Read a JSON string starting at *pp (which must point at "). On success, write the unescaped string i
-- `read_int` (function, [`include/config.c:76`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L76)) `static int read_int(const char **pp, const char *end, int *out)`
-- `read_bool` (function, [`include/config.c:92`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L92)) `static int read_bool(const char **pp, const char *end, int *out)`
-- `expect` (function, [`include/config.c:100`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L100)) `static int expect(const char **pp, const char *end, char c)` - } out = (int)(neg ? -v : v); pp = p; return 1; } static int read_bool(const char **pp, const char *e
-- `find_matching_brace` (function, [`include/config.c:109`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L109)) `static const char *find_matching_brace(const char *p, const char *end)` - Find the byte position of the matching closing brace for the * opening { at *pp. Honors string and e
-- `skip_value` (function, [`include/config.c:132`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L132)) `static const char *skip_value(const char *p, const char *end)` - Skip the next value at p (string, number, bool, null, object, array). * Returns the position just pa
-- `hex_to_bytes` (function, [`include/config.c:174`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L174)) `static int hex_to_bytes(const char *hex, uint8_t *out, size_t outlen)` - else if (ch == ']') { depth--; if (depth == 0) return p + 1; } p++; } return NULL; } if (c == 't') r
-- `parse_c2` (function, [`include/config.c:186`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L186)) `static void parse_c2(const char *p, const char *end, bsb_config_t *cfg)` - /* --- hex decode --- static int hex_to_bytes(const char *hex, uint8_t *out, size_t outlen) { size_t
-- `parse_crypto` (function, [`include/config.c:209`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L209)) `static void parse_crypto(const char *p, const char *end, bsb_config_t *cfg)`
-- `parse_timing` (function, [`include/config.c:230`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L230)) `static void parse_timing(const char *p, const char *end, bsb_config_t *cfg)`
-- `parse_network` (function, [`include/config.c:253`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L253)) `static void parse_network(const char *p, const char *end, bsb_config_t *cfg)`
-- `parse_bof` (function, [`include/config.c:289`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L289)) `static void parse_bof(const char *p, const char *end, bsb_config_t *cfg)`
-- `parse_backoff` (function, [`include/config.c:308`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L308)) `static void parse_backoff(const char *p, const char *end, bsb_config_t *cfg)`
-- `bsb_config_load` (function, [`include/config.c:328`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L328)) `int bsb_config_load(const char *path, bsb_config_t *cfg, char *err, size_t errle` - if (!expect(&p, end, ':')) return; if (!strcmp(key, "base_seconds")) { if (!read_int(&p, end, &cfg->
-- `binary_dir` (function, [`include/config.c:420`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L420)) `static const char *binary_dir(char *out, size_t outsz)` - Return the directory the running binary lives in, or NULL if we cannot resolve it (e.g. on platforms
-- `bsb_config_load_default` (function, [`include/config.c:438`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L438)) `int bsb_config_load_default(bsb_config_t *cfg, char *err, size_t errlen)`
-- `bsb_config_sleep_seconds` (function, [`include/config.c:466`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c#L466)) `int bsb_config_sleep_seconds(const bsb_config_t *cfg)`
-- `BSB_CONFIG_H` (macro, [`include/config.h:14`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L14)) `#define BSB_CONFIG_H`
-- `BSB_CONFIG_PATH_DEFAULT` (macro, [`include/config.h:19`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L19)) `#define BSB_CONFIG_PATH_DEFAULT`
-- `BSB_CONFIG_PATH_ENV` (macro, [`include/config.h:20`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L20)) `#define BSB_CONFIG_PATH_ENV`
-- `BSB_MAX_URL` (macro, [`include/config.h:21`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L21)) `#define BSB_MAX_URL`
-- `BSB_MAX_URI` (macro, [`include/config.h:22`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L22)) `#define BSB_MAX_URI`
-- `BSB_MAX_CLIENT_ID` (macro, [`include/config.h:23`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L23)) `#define BSB_MAX_CLIENT_ID`
-- `BSB_AES_KEY_HEX_LEN` (macro, [`include/config.h:24`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L24)) `#define BSB_AES_KEY_HEX_LEN`
-- `BSB_AES_KEY_BYTES` (macro, [`include/config.h:25`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L25)) `#define BSB_AES_KEY_BYTES`
-- `BSB_MAX_USER_AGENTS` (macro, [`include/config.h:26`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L26)) `#define BSB_MAX_USER_AGENTS`
-- `BSB_USER_AGENT_LEN` (macro, [`include/config.h:27`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h#L27)) `#define BSB_USER_AGENT_LEN`
+- `_POSIX_C_SOURCE` (macro, [`include/config.c:13`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L13)) `#define _POSIX_C_SOURCE`
+- `slurp` (function, [`include/config.c:24`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L24)) `static char *slurp(const char *path, size_t *out_len)` - declared in the schema. Unknown keys are skipped. Missing sections fall back to safe defaults.  #def
+- `skip_ws` (function, [`include/config.c:56`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L56)) `static const char *skip_ws(const char *p, const char *end)` - } if (fread(buf, 1, (size_t)n, f) != (size_t)n) { fclose(f); free(buf); return NULL; } buf[n] = '\0'
+- `read_string` (function, [`include/config.c:66`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L66)) `static int read_string(const char **pp, const char *end, char *out, size_t outsz` - Read a JSON string starting at *pp (which must point at "). On success, write the unescaped string i
+- `read_int` (function, [`include/config.c:113`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L113)) `static int read_int(const char **pp, const char *end, int *out)`
+- `read_bool` (function, [`include/config.c:137`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L137)) `static int read_bool(const char **pp, const char *end, int *out)`
+- `expect` (function, [`include/config.c:156`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L156)) `static int expect(const char **pp, const char *end, char c)` - out = 1; pp = p + 4; return 1; } if ((end - p) >= 5 && !memcmp(p, "false", 5)) { out = 0; pp = p + 5
+- `find_matching_brace` (function, [`include/config.c:167`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L167)) `static const char *find_matching_brace(const char *p, const char *end)` - Find the byte position of the matching closing brace for the * opening { at *pp. Honors string and e
+- `skip_value` (function, [`include/config.c:203`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L203)) `static const char *skip_value(const char *p, const char *end)` - Skip the next value at p (string, number, bool, null, object, array). * Returns the position just pa
+- `hex_to_bytes` (function, [`include/config.c:269`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L269)) `static int hex_to_bytes(const char *hex, uint8_t *out, size_t outlen)` - if (c == 't') return p + 4; if (c == 'f') return p + 5; if (c == 'n') return p + 4; /* number while
+- `HKDF_SALT` (macro, [`include/config.c:288`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L288)) `#define HKDF_SALT`
+- `HKDF_INFO_ENC` (macro, [`include/config.c:289`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L289)) `#define HKDF_INFO_ENC`
+- `HKDF_INFO_HMAC` (macro, [`include/config.c:290`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L290)) `#define HKDF_INFO_HMAC`
+- `hmac_sha256` (function, [`include/config.c:292`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L292)) `static void hmac_sha256(const uint8_t *key, size_t key_len, const uint8_t *data,`
+- `hkdf_extract` (function, [`include/config.c:299`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L299)) `static void hkdf_extract(const uint8_t *salt, size_t salt_len, const uint8_t *ik`
+- `hkdf_expand` (function, [`include/config.c:305`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L305)) `static void hkdf_expand(const uint8_t *prk, size_t prk_len, const uint8_t *info,`
+- `hkdf_sha256` (function, [`include/config.c:337`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L337)) `static void hkdf_sha256(const uint8_t *ikm, size_t ikm_len, const uint8_t *salt,`
+- `derive_keys_from_master` (function, [`include/config.c:345`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L345)) `static void derive_keys_from_master(bsb_config_t *cfg)`
+- `parse_c2` (function, [`include/config.c:375`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L375)) `static void parse_c2(const char *p, const char *end, bsb_config_t *cfg)` - } uint8_t salt[] = HKDF_SALT; uint8_t info_enc[] = HKDF_INFO_ENC; uint8_t info_hmac[] = HKDF_INFO_HM
+- `parse_crypto` (function, [`include/config.c:419`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L419)) `static void parse_crypto(const char *p, const char *end, bsb_config_t *cfg)`
+- `parse_timing` (function, [`include/config.c:474`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L474)) `static void parse_timing(const char *p, const char *end, bsb_config_t *cfg)`
+- `parse_network` (function, [`include/config.c:518`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L518)) `static void parse_network(const char *p, const char *end, bsb_config_t *cfg)`
+- `parse_bof` (function, [`include/config.c:586`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L586)) `static void parse_bof(const char *p, const char *end, bsb_config_t *cfg)`
+- `parse_backoff` (function, [`include/config.c:620`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L620)) `static void parse_backoff(const char *p, const char *end, bsb_config_t *cfg)`
+- `bsb_config_load` (function, [`include/config.c:655`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L655)) `int bsb_config_load(const char *path, bsb_config_t *cfg, char *err, size_t errle` - } else { p = skip_value(p, end); if (!p) return; } p = skip_ws(p, end); if (p < end && *p == ',') p+
+- `binary_dir` (function, [`include/config.c:798`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L798)) `static const char *binary_dir(char *out, size_t outsz)` - Return the directory the running binary lives in, or NULL if we cannot resolve it (e.g. on platforms
+- `bsb_config_load_default` (function, [`include/config.c:820`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L820)) `int bsb_config_load_default(bsb_config_t *cfg, char *err, size_t errlen)`
+- `bsb_config_sleep_seconds` (function, [`include/config.c:853`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c#L853)) `int bsb_config_sleep_seconds(const bsb_config_t *cfg)`
+- `BSB_CONFIG_H` (macro, [`include/config.h:14`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.h#L14)) `#define BSB_CONFIG_H`
+- `BSB_CONFIG_PATH_DEFAULT` (macro, [`include/config.h:19`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.h#L19)) `#define BSB_CONFIG_PATH_DEFAULT`
 
 ## Internal vs External Edges
 
-- Internal resolved imports (EXTRACTED): 2
+- Internal resolved imports (EXTRACTED): 5
 - Cross-boundary resolved imports (EXTRACTED): 1
 
 ## Connections
 
 - [EXTRACTED] depends_on community 0 <-> 4 (strength 0.9): Extracted import edge crosses communities: include/beacon_common.h imports include/config.h.
-- [INFERRED] shares_context community 2 <-> 4 (strength 0.5): Inferred shared context (language c) with no import path between community 2 (bof/include) and community 4 (include: config).
-- [INFERRED] shares_context community 3 <-> 4 (strength 0.5): Inferred shared context (layer infrastructure) with no import path between community 3 (include: server) and community 4 (include: config).
-- [INFERRED] shares_context community 4 <-> 5 (strength 0.5): Inferred shared context (language c) with no import path between community 4 (include: config) and community 5 (include: aes_cfb).
-- [INFERRED] bridges community 1 <-> 4 (strength 0.4): Inferred cross-community bridge: bof.c reaches include/config.c in 7 hops.
-- [INFERRED] bridges community 1 <-> 4 (strength 0.4): Inferred cross-community bridge: bof.c reaches tests/config_harness.c in 7 hops.
-- [INFERRED] bridges community 1 <-> 4 (strength 0.4): Inferred cross-community bridge: beacon.h reaches include/config.c in 6 hops.
-- [INFERRED] bridges community 1 <-> 4 (strength 0.4): Inferred cross-community bridge: beacon.h reaches tests/config_harness.c in 6 hops.
-- [INFERRED] bridges community 1 <-> 4 (strength 0.4): Inferred cross-community bridge: bof.c reaches include/config.h in 6 hops.
+- [INFERRED] duplicates community 4 <-> 24 (strength 0.56): Inferred duplicated scope: communities 4 and 24 share 25 symbols (Jaccard 0.40), e.g. `_POSIX_C_SOURCE`, `bsb_bof_t`, `bsb_c2_t`, `bsb_config_load`, `bsb_config_load_default`, `bsb_config_sleep_seconds`. Candidate for consolidation.
 
 ## Risks
 
@@ -70,12 +66,15 @@ This community groups 3 file(s) rooted at `include` with dominant language c (co
 
 ## Open Questions
 
-- Why do 3 file(s) lack file-level docs (e.g. [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c))? What purpose do they serve?
+- Why do 6 file(s) lack file-level docs (e.g. [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c))? What purpose do they serve?
 - What would break if the most connected file in include: config changed?
-- Should include: config be split, given cohesion 0.67?
+- Should include: config be split, given cohesion 0.83?
 
 ## Sources
 
-- [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.c)
-- [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/include/config.h)
-- [`tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/2e53f8059ea9925bca12dcec0428e082fa88034d/tests/config_harness.c)
+- [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.c)
+- [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/include/config.h)
+- [`mutants/tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/mutants/tests/config_harness.c)
+- [`tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/tests/config_harness.c)
+- [`tests/test_certificate_pinning_c.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/tests/test_certificate_pinning_c.c)
+- [`tests/test_hkdf_key_derivation_c.c`](https://github.com/grisuno/blacksandbeacon/blob/069cd0c48de9caa72cd07e2713d4a11577a51f07/tests/test_hkdf_key_derivation_c.c)
