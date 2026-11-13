@@ -8,7 +8,7 @@
   - `execute_command` (function, line 104) `static char *execute_command(const bsb_config_t *cfg, const char *command)`
   - `main` (function, line 167) `int main(void)`
   - `_GNU_SOURCE` (macro, line 13) `#define _GNU_SOURCE`
-- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h)
+- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.h)
 
 ## beacons/v2/beacon.c
 - Layer: utility
@@ -25,7 +25,7 @@
   - `DISCOVERY_INTERVAL` (macro, line 29) `#define DISCOVERY_INTERVAL`
   - `MAX_TTL` (macro, line 30) `#define MAX_TTL`
   - `MESH_MSG_SIZE` (macro, line 31) `#define MESH_MSG_SIZE`
-- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h)
+- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.h)
 
 ## beacons/v3/beacon.c
 - Layer: utility
@@ -40,7 +40,7 @@
   - `execute_command` (function, line 142) `static char *execute_command(const bsb_config_t *cfg, const char *command)`
   - `main` (function, line 205) `int main(void)`
   - `_GNU_SOURCE` (macro, line 12) `#define _GNU_SOURCE`
-- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h)
+- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.h)
 
 ## bof/suid_enum/bof.c
 - Doc: linux_stat: #include "beacon_api.h" #include "syscalls.h" /* getdents64 syscall number (x86_64)...
@@ -62,7 +62,7 @@
   - `DT_UNKNOWN` (macro, line 30) `#define DT_UNKNOWN`
   - `DT_DIR` (macro, line 31) `#define DT_DIR`
   - `DT_LNK` (macro, line 32) `#define DT_LNK`
-- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/bof/include/syscalls.h)
+- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof/include/syscalls.h)
 
 ## config/generate_parsers.py
 - Doc: Config Parser Generator for Black Sand Beacon  Reads config/schema.json (JSON Schema Draft 7)...

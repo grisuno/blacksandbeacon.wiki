@@ -4,22 +4,22 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `BOF_API_VERSIONING_H`, `bof_api_versioning_process`. Core file: [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_api_versioning.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: BOF API Versioning.
+This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `BOF_API_VERSIONING_H`, `bof_api_versioning_process`. Core file: [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_api_versioning.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: BOF API Versioning.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_api_versioning.h) | h | presentation | 2 | no |
-| [`mutants/src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/bof_api_versioning.c) | c | presentation | 1 | yes |
-| [`src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/bof_api_versioning.c) | c | presentation | 1 | yes |
+| [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_api_versioning.h) | h | presentation | 2 | no |
+| [`mutants/src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/bof_api_versioning.c) | c | presentation | 1 | yes |
+| [`src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/bof_api_versioning.c) | c | presentation | 1 | yes |
 
 ## Key Symbols
 
-- `BOF_API_VERSIONING_H` (macro, [`include/bof_api_versioning.h:2`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_api_versioning.h#L2)) `#define BOF_API_VERSIONING_H`
-- `bof_api_versioning_process` (function, [`include/bof_api_versioning.h:4`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_api_versioning.h#L4)) `bool bof_api_versioning_process(void);`
-- `bof_api_versioning_process` (function, [`mutants/src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/bof_api_versioning.c#L6)) `bool bof_api_versioning_process(void)`
-- `bof_api_versioning_process` (function, [`src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/bof_api_versioning.c#L6)) `bool bof_api_versioning_process(void)`
+- `BOF_API_VERSIONING_H` (macro, [`include/bof_api_versioning.h:2`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_api_versioning.h#L2)) `#define BOF_API_VERSIONING_H`
+- `bof_api_versioning_process` (function, [`include/bof_api_versioning.h:4`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_api_versioning.h#L4)) `bool bof_api_versioning_process(void);`
+- `bof_api_versioning_process` (function, [`mutants/src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/bof_api_versioning.c#L6)) `bool bof_api_versioning_process(void)`
+- `bof_api_versioning_process` (function, [`src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/bof_api_versioning.c#L6)) `bool bof_api_versioning_process(void)`
 
 ## Internal vs External Edges
 
@@ -36,12 +36,12 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_api_versioning.h))? What purpose do they serve?
+- Why do 1 file(s) lack file-level docs (e.g. [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_api_versioning.h))? What purpose do they serve?
 - What would break if the most connected file in mutants/src: bof_api_versioning changed?
 - Should mutants/src: bof_api_versioning be split, given cohesion 1.00?
 
 ## Sources
 
-- [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/bof_api_versioning.h)
-- [`mutants/src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/bof_api_versioning.c)
-- [`src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/bof_api_versioning.c)
+- [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_api_versioning.h)
+- [`mutants/src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/bof_api_versioning.c)
+- [`src/bof_api_versioning.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/bof_api_versioning.c)

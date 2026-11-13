@@ -7,7 +7,7 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `command_execution_via_execve_process` (function, line 4) `bool command_execution_via_execve_process(void);`
   - `COMMAND_EXECUTION_VIA_EXECVE_H` (macro, line 2) `#define COMMAND_EXECUTION_VIA_EXECVE_H`
-- Imported by: [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/command_execution_via_execve.c), [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/command_execution_via_execve.c)
+- Imported by: [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/command_execution_via_execve.c), [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/command_execution_via_execve.c)
 
 ## include/config.c
 - Doc: slurp: declared in the schema.
@@ -42,7 +42,7 @@ Previous: [KB_include.md](Agent-KB_include)
   - `HKDF_SALT` (macro, line 288) `#define HKDF_SALT`
   - `HKDF_INFO_ENC` (macro, line 289) `#define HKDF_INFO_ENC`
   - `HKDF_INFO_HMAC` (macro, line 290) `#define HKDF_INFO_HMAC`
-- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config.h)
+- Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/config.h)
 
 ## include/config.h
 - Doc: bsb_config_load: Load config from path.
@@ -70,7 +70,7 @@ Previous: [KB_include.md](Agent-KB_include)
   - `BSB_MAX_USER_AGENTS` (macro, line 26) `#define BSB_MAX_USER_AGENTS`
   - `BSB_USER_AGENT_LEN` (macro, line 27) `#define BSB_USER_AGENT_LEN`
   - `BSB_REPORT_URI_DEFAULT` (macro, line 28) `#define BSB_REPORT_URI_DEFAULT`
-- Imported by: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/beacon_common.h), [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config.c), [`mutants/tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/tests/config_harness.c), [`tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/config_harness.c), [`tests/test_certificate_pinning_c.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/test_certificate_pinning_c.c), [`tests/test_hkdf_key_derivation_c.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/test_hkdf_key_derivation_c.c)
+- Imported by: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.h), [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/config.c), [`mutants/tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/tests/config_harness.c), [`tests/config_harness.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/config_harness.c), [`tests/test_certificate_pinning_c.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_certificate_pinning_c.c), [`tests/test_hkdf_key_derivation_c.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation_c.c)
 
 ## include/config_autogen.c
 - Doc: slurp: Auto-generated C config parser from config/schema.json DO NOT EDIT MANUALLY - run...
@@ -95,7 +95,7 @@ Previous: [KB_include.md](Agent-KB_include)
   - `parse_server` (function, line 350) `static void parse_server(const char *p, const char *end, bsb_config_t *cfg)`
   - `bsb_config_load` (function, line 375) `int bsb_config_load(const char *path, bsb_config_t *cfg, char *err, size_t errlen)`
   - `_POSIX_C_SOURCE` (macro, line 5) `#define _POSIX_C_SOURCE`
-- Depends on: [`include/config_autogen.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config_autogen.h)
+- Depends on: [`include/config_autogen.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/config_autogen.h)
 
 ## include/config_autogen.h
 - Doc: bsb_config_load: } bsb_server_t; typedef struct { bsb_c2_t c2; bsb_crypto_t crypto; bsb_timing_t...
@@ -114,7 +114,7 @@ Previous: [KB_include.md](Agent-KB_include)
   - `bsb_config_load_default` (function, line 72) `int bsb_config_load_default(bsb_config_t *cfg, char *err, size_t errlen);`
   - `bsb_config_sleep_seconds` (function, line 75) `int bsb_config_sleep_seconds(const bsb_config_t *cfg);`
   - `BSB_CONFIG_AUTOGEN_H` (macro, line 6) `#define BSB_CONFIG_AUTOGEN_H`
-- Imported by: [`include/config_autogen.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/config_autogen.c)
+- Imported by: [`include/config_autogen.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/config_autogen.c)
 
 ## include/config_py.py
 - Doc: Python loader for BSB JSON config files.
@@ -124,7 +124,7 @@ Previous: [KB_include.md](Agent-KB_include)
   - `_derive_keys` (function, line 65) `def _derive_keys(master_key_bytes)`
   - `_deep_merge` (function, line 84) `def _deep_merge(base, overlay)`
   - `load_config` (function, line 94) `def load_config(path)`
-- Imported by: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/c2/server.py), [`mutants/tests/test_certificate_pinning.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/tests/test_certificate_pinning.py), [`tests/test_c2_beacon_bof_integration.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/test_c2_beacon_bof_integration.py), [`tests/test_certificate_pinning.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/test_certificate_pinning.py), [`tests/test_hkdf_key_derivation.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/test_hkdf_key_derivation.py), [`tests/test_iv_generation.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/test_iv_generation.py), [`tests/test_replay_protection.py`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/tests/test_replay_protection.py)
+- Imported by: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py), [`mutants/tests/test_certificate_pinning.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/tests/test_certificate_pinning.py), [`tests/test_c2_beacon_bof_integration.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_c2_beacon_bof_integration.py), [`tests/test_certificate_pinning.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_certificate_pinning.py), [`tests/test_hkdf_key_derivation.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation.py), [`tests/test_iv_generation.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_iv_generation.py), [`tests/test_replay_protection.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_replay_protection.py)
 
 ## include/config_py_autogen.py
 - Doc: Auto-generated Python config loader from config/schema.json DO NOT EDIT MANUALLY - run...
@@ -148,7 +148,7 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `hkdf_key_derivation_process` (function, line 4) `bool hkdf_key_derivation_process(void);`
   - `HKDF_KEY_DERIVATION_H` (macro, line 2) `#define HKDF_KEY_DERIVATION_H`
-- Imported by: [`mutants/src/hkdf_key_derivation.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/hkdf_key_derivation.c), [`src/hkdf_key_derivation.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/hkdf_key_derivation.c)
+- Imported by: [`mutants/src/hkdf_key_derivation.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/hkdf_key_derivation.c), [`src/hkdf_key_derivation.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/hkdf_key_derivation.c)
 
 ## include/iv_generation_with_entropy_verification.h
 - Layer: utility
@@ -156,7 +156,7 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `iv_generation_with_entropy_verification_process` (function, line 4) `bool iv_generation_with_entropy_verification_process(void);`
   - `IV_GENERATION_WITH_ENTROPY_VERIFICATION_H` (macro, line 2) `#define IV_GENERATION_WITH_ENTROPY_VERIFICATION_H`
-- Imported by: [`mutants/src/iv_generation_with_entropy_verification.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/iv_generation_with_entropy_verification.c), [`src/iv_generation_with_entropy_verification.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/iv_generation_with_entropy_verification.c)
+- Imported by: [`mutants/src/iv_generation_with_entropy_verification.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/iv_generation_with_entropy_verification.c), [`src/iv_generation_with_entropy_verification.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/iv_generation_with_entropy_verification.c)
 
 ## include/mutation_testing_integration.h
 - Layer: testing
@@ -164,7 +164,7 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `mutation_testing_integration_process` (function, line 4) `bool mutation_testing_integration_process(void);`
   - `MUTATION_TESTING_INTEGRATION_H` (macro, line 2) `#define MUTATION_TESTING_INTEGRATION_H`
-- Imported by: [`mutants/src/mutation_testing_integration.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/mutation_testing_integration.c), [`src/mutation_testing_integration.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/mutation_testing_integration.c)
+- Imported by: [`mutants/src/mutation_testing_integration.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/mutation_testing_integration.c), [`src/mutation_testing_integration.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/mutation_testing_integration.c)
 
 ## include/pre-commit_+_ci_hardening.h
 - Layer: utility
@@ -179,7 +179,7 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `replay_protection_process` (function, line 4) `bool replay_protection_process(void);`
   - `REPLAY_PROTECTION_H` (macro, line 2) `#define REPLAY_PROTECTION_H`
-- Imported by: [`mutants/src/replay_protection.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/replay_protection.c), [`src/replay_protection.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/replay_protection.c)
+- Imported by: [`mutants/src/replay_protection.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/replay_protection.c), [`src/replay_protection.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/replay_protection.c)
 
 ## include/socks5___http_proxy_support.h
 - Layer: presentation
@@ -187,7 +187,7 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `socks5___http_proxy_support_process` (function, line 4) `bool socks5___http_proxy_support_process(void);`
   - `SOCKS5___HTTP_PROXY_SUPPORT_H` (macro, line 2) `#define SOCKS5___HTTP_PROXY_SUPPORT_H`
-- Imported by: [`mutants/src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/socks5___http_proxy_support.c), [`src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/socks5___http_proxy_support.c)
+- Imported by: [`mutants/src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/socks5___http_proxy_support.c), [`src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/socks5___http_proxy_support.c)
 
 ## include/structured_jsonl_logging.h
 - Layer: infrastructure
@@ -195,7 +195,7 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `structured_jsonl_logging_process` (function, line 4) `bool structured_jsonl_logging_process(void);`
   - `STRUCTURED_JSONL_LOGGING_H` (macro, line 2) `#define STRUCTURED_JSONL_LOGGING_H`
-- Imported by: [`mutants/src/structured_jsonl_logging.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/structured_jsonl_logging.c), [`src/structured_jsonl_logging.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/structured_jsonl_logging.c)
+- Imported by: [`mutants/src/structured_jsonl_logging.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/structured_jsonl_logging.c), [`src/structured_jsonl_logging.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/structured_jsonl_logging.c)
 
 ## include/tls_client_certificate_authentication.h
 - Layer: infrastructure
@@ -203,7 +203,7 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `tls_client_certificate_authentication_process` (function, line 4) `bool tls_client_certificate_authentication_process(void);`
   - `TLS_CLIENT_CERTIFICATE_AUTHENTICATION_H` (macro, line 2) `#define TLS_CLIENT_CERTIFICATE_AUTHENTICATION_H`
-- Imported by: [`mutants/src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/tls_client_certificate_authentication.c), [`src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/tls_client_certificate_authentication.c)
+- Imported by: [`mutants/src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/tls_client_certificate_authentication.c), [`src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/tls_client_certificate_authentication.c)
 
 ## include/unified_config_schema.h
 - Layer: infrastructure
@@ -211,5 +211,5 @@ Previous: [KB_include.md](Agent-KB_include)
 - Symbols:
   - `unified_config_schema_process` (function, line 4) `bool unified_config_schema_process(void);`
   - `UNIFIED_CONFIG_SCHEMA_H` (macro, line 2) `#define UNIFIED_CONFIG_SCHEMA_H`
-- Imported by: [`mutants/src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/unified_config_schema.c), [`src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/unified_config_schema.c)
+- Imported by: [`mutants/src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/unified_config_schema.c), [`src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/unified_config_schema.c)
 

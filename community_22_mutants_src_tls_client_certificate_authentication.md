@@ -4,22 +4,22 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `TLS_CLIENT_CERTIFICATE_AUTHENTICATION_H`, `tls_client_certificate_authentication_process`. Core file: [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/tls_client_certificate_authentication.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: TLS Client Certificate Authentication.
+This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `TLS_CLIENT_CERTIFICATE_AUTHENTICATION_H`, `tls_client_certificate_authentication_process`. Core file: [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/tls_client_certificate_authentication.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: TLS Client Certificate Authentication.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/tls_client_certificate_authentication.h) | h | infrastructure | 2 | no |
-| [`mutants/src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/tls_client_certificate_authentication.c) | c | infrastructure | 1 | yes |
-| [`src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/tls_client_certificate_authentication.c) | c | infrastructure | 1 | yes |
+| [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/tls_client_certificate_authentication.h) | h | infrastructure | 2 | no |
+| [`mutants/src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/tls_client_certificate_authentication.c) | c | infrastructure | 1 | yes |
+| [`src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/tls_client_certificate_authentication.c) | c | infrastructure | 1 | yes |
 
 ## Key Symbols
 
-- `TLS_CLIENT_CERTIFICATE_AUTHENTICATION_H` (macro, [`include/tls_client_certificate_authentication.h:2`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/tls_client_certificate_authentication.h#L2)) `#define TLS_CLIENT_CERTIFICATE_AUTHENTICATION_H`
-- `tls_client_certificate_authentication_process` (function, [`include/tls_client_certificate_authentication.h:4`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/tls_client_certificate_authentication.h#L4)) `bool tls_client_certificate_authentication_process(void);`
-- `tls_client_certificate_authentication_process` (function, [`mutants/src/tls_client_certificate_authentication.c:6`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/tls_client_certificate_authentication.c#L6)) `bool tls_client_certificate_authentication_process(void)`
-- `tls_client_certificate_authentication_process` (function, [`src/tls_client_certificate_authentication.c:6`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/tls_client_certificate_authentication.c#L6)) `bool tls_client_certificate_authentication_process(void)`
+- `TLS_CLIENT_CERTIFICATE_AUTHENTICATION_H` (macro, [`include/tls_client_certificate_authentication.h:2`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/tls_client_certificate_authentication.h#L2)) `#define TLS_CLIENT_CERTIFICATE_AUTHENTICATION_H`
+- `tls_client_certificate_authentication_process` (function, [`include/tls_client_certificate_authentication.h:4`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/tls_client_certificate_authentication.h#L4)) `bool tls_client_certificate_authentication_process(void);`
+- `tls_client_certificate_authentication_process` (function, [`mutants/src/tls_client_certificate_authentication.c:6`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/tls_client_certificate_authentication.c#L6)) `bool tls_client_certificate_authentication_process(void)`
+- `tls_client_certificate_authentication_process` (function, [`src/tls_client_certificate_authentication.c:6`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/tls_client_certificate_authentication.c#L6)) `bool tls_client_certificate_authentication_process(void)`
 
 ## Internal vs External Edges
 
@@ -36,12 +36,12 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/tls_client_certificate_authentication.h))? What purpose do they serve?
+- Why do 1 file(s) lack file-level docs (e.g. [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/tls_client_certificate_authentication.h))? What purpose do they serve?
 - What would break if the most connected file in mutants/src: tls_client_certificate_authentication changed?
 - Should mutants/src: tls_client_certificate_authentication be split, given cohesion 1.00?
 
 ## Sources
 
-- [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/include/tls_client_certificate_authentication.h)
-- [`mutants/src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/mutants/src/tls_client_certificate_authentication.c)
-- [`src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/a1d17f5775d6c829c8d291ee966881ba8190e45d/src/tls_client_certificate_authentication.c)
+- [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/tls_client_certificate_authentication.h)
+- [`mutants/src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/tls_client_certificate_authentication.c)
+- [`src/tls_client_certificate_authentication.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/tls_client_certificate_authentication.c)
