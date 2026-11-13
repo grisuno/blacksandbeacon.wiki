@@ -53,6 +53,6 @@
 - Layer: utility
 - Language: py
 - Symbols:
-  - `hkdf_sha256` (function, line 35) `def hkdf_sha256(ikm, salt, info, length)`
-  - `_fetch_and_decode` (function, line 46) `def _fetch_and_decode(url, token, path, tls_ctx)`
-  - `main` (function, line 56) `def main()`
+  - `hkdf_sha256` (function, line 37) `def hkdf_sha256(ikm, salt, info, length)`
+  - `_fetch_and_decode` (function, line 48) `def _fetch_and_decode(url, token, path, tls_ctx)`
+  - `main` (function, line 67) `def main()`

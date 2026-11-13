@@ -188,8 +188,8 @@ Imported by: [`mutants/tests/test_c2_server.py`](https://github.com/grisuno/blac
 - `main` (function) [`c2/server.py:847`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L847) `def main()` -- Start C2 server.
 
 ## c2/stage_payload.py
-- `hkdf_sha256` (function) [`c2/stage_payload.py:35`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py#L35) `def hkdf_sha256(ikm, salt, info, length)` -- RFC 5869 HKDF extract+expand (stdlib only, mirrors c2/server.py).
-- `main` (function) [`c2/stage_payload.py:56`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py#L56) `def main()`
+- `hkdf_sha256` (function) [`c2/stage_payload.py:37`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py#L37) `def hkdf_sha256(ikm, salt, info, length)` -- RFC 5869 HKDF extract+expand (stdlib only, mirrors c2/server.py).
+- `main` (function) [`c2/stage_payload.py:67`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py#L67) `def main()`
 
 ## cJSON.c
 Depends on: [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/cJSON.h)

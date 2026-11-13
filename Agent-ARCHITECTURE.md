@@ -105,7 +105,7 @@
 - [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof/include/beacon_api.h) -> stdarg.h, stddef.h, stdint.h
 - [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof/include/syscalls.h) -> stddef.h
 - [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py) -> base64, concurrent.futures, cryptography.hazmat.backends, cryptography.hazmat.primitives.ciphers, csv, hashlib, hmac, json, logging, os, pathlib, socket, ssl, subprocess, sys, threading, time, typing, urllib.parse
-- [`c2/stage_payload.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py) -> base64, hashlib, hmac, json, os, ssl, urllib.request
+- [`c2/stage_payload.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py) -> base64, hashlib, hmac, json, os, ssl, sys, urllib.error, urllib.request
 - [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/cJSON.c) -> ctype.h, float.h, limits.h, locale.h, math.h, stdio.h, stdlib.h, string.h
 - [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/cJSON.h) -> stddef.h
 - [`config/generate_parsers.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/config/generate_parsers.py) -> json, pathlib, sys, typing

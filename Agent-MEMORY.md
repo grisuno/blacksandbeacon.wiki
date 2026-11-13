@@ -60,7 +60,7 @@ Declared:
 
 Measured baseline:
 - c: 92 files, 843 symbols; docstrings on 28% of symbols; functions snake_case (62%); types PascalCase (60%); median file 27 lines, max 3260.
-- py: 53 files, 400 symbols; docstrings on 68% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 887.
+- py: 53 files, 400 symbols; docstrings on 68% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 893.
 - h: 31 files, 329 symbols; docstrings on 15% of symbols; functions snake_case (54%); types PascalCase (10%); median file 6 lines, max 344.
 - sh: 2 files, 0 symbols; median file 34 lines, max 34.
 - Tests: 68 files under mutants/tests, tests; follow the existing naming (e.g. `test_async_i_o_for_beacon.py`).
@@ -91,4 +91,5 @@ Append with `readmenator . remember "<note>" --kind <kind>` (kinds: business, de
 <!-- readmenator:memory:notes:begin -->
 - 2026-11-11 [decision] Boy-scout round (post-HackTricks audit): fixed BOF round-trip broken by base64-encoded BOF serving not decoded in beacon download_bof (root cause of empty BOF output at C2; HackTricks' fork/COW finding was about legacy beacon3.c, current loader in include/beacon_common.c forks with MAP_SHARED output + crash guard). Trampolines now RW->RX (W^X), verified 0 RWX mappings at runtime via strace. Un-skipped tests/test_c2_beacon_bof_integration.py round-trip regression (beof:whoami -> '[whoami] uid=...
 - 2026-11-11 [decision] Second boy-scout round: (1) call_bof_isolated now force-aligns rsp to 16 in the asm block itself (save rsp in scratch slot, and -16, call, restore) — fixes movaps SIGSEGV in -O0/debug builds of beacon_common; -O2 unchanged. (2) Fixed dead-on-arrival cert pinning: config stores 64-hex but CURLOPT_PINNEDPUBLICKEY requires sha256//<b64>; added bsb_curl_pin_format conversion in https_request (verified empirically: raw hex pin always rejected by curl). (3) Un-skipped 2 cert-pinning integration tes...
+- 2026-11-13 [decision] Staging contract added: GET /stage/beacon/<token> and /stage/config/<token> in c2/server.py. Packing = 3 XOR layers with keys derived from token via HKDF-SHA256 (salt blacksandbeacon-stage-v1, info stage-l1/2/3) — no key material on the wire. Server serves TLS when server.tls_cert/tls_key set. Stager c2/stage_payload.py (stdlib-only) fetch+decode in RAM, memfd_create + execve, beacon gets config via BSB_CONFIG=/proc/self/fd/N (memfd without CLOEXEC). Startup prints + clipboard-copies one-line...
 <!-- readmenator:memory:notes:end -->
