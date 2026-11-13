@@ -751,10 +751,10 @@ Taint analysis traces how dangerous imports propagate through the codebase via t
   Path: test_bof_compile.py
 - `test_c2_beacon_bof_integration.py` imports `subprocess` (0 hop to `test_c2_beacon_bof_integration.py`) [high]
   Path: test_c2_beacon_bof_integration.py
-- `test_c2_beacon_bof_integration.py` imports `subprocess` (1 hop to `config_py.py`) [high]
-  Path: test_c2_beacon_bof_integration.py -> config_py.py
 - `test_c2_beacon_bof_integration.py` imports `subprocess` (1 hop to `server.py`) [high]
   Path: test_c2_beacon_bof_integration.py -> server.py
+- `test_c2_beacon_bof_integration.py` imports `subprocess` (1 hop to `config_py.py`) [high]
+  Path: test_c2_beacon_bof_integration.py -> config_py.py
 - `test_certificate_pinning.py` imports `subprocess` (0 hop to `test_certificate_pinning.py`) [high]
   Path: test_certificate_pinning.py
 
