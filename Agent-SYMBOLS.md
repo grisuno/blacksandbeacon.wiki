@@ -232,36 +232,38 @@ Pages: [SYMBOLS.md](Agent-SYMBOLS), [SYMBOLS_p2.md](Agent-SYMBOLS_p2), [SYMBOLS_
 | `ssize_t` | type_alias | [`bof/whoami/whoami.c:7`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof/whoami/whoami.c#L7) | `typedef long ssize_t;` |
 | `syscall1` | function | [`bof/whoami/whoami.c:31`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof/whoami/whoami.c#L31) | `static inline long syscall1(long n, long a1)` |
 | `syscall3` | function | [`bof/whoami/whoami.c:21`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof/whoami/whoami.c#L21) | `static inline long syscall3(long n, long a1, long a2, long a3)` |
-| `C2State` | class | [`c2/server.py:444`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L444) | `class C2State` |
-| `__init__` | method | [`c2/server.py:447`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L447) | `def __init__(self, cfg)` |
-| `_http_response` | function | [`c2/server.py:740`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L740) | `def _http_response(body, status)` |
-| `_is_http_line` | function | [`c2/server.py:675`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L675) | `def _is_http_line(line)` |
-| `_is_http_request` | function | [`c2/server.py:681`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L681) | `def _is_http_request(raw)` |
-| `_read_request` | function | [`c2/server.py:692`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L692) | `def _read_request(conn)` |
-| `build_stage_oneliner` | function | [`c2/server.py:404`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L404) | `def build_stage_oneliner(cfg)` |
-| `command_injector` | function | [`c2/server.py:824`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L824) | `def command_injector(state)` |
-| `compute_hmac` | function | [`c2/server.py:132`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L132) | `def compute_hmac(key, data)` |
-| `copy_to_clipboard` | function | [`c2/server.py:421`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L421) | `def copy_to_clipboard(text)` |
-| `decrypt_data` | function | [`c2/server.py:200`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L200) | `def decrypt_data(b64_data, key, hmac_key, use_hmac)` |
-| `decrypt_data_replay` | function | [`c2/server.py:223`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L223) | `def decrypt_data_replay(b64_data, key, hmac_key, use_hmac, replay_window_seconds, last_seen_counter, client_id)` |
-| `encrypt_data` | function | [`c2/server.py:143`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L143) | `def encrypt_data(data, key, hmac_key, use_hmac)` |
-| `encrypt_data_replay` | function | [`c2/server.py:166`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L166) | `def encrypt_data_replay(data, key, counter, timestamp, hmac_key, use_hmac)` |
-| `handle_bof` | function | [`c2/server.py:574`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L574) | `def handle_bof(state, name)` |
-| `handle_get_command` | function | [`c2/server.py:460`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L460) | `def handle_get_command(state, selector)` |
-| `handle_report` | function | [`c2/server.py:484`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L484) | `def handle_report(state, b64_payload)` |
-| `handle_request` | function | [`c2/server.py:612`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L612) | `def handle_request(state, selector)` |
-| `handle_stage` | function | [`c2/server.py:371`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L371) | `def handle_stage(state, kind, token)` |
-| `hkdf_sha256` | function | [`c2/server.py:320`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L320) | `def hkdf_sha256(ikm, salt, info, length)` |
-| `load_runtime_config` | function | [`c2/server.py:68`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L68) | `def load_runtime_config()` |
-| `main` | function | [`c2/server.py:847`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L847) | `def main()` |
-| `serve` | function | [`c2/server.py:782`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L782) | `def serve(cfg, state)` |
-| `serve_client` | function | [`c2/server.py:752`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L752) | `def serve_client(state, conn, addr)` |
-| `stage_decode` | function | [`c2/server.py:352`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L352) | `def stage_decode(body, token)` |
-| `stage_encode` | function | [`c2/server.py:344`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L344) | `def stage_encode(payload, token)` |
-| `stage_keys` | function | [`c2/server.py:332`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L332) | `def stage_keys(token)` |
-| `stage_token_ok` | function | [`c2/server.py:363`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L363) | `def stage_token_ok(state, token)` |
-| `verify_hmac` | function | [`c2/server.py:137`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L137) | `def verify_hmac(key, data, signature)` |
-| `xor_layer` | function | [`c2/server.py:338`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L338) | `def xor_layer(data, key)` |
+| `C2State` | class | [`c2/server.py:552`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L552) | `class C2State` |
+| `__init__` | method | [`c2/server.py:555`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L555) | `def __init__(self, cfg)` |
+| `_http_response` | function | [`c2/server.py:848`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L848) | `def _http_response(body, status)` |
+| `_is_http_line` | function | [`c2/server.py:783`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L783) | `def _is_http_line(line)` |
+| `_is_http_request` | function | [`c2/server.py:789`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L789) | `def _is_http_request(raw)` |
+| `_random_free_port` | function | [`c2/server.py:73`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L73) | `def _random_free_port()` |
+| `_read_request` | function | [`c2/server.py:800`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L800) | `def _read_request(conn)` |
+| `build_stage_config` | function | [`c2/server.py:449`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L449) | `def build_stage_config(state)` |
+| `build_stage_oneliner` | function | [`c2/server.py:512`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L512) | `def build_stage_oneliner(cfg)` |
+| `command_injector` | function | [`c2/server.py:932`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L932) | `def command_injector(state)` |
+| `compute_hmac` | function | [`c2/server.py:210`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L210) | `def compute_hmac(key, data)` |
+| `copy_to_clipboard` | function | [`c2/server.py:529`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L529) | `def copy_to_clipboard(text)` |
+| `decrypt_data` | function | [`c2/server.py:278`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L278) | `def decrypt_data(b64_data, key, hmac_key, use_hmac)` |
+| `decrypt_data_replay` | function | [`c2/server.py:301`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L301) | `def decrypt_data_replay(b64_data, key, hmac_key, use_hmac, replay_window_seconds, last_seen_counter, client_id)` |
+| `encrypt_data` | function | [`c2/server.py:221`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L221) | `def encrypt_data(data, key, hmac_key, use_hmac)` |
+| `encrypt_data_replay` | function | [`c2/server.py:244`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L244) | `def encrypt_data_replay(data, key, counter, timestamp, hmac_key, use_hmac)` |
+| `handle_bof` | function | [`c2/server.py:682`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L682) | `def handle_bof(state, name)` |
+| `handle_get_command` | function | [`c2/server.py:568`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L568) | `def handle_get_command(state, selector)` |
+| `handle_report` | function | [`c2/server.py:592`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L592) | `def handle_report(state, b64_payload)` |
+| `handle_request` | function | [`c2/server.py:720`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L720) | `def handle_request(state, selector)` |
+| `handle_stage` | function | [`c2/server.py:481`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L481) | `def handle_stage(state, kind, token)` |
+| `hkdf_sha256` | function | [`c2/server.py:398`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L398) | `def hkdf_sha256(ikm, salt, info, length)` |
+| `load_runtime_config` | function | [`c2/server.py:86`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L86) | `def load_runtime_config()` |
+| `main` | function | [`c2/server.py:955`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L955) | `def main()` |
+| `serve` | function | [`c2/server.py:890`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L890) | `def serve(cfg, state)` |
+| `serve_client` | function | [`c2/server.py:860`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L860) | `def serve_client(state, conn, addr)` |
+| `stage_decode` | function | [`c2/server.py:430`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L430) | `def stage_decode(body, token)` |
+| `stage_encode` | function | [`c2/server.py:422`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L422) | `def stage_encode(payload, token)` |
+| `stage_keys` | function | [`c2/server.py:410`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L410) | `def stage_keys(token)` |
+| `stage_token_ok` | function | [`c2/server.py:441`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L441) | `def stage_token_ok(state, token)` |
+| `verify_hmac` | function | [`c2/server.py:215`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L215) | `def verify_hmac(key, data, signature)` |
+| `xor_layer` | function | [`c2/server.py:416`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py#L416) | `def xor_layer(data, key)` |
 | `_fetch_and_decode` | function | [`c2/stage_payload.py:48`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py#L48) | `def _fetch_and_decode(url, token, path, tls_ctx)` |
 | `hkdf_sha256` | function | [`c2/stage_payload.py:37`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py#L37) | `def hkdf_sha256(ikm, salt, info, length)` |
 | `main` | function | [`c2/stage_payload.py:67`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/stage_payload.py#L67) | `def main()` |
@@ -494,7 +496,5 @@ Pages: [SYMBOLS.md](Agent-SYMBOLS), [SYMBOLS_p2.md](Agent-SYMBOLS_p2), [SYMBOLS_
 | `XorWithIv` | function | [`include/aes.c:528`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/aes.c#L528) | `static void XorWithIv(uint8_t *buf, const uint8_t *Iv)` |
 | `__attribute__` | function | [`include/aes.c:11`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/aes.c#L11) | `static __attribute__((unused)) uint8_t getSBoxValue(uint8_t num)` |
 | `__attribute__` | function | [`include/aes.c:35`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/aes.c#L35) | `static __attribute__((unused)) uint8_t getSBoxInvert(uint8_t num)` |
-| `__attribute__` | function | [`include/aes.c:59`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/aes.c#L59) | `static __attribute__((unused)) uint8_t Td0(int x)` |
-| `__attribute__` | function | [`include/aes.c:63`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/aes.c#L63) | `static __attribute__((unused)) uint8_t Td1(int x)` |
 
 Next: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)

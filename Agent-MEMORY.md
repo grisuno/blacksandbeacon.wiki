@@ -2,14 +2,14 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 178 files at commit `ad6093f58ba9`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 179 files at commit `ad6093f58ba9`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
 - What it is: A Linux C2 beacon with a native in-memory ELF BOF loader, written in ([`README.md:3`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/README.md#L3))
-- Domain vocabulary (term, files): `mutants` (74), `generated` (61), `implementation` (60), `auto` (59), `beacon` (56), `bof` (52), `process` (50), `include` (49), `config` (35), `placeholder` (31), `not` (30), `output` (28), `bdd` (28), `api` (26), `run` (26)
+- Domain vocabulary (term, files): `mutants` (74), `generated` (63), `implementation` (60), `auto` (59), `beacon` (56), `bof` (52), `process` (50), `include` (49), `config` (36), `placeholder` (31), `not` (30), `bdd` (29), `output` (28), `run` (27), `key` (26)
 - Subsystem `legacy`: 20 files, core [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/cJSON.c): case_insensitive_strcmp: /* This is a safeguard to prevent copy-pasters from using incompatible...
-- Subsystem `c2`: 16 files, core [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py): Black Sand Beacon C2 Server  Gopher-style command and control server for Black Sand Beacon agents.
+- Subsystem `c2`: 17 files, core [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py): Black Sand Beacon C2 Server  Gopher-style command and control server for Black Sand Beacon agents.
 - Subsystem `bof/include`: 7 files, core [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof/include/syscalls.h): bsf_strlen: } static inline long syscall4(long n, long a1, long a2, long a3, long a4) { long...
 - Subsystem `include: aes`: 6 files, core [`include/aes.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/aes.c): tiny-AES-c (https://github.com/kokke/tiny-AES-c)
 - Subsystem `include: config`: 6 files, core [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/config.c): slurp: declared in the schema.
@@ -59,11 +59,11 @@ Declared:
 - none declared in instruction files (add them to AGENTS.md or record them in section 7)
 
 Measured baseline:
-- c: 92 files, 843 symbols; docstrings on 28% of symbols; functions snake_case (62%); types PascalCase (60%); median file 27 lines, max 3260.
-- py: 53 files, 400 symbols; docstrings on 68% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 893.
+- c: 92 files, 844 symbols; docstrings on 28% of symbols; functions snake_case (62%); types PascalCase (60%); median file 27 lines, max 3260.
+- py: 54 files, 414 symbols; docstrings on 66% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 1007.
 - h: 31 files, 329 symbols; docstrings on 15% of symbols; functions snake_case (54%); types PascalCase (10%); median file 6 lines, max 344.
 - sh: 2 files, 0 symbols; median file 34 lines, max 34.
-- Tests: 68 files under mutants/tests, tests; follow the existing naming (e.g. `test_async_i_o_for_beacon.py`).
+- Tests: 69 files under mutants/tests, tests; follow the existing naming (e.g. `test_async_i_o_for_beacon.py`).
 
 ## 5. Minimum deliverables
 
@@ -72,7 +72,7 @@ Declared:
 
 Measured baseline:
 - Tests pass: `python -m pytest -q`.
-- Docstring coverage stays at or above 36%.
+- Docstring coverage stays at or above 35%.
 - No new security findings at medium or above (current: 0).
 - No new dependency cycles (current: 0).
 - Files stay under 300 lines where possible (`readmenator . lint`).
@@ -81,7 +81,7 @@ Measured baseline:
 ## 6. Risks to respect
 
 - God nodes (changes ripple widely): [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/cJSON.h), [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py), [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/aes.h), [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.h), [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/cJSON.c)
-- Hotspots (complex and central): [`legacy/beacon5.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon5.c), [`legacy/beacon_p2p.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon_p2p.c), [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py), [`legacy/beacon6.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon6.c), [`tests/test_hkdf_key_derivation.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation.py)
+- Hotspots (complex and central): [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/c2/server.py), [`legacy/beacon_p2p.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon_p2p.c), [`legacy/beacon5.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon5.c), [`legacy/beacon6.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon6.c), [`include/beacon_common.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.c)
 - Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/readmenator-agent/SECURITY.md).
 
 ## 7. Session log (preserved across rebuilds)
@@ -92,4 +92,5 @@ Append with `readmenator . remember "<note>" --kind <kind>` (kinds: business, de
 - 2026-11-11 [decision] Boy-scout round (post-HackTricks audit): fixed BOF round-trip broken by base64-encoded BOF serving not decoded in beacon download_bof (root cause of empty BOF output at C2; HackTricks' fork/COW finding was about legacy beacon3.c, current loader in include/beacon_common.c forks with MAP_SHARED output + crash guard). Trampolines now RW->RX (W^X), verified 0 RWX mappings at runtime via strace. Un-skipped tests/test_c2_beacon_bof_integration.py round-trip regression (beof:whoami -> '[whoami] uid=...
 - 2026-11-11 [decision] Second boy-scout round: (1) call_bof_isolated now force-aligns rsp to 16 in the asm block itself (save rsp in scratch slot, and -16, call, restore) — fixes movaps SIGSEGV in -O0/debug builds of beacon_common; -O2 unchanged. (2) Fixed dead-on-arrival cert pinning: config stores 64-hex but CURLOPT_PINNEDPUBLICKEY requires sha256//<b64>; added bsb_curl_pin_format conversion in https_request (verified empirically: raw hex pin always rejected by curl). (3) Un-skipped 2 cert-pinning integration tes...
 - 2026-11-13 [decision] Staging contract added: GET /stage/beacon/<token> and /stage/config/<token> in c2/server.py. Packing = 3 XOR layers with keys derived from token via HKDF-SHA256 (salt blacksandbeacon-stage-v1, info stage-l1/2/3) — no key material on the wire. Server serves TLS when server.tls_cert/tls_key set. Stager c2/stage_payload.py (stdlib-only) fetch+decode in RAM, memfd_create + execve, beacon gets config via BSB_CONFIG=/proc/self/fd/N (memfd without CLOEXEC). Startup prints + clipboard-copies one-line...
+- 2026-11-13 [gotcha] Staging debugging: config_py.py deep-merge passes server.stage_token through correctly. Two gotchas fixed: (1) copy_to_clipboard now only fires on interactive TTY — headless server runs (tests/smoke) must not pollute the operator clipboard; (2) stage_payload exits with a clear message on HTTP 404/403: staging disabled or token mismatch, one-liner must come from the running server. Real incident: a stale server.py process loaded before stage_token was added kept serving STAGE_FORBIDDEN on :707...
 <!-- readmenator:memory:notes:end -->

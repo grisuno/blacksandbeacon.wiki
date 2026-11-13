@@ -8,7 +8,7 @@ Log each answered question here so the wiki compounds. Format: question, answer,
 
 - Status: unanswered
 
-### Q: What does server.py depend on, and what depends on it? (11 connections)
+### Q: What does server.py depend on, and what depends on it? (12 connections)
 
 - Status: unanswered
 

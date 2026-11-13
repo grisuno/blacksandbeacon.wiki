@@ -3,6 +3,9 @@ Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `aes256_cfb_encrypt` | function | [`legacy/beacon5.c:523`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon5.c#L523) | `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv,             ...` |
+| `base64_decode` | function | [`legacy/beacon5.c:497`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon5.c#L497) | `unsigned char *base64_decode(const char *input, int *len)` |
+| `base64_encode` | function | [`legacy/beacon5.c:479`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon5.c#L479) | `char *base64_encode(const unsigned char *input, int len)` |
 | `cleanup_trampolines` | function | [`legacy/beacon5.c:311`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon5.c#L311) | `static void cleanup_trampolines(void)` |
 | `create_trampoline` | function | [`legacy/beacon5.c:270`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon5.c#L270) | `static void *create_trampoline(void *target)` |
 | `download_bof` | function | [`legacy/beacon5.c:1161`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/legacy/beacon5.c#L1161) | `unsigned char *download_bof(const char *url, size_t *out_size)` |
@@ -493,8 +496,5 @@ Previous: [SYMBOLS_p2.md](Agent-SYMBOLS_p2)
 | `assert_memory_equal` | function | [`tests/test_hkdf_key_derivation_c.c:208`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation_c.c#L208) | `assert_memory_equal(crypto.encryption_key, (uint8_t[BSB_AES_KEY_BYTES])` |
 | `assert_memory_equal` | function | [`tests/test_hkdf_key_derivation_c.c:209`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation_c.c#L209) | `assert_memory_equal(crypto.hmac_key, (uint8_t[BSB_AES_KEY_BYTES])` |
 | `main` | function | [`tests/test_hkdf_key_derivation_c.c:212`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation_c.c#L212) | `int main(void)` |
-| `test_aes_key_hex_backward_compat` | function | [`tests/test_hkdf_key_derivation_c.c:55`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation_c.c#L55) | `static void test_aes_key_hex_backward_compat(void **state)` |
-| `test_crypto_struct_has_new_fields` | function | [`tests/test_hkdf_key_derivation_c.c:200`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation_c.c#L200) | `static void test_crypto_struct_has_new_fields(void **state)` |
-| `test_deterministic_derivation` | function | [`tests/test_hkdf_key_derivation_c.c:165`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/tests/test_hkdf_key_derivation_c.c#L165) | `static void test_deterministic_derivation(void **state)` |
 
 Next: [SYMBOLS_p4.md](Agent-SYMBOLS_p4)
