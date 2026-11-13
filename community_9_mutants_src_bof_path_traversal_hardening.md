@@ -4,22 +4,22 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `BOF_PATH_TRAVERSAL_HARDENING_H`, `bof_path_traversal_hardening_process`. Core file: [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_path_traversal_hardening.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: BOF Path Traversal Hardening.
+This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `BOF_PATH_TRAVERSAL_HARDENING_H`, `bof_path_traversal_hardening_process`. Core file: [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/bof_path_traversal_hardening.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: BOF Path Traversal Hardening.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_path_traversal_hardening.h) | h | utility | 2 | no |
-| [`mutants/src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/bof_path_traversal_hardening.c) | c | utility | 1 | yes |
-| [`src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/bof_path_traversal_hardening.c) | c | utility | 1 | yes |
+| [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/bof_path_traversal_hardening.h) | h | utility | 2 | no |
+| [`mutants/src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/bof_path_traversal_hardening.c) | c | utility | 1 | yes |
+| [`src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/bof_path_traversal_hardening.c) | c | utility | 1 | yes |
 
 ## Key Symbols
 
-- `BOF_PATH_TRAVERSAL_HARDENING_H` (macro, [`include/bof_path_traversal_hardening.h:2`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_path_traversal_hardening.h#L2)) `#define BOF_PATH_TRAVERSAL_HARDENING_H`
-- `bof_path_traversal_hardening_process` (function, [`include/bof_path_traversal_hardening.h:4`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_path_traversal_hardening.h#L4)) `bool bof_path_traversal_hardening_process(void);`
-- `bof_path_traversal_hardening_process` (function, [`mutants/src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/bof_path_traversal_hardening.c#L6)) `bool bof_path_traversal_hardening_process(void)`
-- `bof_path_traversal_hardening_process` (function, [`src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/bof_path_traversal_hardening.c#L6)) `bool bof_path_traversal_hardening_process(void)`
+- `BOF_PATH_TRAVERSAL_HARDENING_H` (macro, [`include/bof_path_traversal_hardening.h:2`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/bof_path_traversal_hardening.h#L2)) `#define BOF_PATH_TRAVERSAL_HARDENING_H`
+- `bof_path_traversal_hardening_process` (function, [`include/bof_path_traversal_hardening.h:4`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/bof_path_traversal_hardening.h#L4)) `bool bof_path_traversal_hardening_process(void);`
+- `bof_path_traversal_hardening_process` (function, [`mutants/src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/bof_path_traversal_hardening.c#L6)) `bool bof_path_traversal_hardening_process(void)`
+- `bof_path_traversal_hardening_process` (function, [`src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/bof_path_traversal_hardening.c#L6)) `bool bof_path_traversal_hardening_process(void)`
 
 ## Internal vs External Edges
 
@@ -36,12 +36,12 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_path_traversal_hardening.h))? What purpose do they serve?
+- Why do 1 file(s) lack file-level docs (e.g. [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/bof_path_traversal_hardening.h))? What purpose do they serve?
 - What would break if the most connected file in mutants/src: bof_path_traversal_hardening changed?
 - Should mutants/src: bof_path_traversal_hardening be split, given cohesion 1.00?
 
 ## Sources
 
-- [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/bof_path_traversal_hardening.h)
-- [`mutants/src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/bof_path_traversal_hardening.c)
-- [`src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/bof_path_traversal_hardening.c)
+- [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/bof_path_traversal_hardening.h)
+- [`mutants/src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/bof_path_traversal_hardening.c)
+- [`src/bof_path_traversal_hardening.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/bof_path_traversal_hardening.c)

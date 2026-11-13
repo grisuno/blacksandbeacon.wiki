@@ -4,22 +4,22 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `COMMAND_EXECUTION_VIA_EXECVE_H`, `command_execution_via_execve_process`. Core file: [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/command_execution_via_execve.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: Command Execution via execve.
+This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `COMMAND_EXECUTION_VIA_EXECVE_H`, `command_execution_via_execve_process`. Core file: [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/command_execution_via_execve.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: Command Execution via execve.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/command_execution_via_execve.h) | h | utility | 2 | no |
-| [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/command_execution_via_execve.c) | c | utility | 1 | yes |
-| [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/command_execution_via_execve.c) | c | utility | 1 | yes |
+| [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/command_execution_via_execve.h) | h | utility | 2 | no |
+| [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/command_execution_via_execve.c) | c | utility | 1 | yes |
+| [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/command_execution_via_execve.c) | c | utility | 1 | yes |
 
 ## Key Symbols
 
-- `COMMAND_EXECUTION_VIA_EXECVE_H` (macro, [`include/command_execution_via_execve.h:2`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/command_execution_via_execve.h#L2)) `#define COMMAND_EXECUTION_VIA_EXECVE_H`
-- `command_execution_via_execve_process` (function, [`include/command_execution_via_execve.h:4`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/command_execution_via_execve.h#L4)) `bool command_execution_via_execve_process(void);`
-- `command_execution_via_execve_process` (function, [`mutants/src/command_execution_via_execve.c:6`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/command_execution_via_execve.c#L6)) `bool command_execution_via_execve_process(void)`
-- `command_execution_via_execve_process` (function, [`src/command_execution_via_execve.c:6`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/command_execution_via_execve.c#L6)) `bool command_execution_via_execve_process(void)`
+- `COMMAND_EXECUTION_VIA_EXECVE_H` (macro, [`include/command_execution_via_execve.h:2`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/command_execution_via_execve.h#L2)) `#define COMMAND_EXECUTION_VIA_EXECVE_H`
+- `command_execution_via_execve_process` (function, [`include/command_execution_via_execve.h:4`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/command_execution_via_execve.h#L4)) `bool command_execution_via_execve_process(void);`
+- `command_execution_via_execve_process` (function, [`mutants/src/command_execution_via_execve.c:6`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/command_execution_via_execve.c#L6)) `bool command_execution_via_execve_process(void)`
+- `command_execution_via_execve_process` (function, [`src/command_execution_via_execve.c:6`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/command_execution_via_execve.c#L6)) `bool command_execution_via_execve_process(void)`
 
 ## Internal vs External Edges
 
@@ -32,20 +32,20 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Risks
 
-- [taint critical] [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/command_execution_via_execve.c) -> [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/command_execution_via_execve.c) via `exec` (0 hops)
-- [taint critical] [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/command_execution_via_execve.c) -> [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/command_execution_via_execve.h) via `exec` (1 hops)
-- [taint critical] [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/command_execution_via_execve.c) -> [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/command_execution_via_execve.c) via `exec` (0 hops)
-- [taint critical] [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/command_execution_via_execve.c) -> [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/command_execution_via_execve.h) via `exec` (1 hops)
+- [taint critical] [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/command_execution_via_execve.c) -> [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/command_execution_via_execve.c) via `exec` (0 hops)
+- [taint critical] [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/command_execution_via_execve.c) -> [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/command_execution_via_execve.h) via `exec` (1 hops)
+- [taint critical] [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/command_execution_via_execve.c) -> [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/command_execution_via_execve.c) via `exec` (0 hops)
+- [taint critical] [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/command_execution_via_execve.c) -> [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/command_execution_via_execve.h) via `exec` (1 hops)
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/command_execution_via_execve.h))? What purpose do they serve?
-- Is the dangerous import `exec` in [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/command_execution_via_execve.c) still required, or can it be isolated?
+- Why do 1 file(s) lack file-level docs (e.g. [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/command_execution_via_execve.h))? What purpose do they serve?
+- Is the dangerous import `exec` in [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/command_execution_via_execve.c) still required, or can it be isolated?
 - What would break if the most connected file in mutants/src: command_execution_via_execve changed?
 - Should mutants/src: command_execution_via_execve be split, given cohesion 1.00?
 
 ## Sources
 
-- [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/command_execution_via_execve.h)
-- [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/command_execution_via_execve.c)
-- [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/command_execution_via_execve.c)
+- [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/command_execution_via_execve.h)
+- [`mutants/src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/command_execution_via_execve.c)
+- [`src/command_execution_via_execve.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/command_execution_via_execve.c)

@@ -48,7 +48,7 @@
   - `getSBoxValue` (macro, line 177) `#define getSBoxValue(num)`
   - `Multiply` (macro, line 371) `#define Multiply(x, y)`
   - `getSBoxInvert` (macro, line 384) `#define getSBoxInvert(num)`
-- Depends on: [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/aes.h)
+- Depends on: [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/aes.h)
 
 ## aes.h
 - Doc: #define the macros below to 1/0 to enable/disable the mode of operation.
@@ -76,7 +76,7 @@
   - `AES_keyExpSize` (macro, line 27) `#define AES_keyExpSize`
   - `AES_KEYLEN` (macro, line 29) `#define AES_KEYLEN`
   - `AES_keyExpSize` (macro, line 30) `#define AES_keyExpSize`
-- Imported by: [`aes.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/aes.c)
+- Imported by: [`aes.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/aes.c)
 
 ## app.py
 - Doc: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación...
@@ -101,14 +101,14 @@
   - `CALLBACK_OUTPUT` (macro, line 9) `#define CALLBACK_OUTPUT`
   - `CALLBACK_ERROR` (macro, line 10) `#define CALLBACK_ERROR`
   - `CALLBACK_OUTPUT_OEM` (macro, line 11) `#define CALLBACK_OUTPUT_OEM`
-- Imported by: [`bof.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/bof.c)
+- Imported by: [`bof.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/bof.c)
 
 ## bof.c
 - Layer: utility
 - Language: c
 - Symbols:
   - `__attribute__` (function, line 4) `__attribute__((used)) __attribute__((visibility("default"))) void go(char *args, int alen)`
-- Depends on: [`beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/beacon.h)
+- Depends on: [`beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/beacon.h)
 
 ## cJSON.c
 - Doc: case_insensitive_strcmp: /* This is a safeguard to prevent copy-pasters from using incompatible...
@@ -259,7 +259,7 @@ cJSON_Compare(const cJSON *const a, const cJSON *const b, const cJSON_bo...`
   - `cannot_access_at_index` (macro, line 306) `#define cannot_access_at_index(buffer, index)`
   - `buffer_at_offset` (macro, line 308) `#define buffer_at_offset(buffer)`
   - `cjson_min` (macro, line 1256) `#define cjson_min(a, b)`
-- Depends on: [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/cJSON.h)
+- Depends on: [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/cJSON.h)
 
 ## cJSON.h
 - Doc: cJSON: #define cJSON_Invalid (0) #define cJSON_False (1 << 0) #define cJSON_True (1 << 1)...
@@ -306,7 +306,7 @@ cJSON_Compare(const cJSON *const a, const cJSON *const b, const cJSON_bo...`
   - `cJSON_SetNumberValue` (macro, line 316) `#define cJSON_SetNumberValue(object, number)`
   - `cJSON_SetBoolValue` (macro, line 324) `#define cJSON_SetBoolValue(object, boolValue)`
   - `cJSON_ArrayForEach` (macro, line 331) `#define cJSON_ArrayForEach(element, array)`
-- Imported by: [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/cJSON.c)
+- Imported by: [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/cJSON.c)
 
 ## contract_agent.py
 - Doc: Contract Driven Agent - SDD/TDD/BDD workflow for Black Sand Beacon v2.

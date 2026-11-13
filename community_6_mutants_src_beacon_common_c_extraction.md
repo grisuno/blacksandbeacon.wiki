@@ -4,19 +4,19 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `BEACON_COMMON`. Core file: [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.c_extraction.h) (1 symbols). Documented purpose: Auto-generated implementation for contract: beacon_common.c Extraction.
+This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `BEACON_COMMON`. Core file: [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/beacon_common.c_extraction.h) (1 symbols). Documented purpose: Auto-generated implementation for contract: beacon_common.c Extraction.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.c_extraction.h) | h | utility | 1 | no |
-| [`mutants/src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/beacon_common.c_extraction.c) | c | utility | 0 | yes |
-| [`src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/beacon_common.c_extraction.c) | c | utility | 0 | yes |
+| [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/beacon_common.c_extraction.h) | h | utility | 1 | no |
+| [`mutants/src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/beacon_common.c_extraction.c) | c | utility | 0 | yes |
+| [`src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/beacon_common.c_extraction.c) | c | utility | 0 | yes |
 
 ## Key Symbols
 
-- `BEACON_COMMON` (macro, [`include/beacon_common.c_extraction.h:2`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.c_extraction.h#L2)) `#define BEACON_COMMON`
+- `BEACON_COMMON` (macro, [`include/beacon_common.c_extraction.h:2`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/beacon_common.c_extraction.h#L2)) `#define BEACON_COMMON`
 
 ## Internal vs External Edges
 
@@ -33,12 +33,12 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.c_extraction.h))? What purpose do they serve?
+- Why do 1 file(s) lack file-level docs (e.g. [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/beacon_common.c_extraction.h))? What purpose do they serve?
 - What would break if the most connected file in mutants/src: beacon_common.c_extraction changed?
 - Should mutants/src: beacon_common.c_extraction be split, given cohesion 1.00?
 
 ## Sources
 
-- [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/include/beacon_common.c_extraction.h)
-- [`mutants/src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/mutants/src/beacon_common.c_extraction.c)
-- [`src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/ad6093f58ba94c83ced39faf1d217ef9770c4e40/src/beacon_common.c_extraction.c)
+- [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/beacon_common.c_extraction.h)
+- [`mutants/src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/beacon_common.c_extraction.c)
+- [`src/beacon_common.c_extraction.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/beacon_common.c_extraction.c)
