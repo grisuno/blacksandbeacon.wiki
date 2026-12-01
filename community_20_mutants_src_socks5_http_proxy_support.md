@@ -4,22 +4,22 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `SOCKS5___HTTP_PROXY_SUPPORT_H`, `socks5___http_proxy_support_process`. Core file: [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/socks5___http_proxy_support.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: SOCKS5 / HTTP Proxy Support.
+This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `SOCKS5___HTTP_PROXY_SUPPORT_H`, `socks5___http_proxy_support_process`. Core file: [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/socks5___http_proxy_support.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: SOCKS5 / HTTP Proxy Support.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/socks5___http_proxy_support.h) | h | presentation | 2 | no |
-| [`mutants/src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/socks5___http_proxy_support.c) | c | presentation | 1 | yes |
-| [`src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/socks5___http_proxy_support.c) | c | presentation | 1 | yes |
+| [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/socks5___http_proxy_support.h) | h | presentation | 2 | no |
+| [`mutants/src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/socks5___http_proxy_support.c) | c | presentation | 1 | yes |
+| [`src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/socks5___http_proxy_support.c) | c | presentation | 1 | yes |
 
 ## Key Symbols
 
-- `SOCKS5___HTTP_PROXY_SUPPORT_H` (macro, [`include/socks5___http_proxy_support.h:2`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/socks5___http_proxy_support.h#L2)) `#define SOCKS5___HTTP_PROXY_SUPPORT_H`
-- `socks5___http_proxy_support_process` (function, [`include/socks5___http_proxy_support.h:4`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/socks5___http_proxy_support.h#L4)) `bool socks5___http_proxy_support_process(void);`
-- `socks5___http_proxy_support_process` (function, [`mutants/src/socks5___http_proxy_support.c:6`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/socks5___http_proxy_support.c#L6)) `bool socks5___http_proxy_support_process(void)`
-- `socks5___http_proxy_support_process` (function, [`src/socks5___http_proxy_support.c:6`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/socks5___http_proxy_support.c#L6)) `bool socks5___http_proxy_support_process(void)`
+- `SOCKS5___HTTP_PROXY_SUPPORT_H` (macro, [`include/socks5___http_proxy_support.h:2`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/socks5___http_proxy_support.h#L2)) `#define SOCKS5___HTTP_PROXY_SUPPORT_H`
+- `socks5___http_proxy_support_process` (function, [`include/socks5___http_proxy_support.h:4`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/socks5___http_proxy_support.h#L4)) `bool socks5___http_proxy_support_process(void);`
+- `socks5___http_proxy_support_process` (function, [`mutants/src/socks5___http_proxy_support.c:6`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/socks5___http_proxy_support.c#L6)) `bool socks5___http_proxy_support_process(void)`
+- `socks5___http_proxy_support_process` (function, [`src/socks5___http_proxy_support.c:6`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/socks5___http_proxy_support.c#L6)) `bool socks5___http_proxy_support_process(void)`
 
 ## Internal vs External Edges
 
@@ -36,12 +36,12 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/socks5___http_proxy_support.h))? What purpose do they serve?
+- Why do 1 file(s) lack file-level docs (e.g. [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/socks5___http_proxy_support.h))? What purpose do they serve?
 - What would break if the most connected file in mutants/src: socks5___http_proxy_support changed?
 - Should mutants/src: socks5___http_proxy_support be split, given cohesion 1.00?
 
 ## Sources
 
-- [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/socks5___http_proxy_support.h)
-- [`mutants/src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/socks5___http_proxy_support.c)
-- [`src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/socks5___http_proxy_support.c)
+- [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/socks5___http_proxy_support.h)
+- [`mutants/src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/socks5___http_proxy_support.c)
+- [`src/socks5___http_proxy_support.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/socks5___http_proxy_support.c)

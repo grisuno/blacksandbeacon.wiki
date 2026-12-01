@@ -1,6 +1,6 @@
 # Recipe: Change a File Safely
 
-Riskiest file: [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/config_py.py) (14 dependents)
+Riskiest file: [`include/config_py.py`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/config_py.py) (14 dependents)
 
 1. Who depends on it: `grep -n -- '-> `<file>`' readmenator-agent/ARCHITECTURE*.md`
 2. Its public surface: `grep -n '`<file>:' readmenator-agent/API*.md`

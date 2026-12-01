@@ -5,7 +5,7 @@
 - Language: c
 - Symbols:
   - `go` (function, line 19) `void go(char *args, int alen)`
-- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/bof/include/syscalls.h)
+- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/bof/include/syscalls.h)
 
 ## bof/whoami/whoami.c
 - Doc: — LazyOwn RedTeam BOF (Linux/x64)  Tipos

@@ -4,22 +4,22 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `UNIFIED_CONFIG_SCHEMA_H`, `unified_config_schema_process`. Core file: [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/unified_config_schema.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: Unified Config Schema.
+This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `UNIFIED_CONFIG_SCHEMA_H`, `unified_config_schema_process`. Core file: [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/unified_config_schema.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: Unified Config Schema.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/unified_config_schema.h) | h | infrastructure | 2 | no |
-| [`mutants/src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/unified_config_schema.c) | c | infrastructure | 1 | yes |
-| [`src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/unified_config_schema.c) | c | infrastructure | 1 | yes |
+| [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/unified_config_schema.h) | h | infrastructure | 2 | no |
+| [`mutants/src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/unified_config_schema.c) | c | infrastructure | 1 | yes |
+| [`src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/unified_config_schema.c) | c | infrastructure | 1 | yes |
 
 ## Key Symbols
 
-- `UNIFIED_CONFIG_SCHEMA_H` (macro, [`include/unified_config_schema.h:2`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/unified_config_schema.h#L2)) `#define UNIFIED_CONFIG_SCHEMA_H`
-- `unified_config_schema_process` (function, [`include/unified_config_schema.h:4`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/unified_config_schema.h#L4)) `bool unified_config_schema_process(void);`
-- `unified_config_schema_process` (function, [`mutants/src/unified_config_schema.c:6`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/unified_config_schema.c#L6)) `bool unified_config_schema_process(void)`
-- `unified_config_schema_process` (function, [`src/unified_config_schema.c:6`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/unified_config_schema.c#L6)) `bool unified_config_schema_process(void)`
+- `UNIFIED_CONFIG_SCHEMA_H` (macro, [`include/unified_config_schema.h:2`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/unified_config_schema.h#L2)) `#define UNIFIED_CONFIG_SCHEMA_H`
+- `unified_config_schema_process` (function, [`include/unified_config_schema.h:4`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/unified_config_schema.h#L4)) `bool unified_config_schema_process(void);`
+- `unified_config_schema_process` (function, [`mutants/src/unified_config_schema.c:6`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/unified_config_schema.c#L6)) `bool unified_config_schema_process(void)`
+- `unified_config_schema_process` (function, [`src/unified_config_schema.c:6`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/unified_config_schema.c#L6)) `bool unified_config_schema_process(void)`
 
 ## Internal vs External Edges
 
@@ -36,12 +36,12 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/unified_config_schema.h))? What purpose do they serve?
+- Why do 1 file(s) lack file-level docs (e.g. [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/unified_config_schema.h))? What purpose do they serve?
 - What would break if the most connected file in mutants/src: unified_config_schema changed?
 - Should mutants/src: unified_config_schema be split, given cohesion 1.00?
 
 ## Sources
 
-- [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/unified_config_schema.h)
-- [`mutants/src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/mutants/src/unified_config_schema.c)
-- [`src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/src/unified_config_schema.c)
+- [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/unified_config_schema.h)
+- [`mutants/src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/unified_config_schema.c)
+- [`src/unified_config_schema.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/unified_config_schema.c)

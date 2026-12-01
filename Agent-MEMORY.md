@@ -2,20 +2,20 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 179 files at commit `e9feea6269c6`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 180 files at commit `94b4574e8056`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
-- What it is: A Linux C2 beacon with a native in-memory ELF BOF loader, written in ([`README.md:3`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/README.md#L3))
-- Domain vocabulary (term, files): `mutants` (74), `generated` (63), `implementation` (60), `auto` (60), `beacon` (56), `bof` (52), `process` (50), `include` (49), `config` (36), `not` (31), `placeholder` (31), `bdd` (29), `output` (28), `run` (27), `api` (26)
-- Subsystem `legacy`: 20 files, core [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/cJSON.c): case_insensitive_strcmp: /* This is a safeguard to prevent copy-pasters from using incompatible...
-- Subsystem `c2`: 17 files, core [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/c2/server.py): Black Sand Beacon C2 Server  Gopher-style command and control server for Black Sand Beacon agents.
-- Subsystem `bof/include`: 7 files, core [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/bof/include/syscalls.h): bsf_strlen: } static inline long syscall4(long n, long a1, long a2, long a3, long a4) { long...
-- Subsystem `include: aes`: 6 files, core [`include/aes.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/aes.c): tiny-AES-c (https://github.com/kokke/tiny-AES-c)
-- Subsystem `include: config`: 6 files, core [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/config.c): slurp: declared in the schema.
-- Subsystem `mutants/src: async_i_o_for_beacon`: 3 files, core [`include/async_i_o_for_beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/async_i_o_for_beacon.h)
-- Subsystem `mutants/src: beacon_common.c_extraction`: 3 files, core [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/beacon_common.c_extraction.h)
-- Subsystem `mutants/src: beacon_heartbeat___health_endpoint`: 3 files, core [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/beacon_heartbeat___health_endpoint.h)
+- What it is: A Linux C2 beacon with a native in-memory ELF BOF loader, written in ([`README.md:3`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/README.md#L3))
+- Domain vocabulary (term, files): `mutants` (74), `generated` (63), `implementation` (60), `auto` (60), `beacon` (57), `bof` (53), `process` (50), `include` (49), `config` (36), `not` (31), `placeholder` (31), `output` (29), `bdd` (29), `api` (27), `run` (27)
+- Subsystem `legacy`: 20 files, core [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/cJSON.c): case_insensitive_strcmp: /* This is a safeguard to prevent copy-pasters from using incompatible...
+- Subsystem `c2`: 17 files, core [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/c2/server.py): Black Sand Beacon C2 Server  Gopher-style command and control server for Black Sand Beacon agents.
+- Subsystem `bof/include`: 8 files, core [`bof/desktop_vnc/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/bof/desktop_vnc/bof.c): u32: define DVNC_DEFAULT_SCALE 50 define DVNC_DEFAULT_PORT 5900 define DVNC_MAX_B64 (180 * 1024)...
+- Subsystem `include: aes`: 6 files, core [`include/aes.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/aes.c): tiny-AES-c (https://github.com/kokke/tiny-AES-c)
+- Subsystem `include: config`: 6 files, core [`include/config.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/config.c): slurp: declared in the schema.
+- Subsystem `mutants/src: async_i_o_for_beacon`: 3 files, core [`include/async_i_o_for_beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/async_i_o_for_beacon.h)
+- Subsystem `mutants/src: beacon_common.c_extraction`: 3 files, core [`include/beacon_common.c_extraction.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.c_extraction.h)
+- Subsystem `mutants/src: beacon_heartbeat___health_endpoint`: 3 files, core [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_heartbeat___health_endpoint.h)
 - Business rules that the code cannot show live in section 7: record them there.
 
 ## 2. Workflow
@@ -36,7 +36,7 @@ Detected commands:
 
 Session protocol:
 1. Start: read this file, then `readmenator . fresh` (exit 1 means run `readmenator . --rebuild`).
-2. Orient: [`readmenator-wiki/index.md`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/readmenator-wiki/index.md); for a question use `readmenator . ask "<question>"` (local = entities + sources, `--global` = community reports).
+2. Orient: [`readmenator-wiki/index.md`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/readmenator-wiki/index.md); for a question use `readmenator . ask "<question>"` (local = entities + sources, `--global` = community reports).
 3. Before editing a file: `grep -n '<file>' readmenator-agent/GOTCHAS.md readmenator-agent/SECURITY.md`.
 4. After the change: run the tests above, then `readmenator . --rebuild` so the maps, wiki, and this file stay true.
 5. End: record decisions, business rules, and gotchas with `readmenator . remember "<note>" --kind decision`.
@@ -44,14 +44,14 @@ Session protocol:
 ## 3. Rules and constraints
 
 Declared:
-- Never commit [`config/config.json`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/config/config.json) to version control ([`SECURITY.md:41`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/SECURITY.md#L41))
-- Use strong, randomly generated AES keys (32 bytes / 64 hex characters) ([`SECURITY.md:42`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/SECURITY.md#L42))
-- Restrict file permissions: `chmod 600 config/config.json` ([`SECURITY.md:43`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/SECURITY.md#L43))
-- Rotate keys regularly and after each engagement ([`SECURITY.md:44`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/SECURITY.md#L44))
+- Never commit [`config/config.json`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/config/config.json) to version control ([`SECURITY.md:41`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/SECURITY.md#L41))
+- Use strong, randomly generated AES keys (32 bytes / 64 hex characters) ([`SECURITY.md:42`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/SECURITY.md#L42))
+- Restrict file permissions: `chmod 600 config/config.json` ([`SECURITY.md:43`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/SECURITY.md#L43))
+- Rotate keys regularly and after each engagement ([`SECURITY.md:44`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/SECURITY.md#L44))
 
 Measured baseline:
-- Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/readmenator-agent/SECURITY.md)); do not add new ones.
-- Dependency cycles: 0; layer violations: 0 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/readmenator-agent/GOTCHAS.md)).
+- Security findings at medium or above: 0 (see [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/readmenator-agent/SECURITY.md)); do not add new ones.
+- Dependency cycles: 0; layer violations: 0 (see [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/readmenator-agent/GOTCHAS.md)).
 
 ## 4. Style norms
 
@@ -59,9 +59,9 @@ Declared:
 - none declared in instruction files (add them to AGENTS.md or record them in section 7)
 
 Measured baseline:
-- c: 92 files, 844 symbols; docstrings on 28% of symbols; functions snake_case (62%); types PascalCase (60%); median file 27 lines, max 3260.
+- c: 93 files, 893 symbols; docstrings on 27% of symbols; functions snake_case (64%); types PascalCase (58%); median file 27 lines, max 3260.
 - py: 54 files, 417 symbols; docstrings on 66% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 1144.
-- h: 31 files, 329 symbols; docstrings on 15% of symbols; functions snake_case (54%); types PascalCase (10%); median file 6 lines, max 344.
+- h: 31 files, 330 symbols; docstrings on 15% of symbols; functions snake_case (54%); types PascalCase (10%); median file 6 lines, max 344.
 - sh: 2 files, 0 symbols; median file 34 lines, max 34.
 - Tests: 69 files under mutants/tests, tests; follow the existing naming (e.g. `test_async_i_o_for_beacon.py`).
 
@@ -72,7 +72,7 @@ Declared:
 
 Measured baseline:
 - Tests pass: `python -m pytest -q`.
-- Docstring coverage stays at or above 35%.
+- Docstring coverage stays at or above 34%.
 - No new security findings at medium or above (current: 0).
 - No new dependency cycles (current: 0).
 - Files stay under 300 lines where possible (`readmenator . lint`).
@@ -80,9 +80,9 @@ Measured baseline:
 
 ## 6. Risks to respect
 
-- God nodes (changes ripple widely): [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/cJSON.h), [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/c2/server.py), [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/aes.h), [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/beacon_common.h), [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/cJSON.c)
-- Hotspots (complex and central): [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/c2/server.py), [`legacy/beacon_p2p.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/legacy/beacon_p2p.c), [`legacy/beacon5.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/legacy/beacon5.c), [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/cJSON.c), [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/include/cJSON.c)
-- Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/readmenator-agent/SECURITY.md).
+- God nodes (changes ripple widely): [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/cJSON.h), [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/c2/server.py), [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/aes.h), [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.h), [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/cJSON.c)
+- Hotspots (complex and central): [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/c2/server.py), [`legacy/beacon_p2p.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/legacy/beacon_p2p.c), [`legacy/beacon5.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/legacy/beacon5.c), [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/cJSON.c), [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/cJSON.c)
+- Full blast radius: [`readmenator-agent/GOTCHAS.md`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/readmenator-agent/GOTCHAS.md); findings: [`readmenator-agent/SECURITY.md`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/readmenator-agent/SECURITY.md).
 
 ## 7. Session log (preserved across rebuilds)
 

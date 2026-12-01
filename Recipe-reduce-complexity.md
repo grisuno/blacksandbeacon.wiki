@@ -1,6 +1,6 @@
 # Recipe: Reduce File Complexity
 
-Target hotspot: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/e9feea6269c64f1bcfd1057eaee1b64afdd27ba4/c2/server.py)
+Target hotspot: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/c2/server.py)
 (complexity 0.3, centrality 1.0)
 
 1. Read dependents: `grep -n 'c2/server.py' readmenator-agent/ARCHITECTURE*.md`
