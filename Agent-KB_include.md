@@ -150,30 +150,30 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
   - `bsb_curl_pin_format` (function, line 331) `static void bsb_curl_pin_format(const char *in, char *out, size_t outsz)`
   - `https_request` (function, line 368) `http_response_t https_request(const bsb_config_t *cfg, const char *url, const char *method,
      ...`
-  - `base64_encode` (function, line 456) `char *base64_encode(const unsigned char *input, int len)`
-  - `base64_decode` (function, line 473) `unsigned char *base64_decode(const char *input, int *len)`
-  - `bsb_generate_secure_iv` (function, line 503) `int bsb_generate_secure_iv(unsigned char *iv_out)`
-  - `_is_unreserved` (function, line 528) `static int _is_unreserved(unsigned char c)`
-  - `url_encode` (function, line 534) `char *url_encode(const char *in, size_t in_len, size_t *out_len)`
-  - `parse_cmd_to_argv` (function, line 566) `static char **parse_cmd_to_argv(const char *cmd, int *out_argc)`
-  - `free_argv` (function, line 642) `static void free_argv(char **argv)`
-  - `exec_cmd` (function, line 653) `char *exec_cmd(const char *cmd, int *out_len)`
-  - `bsb_backoff_init` (function, line 794) `void bsb_backoff_init(bsb_backoff_t *bo, int base, int max)`
-  - `bsb_backoff_next` (function, line 801) `int bsb_backoff_next(bsb_backoff_t *bo)`
-  - `bsb_backoff_reset` (function, line 812) `void bsb_backoff_reset(bsb_backoff_t *bo)`
-  - `get_local_ips` (function, line 818) `char *get_local_ips(void)`
-  - `download_bof` (function, line 853) `unsigned char *download_bof(const bsb_config_t *cfg, const char *url, size_t *out_size)`
-  - `init_function_pointers` (function, line 885) `static void init_function_pointers(void)`
-  - `page_align` (function, line 935) `static size_t page_align(size_t size)`
-  - `bof_crash_exit` (function, line 943) `static void bof_crash_exit(int sig)`
-  - `__attribute__` (function, line 948) `static void __attribute__((noinline)) call_bof_isolated(bof_func_t func, char *args,
+  - `base64_encode` (function, line 459) `char *base64_encode(const unsigned char *input, int len)`
+  - `base64_decode` (function, line 476) `unsigned char *base64_decode(const char *input, int *len)`
+  - `bsb_generate_secure_iv` (function, line 506) `int bsb_generate_secure_iv(unsigned char *iv_out)`
+  - `_is_unreserved` (function, line 531) `static int _is_unreserved(unsigned char c)`
+  - `url_encode` (function, line 537) `char *url_encode(const char *in, size_t in_len, size_t *out_len)`
+  - `parse_cmd_to_argv` (function, line 569) `static char **parse_cmd_to_argv(const char *cmd, int *out_argc)`
+  - `free_argv` (function, line 645) `static void free_argv(char **argv)`
+  - `exec_cmd` (function, line 656) `char *exec_cmd(const char *cmd, int *out_len)`
+  - `bsb_backoff_init` (function, line 797) `void bsb_backoff_init(bsb_backoff_t *bo, int base, int max)`
+  - `bsb_backoff_next` (function, line 804) `int bsb_backoff_next(bsb_backoff_t *bo)`
+  - `bsb_backoff_reset` (function, line 815) `void bsb_backoff_reset(bsb_backoff_t *bo)`
+  - `get_local_ips` (function, line 821) `char *get_local_ips(void)`
+  - `download_bof` (function, line 856) `unsigned char *download_bof(const bsb_config_t *cfg, const char *url, size_t *out_size)`
+  - `init_function_pointers` (function, line 888) `static void init_function_pointers(void)`
+  - `page_align` (function, line 938) `static size_t page_align(size_t size)`
+  - `bof_crash_exit` (function, line 946) `static void bof_crash_exit(int sig)`
+  - `__attribute__` (function, line 951) `static void __attribute__((noinline)) call_bof_isolated(bof_func_t func, char *args,
             ...`
-  - `RunELF` (function, line 991) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
+  - `RunELF` (function, line 994) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
            unsig...`
-  - `run_bof_and_capture` (function, line 1298) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+  - `run_bof_and_capture` (function, line 1301) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
    ...`
   - `rand` (function, line 379) `* rand() % 0 raise SIGFPE and kill the beacon. Fall back to a * neutral default instead. */ if (cfg->network.count >...`
-  - `fault` (function, line 954) `* fault (SIGSEGV inside BeaconPrintf). We save the original %rsp in * a scratch slot we own below the current stack...`
+  - `fault` (function, line 957) `* fault (SIGSEGV inside BeaconPrintf). We save the original %rsp in * a scratch slot we own below the current stack...`
   - `_GNU_SOURCE` (macro, line 10) `#define _GNU_SOURCE`
 - Depends on: [`include/aes.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/aes.h), [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.h), [`include/cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/cJSON.h)
 

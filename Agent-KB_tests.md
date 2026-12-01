@@ -272,8 +272,8 @@
   - `test_staged_files_have_correct_modes` (function, line 67) `def test_staged_files_have_correct_modes()`
   - `test_staged_beacon_runs_from_any_cwd` (function, line 75) `def test_staged_beacon_runs_from_any_cwd()`
   - `test_staged_bofs_are_present` (function, line 90) `def test_staged_bofs_are_present()`
-  - `test_clean_removes_everything` (function, line 103) `def test_clean_removes_everything()`
-  - `main` (function, line 129) `def main()`
+  - `test_clean_removes_everything` (function, line 104) `def test_clean_removes_everything()`
+  - `main` (function, line 130) `def main()`
 
 ## tests/test_iv_generation.py
 - Doc: Tests for IV Generation with Entropy Verification (Contract: IV Generation with Entropy...
