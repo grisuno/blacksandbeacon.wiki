@@ -170,7 +170,7 @@ Pages: [KB_include.md](Agent-KB_include), [KB_include_p2.md](Agent-KB_include_p2
             ...`
   - `RunELF` (function, line 991) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
            unsig...`
-  - `run_bof_and_capture` (function, line 1293) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+  - `run_bof_and_capture` (function, line 1298) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
    ...`
   - `rand` (function, line 379) `* rand() % 0 raise SIGFPE and kill the beacon. Fall back to a * neutral default instead. */ if (cfg->network.count >...`
   - `fault` (function, line 954) `* fault (SIGSEGV inside BeaconPrintf). We save the original %rsp in * a scratch slot we own below the current stack...`

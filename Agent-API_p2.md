@@ -35,7 +35,7 @@ Depends on: [`include/aes.h`](https://github.com/grisuno/blacksandbeacon/blob/94
 - `fault` (function) [`include/beacon_common.c:954`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.c#L954) `* fault (SIGSEGV inside BeaconPrintf). We save the original %rsp in * a scratch slot we own below the current stack...`
 - `RunELF` (function) [`include/beacon_common.c:991`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.c#L991) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
            unsig...`
-- `run_bof_and_capture` (function) [`include/beacon_common.c:1293`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.c#L1293) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+- `run_bof_and_capture` (function) [`include/beacon_common.c:1298`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.c#L1298) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
    ...`
 
 ## include/beacon_common.h

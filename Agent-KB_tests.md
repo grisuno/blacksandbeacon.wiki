@@ -67,6 +67,13 @@
   - `test_unicode_normalization_not_mutated` (method, line 234) `def test_unicode_normalization_not_mutated(self)`
 - Depends on: [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/c2/server.py)
 
+## tests/test_bof_writable_sections.py
+- Doc: Regression coverage for writable BOF data and BSS sections.
+- Layer: testing
+- Language: py
+- Symbols:
+  - `test_bof_bss_and_data_remain_writable` (function, line 65) `def test_bof_bss_and_data_remain_writable(tmp_path)`
+
 ## tests/test_c2_beacon_bof_integration.py
 - Doc: End-to-end integration test: C2 Server + Beacon + BOF execution.
 - Layer: testing

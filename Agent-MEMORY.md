@@ -2,12 +2,12 @@
 
 > Cross-session context for agents. Sections 1-6 are regenerated from the source tree with zero LLM tokens: declared rules are quoted verbatim with `file:line`, measured baselines come from the scan. Section 7 is written by agents and humans and is preserved across rebuilds.
 
-Generated from 180 files at commit `94b4574e8056`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
+Generated from 181 files at commit `94b4574e8056`. Read this first, then [`readmenator-wiki/index.md`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/readmenator-wiki/index.md), then `readmenator . ask "<question>"` for anything specific.
 
 ## 1. Purpose and domain
 
 - What it is: A Linux C2 beacon with a native in-memory ELF BOF loader, written in ([`README.md:3`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/README.md#L3))
-- Domain vocabulary (term, files): `mutants` (74), `generated` (63), `implementation` (60), `auto` (60), `beacon` (57), `bof` (53), `process` (50), `include` (49), `config` (36), `not` (31), `placeholder` (31), `output` (29), `bdd` (29), `api` (27), `run` (27)
+- Domain vocabulary (term, files): `mutants` (74), `generated` (63), `implementation` (60), `auto` (60), `beacon` (57), `bof` (54), `process` (50), `include` (49), `config` (36), `not` (31), `placeholder` (31), `output` (29), `bdd` (29), `run` (28), `api` (27)
 - Subsystem `legacy`: 20 files, core [`cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/cJSON.c): case_insensitive_strcmp: /* This is a safeguard to prevent copy-pasters from using incompatible...
 - Subsystem `c2`: 17 files, core [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/c2/server.py): Black Sand Beacon C2 Server  Gopher-style command and control server for Black Sand Beacon agents.
 - Subsystem `bof/include`: 8 files, core [`bof/desktop_vnc/bof.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/bof/desktop_vnc/bof.c): u32: define DVNC_DEFAULT_SCALE 50 define DVNC_DEFAULT_PORT 5900 define DVNC_MAX_B64 (180 * 1024)...
@@ -60,10 +60,10 @@ Declared:
 
 Measured baseline:
 - c: 93 files, 893 symbols; docstrings on 27% of symbols; functions snake_case (64%); types PascalCase (58%); median file 27 lines, max 3260.
-- py: 54 files, 417 symbols; docstrings on 66% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 1144.
+- py: 55 files, 418 symbols; docstrings on 66% of symbols; functions snake_case (100%); types PascalCase (100%); median file 141 lines, max 1144.
 - h: 31 files, 330 symbols; docstrings on 15% of symbols; functions snake_case (54%); types PascalCase (10%); median file 6 lines, max 344.
 - sh: 2 files, 0 symbols; median file 34 lines, max 34.
-- Tests: 69 files under mutants/tests, tests; follow the existing naming (e.g. `test_async_i_o_for_beacon.py`).
+- Tests: 70 files under mutants/tests, tests; follow the existing naming (e.g. `test_async_i_o_for_beacon.py`).
 
 ## 5. Minimum deliverables
 

@@ -3,6 +3,7 @@ Previous: [SYMBOLS_p3.md](Agent-SYMBOLS_p3)
 
 | Symbol | Kind | File:Line | Signature |
 |--------|------|-----------|-----------|
+| `main` | function | [`tests/test_config.py:187`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/tests/test_config.py#L187) | `def main()` |
 | `run_harness` | function | [`tests/test_config.py:46`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/tests/test_config.py#L46) | `def run_harness(config_text)` |
 | `test_bad_hex_key` | function | [`tests/test_config.py:172`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/tests/test_config.py#L172) | `def test_bad_hex_key()` |
 | `test_default_load` | function | [`tests/test_config.py:63`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/tests/test_config.py#L63) | `def test_default_load()` |

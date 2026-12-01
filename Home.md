@@ -1,6 +1,6 @@
 # Second Brain
 
-*Last synthesized: 2026-12-01 | 180 files | 26 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-01 | 181 files | 26 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
@@ -17,14 +17,14 @@ Open work clusters around documentation (58% file coverage), 0 security findings
 
 | Metric | Value |
 |--------|-------|
-| Files | 180 |
-| Symbols | 1640 |
+| Files | 181 |
+| Symbols | 1641 |
 | Resolved imports | 99 |
 | Languages | c, h, py, sh |
 | Communities | 26 |
-| Doc coverage | 58% (104/180 files) |
+| Doc coverage | 58% (105/181 files) |
 | Security findings | 0 |
-| Estimated read cost | ~32544 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~32593 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -64,7 +64,7 @@ readmenator query "<question>" --target blacksandbeacon
 - [mutants/src: tls_client_certificate_authentication (3 files, cohesion 1.00)](community_22_mutants_src_tls_client_certificate_authentication)
 - [mutants/src: unified_config_schema (3 files, cohesion 1.00)](community_23_mutants_src_unified_config_schema)
 - [include: config_autogen (2 files, cohesion 1.00)](community_24_include_config_autogen)
-- [orphans (64 files, cohesion 0.00)](community_25_orphans)
+- [orphans (65 files, cohesion 0.00)](community_25_orphans)
 
 ## God Nodes
 
