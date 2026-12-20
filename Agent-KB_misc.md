@@ -4,11 +4,12 @@
 - Layer: utility
 - Language: c
 - Symbols:
-  - `report_result` (function, line 24) `static void report_result(const bsb_config_t *cfg, const char *command, const char *output)`
-  - `execute_command` (function, line 104) `static char *execute_command(const bsb_config_t *cfg, const char *command)`
-  - `main` (function, line 167) `int main(void)`
+  - `report_result` (function, line 24) `static void report_result(const bsb_config_t *cfg, const char *command, const char *output,
+     ...`
+  - `execute_command` (function, line 106) `static char *execute_command(const bsb_config_t *cfg, const char *command)`
+  - `main` (function, line 169) `int main(void)`
   - `_GNU_SOURCE` (macro, line 13) `#define _GNU_SOURCE`
-- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.h)
+- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_common.h)
 
 ## beacons/v2/beacon.c
 - Layer: utility
@@ -16,16 +17,17 @@
 - Symbols:
   - `peer_t` (struct, line 33)
   - `mesh_msg_t` (struct, line 41)
-  - `report_result` (function, line 69) `static void report_result(const bsb_config_t *cfg, const char *command, const char *output)`
-  - `execute_command` (function, line 149) `static char *execute_command(const bsb_config_t *cfg, const char *command)`
-  - `main` (function, line 212) `int main(void)`
+  - `report_result` (function, line 69) `static void report_result(const bsb_config_t *cfg, const char *command, const char *output,
+     ...`
+  - `execute_command` (function, line 151) `static char *execute_command(const bsb_config_t *cfg, const char *command)`
+  - `main` (function, line 214) `int main(void)`
   - `_GNU_SOURCE` (macro, line 12) `#define _GNU_SOURCE`
   - `MAX_PEERS` (macro, line 27) `#define MAX_PEERS`
   - `DISCOVERY_PORT` (macro, line 28) `#define DISCOVERY_PORT`
   - `DISCOVERY_INTERVAL` (macro, line 29) `#define DISCOVERY_INTERVAL`
   - `MAX_TTL` (macro, line 30) `#define MAX_TTL`
   - `MESH_MSG_SIZE` (macro, line 31) `#define MESH_MSG_SIZE`
-- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.h)
+- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_common.h)
 
 ## beacons/v3/beacon.c
 - Layer: utility
@@ -36,11 +38,12 @@
  * lives in beacon_common.c. Thi...`
   - `compute_primes` (function, line 42) `static int compute_primes(int count)`
   - `evasive_sleep` (function, line 55) `static void evasive_sleep(int seconds)`
-  - `report_result` (function, line 62) `static void report_result(const bsb_config_t *cfg, const char *command, const char *output)`
-  - `execute_command` (function, line 142) `static char *execute_command(const bsb_config_t *cfg, const char *command)`
-  - `main` (function, line 205) `int main(void)`
+  - `report_result` (function, line 62) `static void report_result(const bsb_config_t *cfg, const char *command, const char *output,
+     ...`
+  - `execute_command` (function, line 144) `static char *execute_command(const bsb_config_t *cfg, const char *command)`
+  - `main` (function, line 207) `int main(void)`
   - `_GNU_SOURCE` (macro, line 12) `#define _GNU_SOURCE`
-- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.h)
+- Depends on: [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_common.h)
 
 ## bof/desktop_vnc/bof.c
 - Doc: u32: define DVNC_DEFAULT_SCALE 50 define DVNC_DEFAULT_PORT 5900 define DVNC_MAX_B64 (180 * 1024)...
@@ -96,7 +99,7 @@
   - `XALL_PLANES` (macro, line 44) `#define XALL_PLANES`
   - `XWA_WIDTH_OFF` (macro, line 136) `#define XWA_WIDTH_OFF`
   - `XWA_HEIGHT_OFF` (macro, line 137) `#define XWA_HEIGHT_OFF`
-- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/bof/include/syscalls.h)
+- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/bof/include/syscalls.h)
 
 ## bof/suid_enum/bof.c
 - Doc: linux_stat: #include "beacon_api.h" #include "syscalls.h" /* getdents64 syscall number (x86_64)...
@@ -118,7 +121,7 @@
   - `DT_UNKNOWN` (macro, line 30) `#define DT_UNKNOWN`
   - `DT_DIR` (macro, line 31) `#define DT_DIR`
   - `DT_LNK` (macro, line 32) `#define DT_LNK`
-- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/bof/include/syscalls.h)
+- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/bof/include/syscalls.h)
 
 ## config/generate_parsers.py
 - Doc: Config Parser Generator for Black Sand Beacon  Reads config/schema.json (JSON Schema Draft 7)...

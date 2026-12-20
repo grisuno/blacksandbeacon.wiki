@@ -1,13 +1,13 @@
 # Second Brain
 
-*Last synthesized: 2026-12-01 | 181 files | 26 concept pages | offline, zero tokens*
+*Last synthesized: 2026-12-20 | 181 files | 26 concept pages | offline, zero tokens*
 
 > Raw sources -> readmenator wiki -> links (Karpathy LLM Wiki Pattern, deterministic).
 > Start here, then open one community page. Prefer grep over full reads.
 
 ## Vault Overview
 
-The codebase centres on [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/cJSON.h), `server.py`, [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/aes.h). Architecturally it is 4 layers, dominant utility (74 files) across 26 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
+The codebase centres on [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/cJSON.h), `server.py`, [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/aes.h). Architecturally it is 4 layers, dominant utility (74 files) across 26 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
 Surprising tissue lives between legacy, c2, bof/include: 2 extracted cross-community imports and 18 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
@@ -18,13 +18,13 @@ Open work clusters around documentation (58% file coverage), 0 security findings
 | Metric | Value |
 |--------|-------|
 | Files | 181 |
-| Symbols | 1641 |
+| Symbols | 1649 |
 | Resolved imports | 99 |
 | Languages | c, h, py, sh |
 | Communities | 26 |
 | Doc coverage | 58% (105/181 files) |
 | Security findings | 0 |
-| Estimated read cost | ~32593 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~32802 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -70,11 +70,11 @@ readmenator query "<question>" --target blacksandbeacon
 
 | File | Score |
 |------|-------|
-| [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/cJSON.h) | 28.0 |
-| [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/c2/server.py) | 27.3 |
-| [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/aes.h) | 22.1 |
-| [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_common.h) | 17.8 |
-| [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/cJSON.c) | 16.5 |
+| [`cJSON.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/cJSON.h) | 28.0 |
+| [`c2/server.py`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/c2/server.py) | 27.3 |
+| [`aes.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/aes.h) | 22.1 |
+| [`include/beacon_common.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_common.h) | 18.3 |
+| [`include/cJSON.c`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/cJSON.c) | 16.5 |
 
 ## Strongest Connections
 

@@ -4,22 +4,22 @@
 
 ## Definition
 
-This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `BEACON_HEARTBEAT___HEALTH_ENDPOINT_H`, `beacon_heartbeat___health_endpoint_process`. Core file: [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_heartbeat___health_endpoint.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: Beacon Heartbeat / Health Endpoint.
+This community groups 3 file(s) rooted at `mutants/src` with dominant language c (cohesion 1.00). Central symbols: `BEACON_HEARTBEAT___HEALTH_ENDPOINT_H`, `beacon_heartbeat___health_endpoint_process`. Core file: [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_heartbeat___health_endpoint.h) (2 symbols). Documented purpose: Auto-generated implementation for contract: Beacon Heartbeat / Health Endpoint.
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_heartbeat___health_endpoint.h) | h | presentation | 2 | no |
-| [`mutants/src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/beacon_heartbeat___health_endpoint.c) | c | presentation | 1 | yes |
-| [`src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/beacon_heartbeat___health_endpoint.c) | c | presentation | 1 | yes |
+| [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_heartbeat___health_endpoint.h) | h | presentation | 2 | no |
+| [`mutants/src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/beacon_heartbeat___health_endpoint.c) | c | presentation | 1 | yes |
+| [`src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/beacon_heartbeat___health_endpoint.c) | c | presentation | 1 | yes |
 
 ## Key Symbols
 
-- `BEACON_HEARTBEAT___HEALTH_ENDPOINT_H` (macro, [`include/beacon_heartbeat___health_endpoint.h:2`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_heartbeat___health_endpoint.h#L2)) `#define BEACON_HEARTBEAT___HEALTH_ENDPOINT_H`
-- `beacon_heartbeat___health_endpoint_process` (function, [`include/beacon_heartbeat___health_endpoint.h:4`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_heartbeat___health_endpoint.h#L4)) `bool beacon_heartbeat___health_endpoint_process(void);`
-- `beacon_heartbeat___health_endpoint_process` (function, [`mutants/src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/beacon_heartbeat___health_endpoint.c#L6)) `bool beacon_heartbeat___health_endpoint_process(void)`
-- `beacon_heartbeat___health_endpoint_process` (function, [`src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/beacon_heartbeat___health_endpoint.c#L6)) `bool beacon_heartbeat___health_endpoint_process(void)`
+- `BEACON_HEARTBEAT___HEALTH_ENDPOINT_H` (macro, [`include/beacon_heartbeat___health_endpoint.h:2`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_heartbeat___health_endpoint.h#L2)) `#define BEACON_HEARTBEAT___HEALTH_ENDPOINT_H`
+- `beacon_heartbeat___health_endpoint_process` (function, [`include/beacon_heartbeat___health_endpoint.h:4`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_heartbeat___health_endpoint.h#L4)) `bool beacon_heartbeat___health_endpoint_process(void);`
+- `beacon_heartbeat___health_endpoint_process` (function, [`mutants/src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/beacon_heartbeat___health_endpoint.c#L6)) `bool beacon_heartbeat___health_endpoint_process(void)`
+- `beacon_heartbeat___health_endpoint_process` (function, [`src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/beacon_heartbeat___health_endpoint.c#L6)) `bool beacon_heartbeat___health_endpoint_process(void)`
 
 ## Internal vs External Edges
 
@@ -36,12 +36,12 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Open Questions
 
-- Why do 1 file(s) lack file-level docs (e.g. [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_heartbeat___health_endpoint.h))? What purpose do they serve?
+- Why do 1 file(s) lack file-level docs (e.g. [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_heartbeat___health_endpoint.h))? What purpose do they serve?
 - What would break if the most connected file in mutants/src: beacon_heartbeat___health_endpoint changed?
 - Should mutants/src: beacon_heartbeat___health_endpoint be split, given cohesion 1.00?
 
 ## Sources
 
-- [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/include/beacon_heartbeat___health_endpoint.h)
-- [`mutants/src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/mutants/src/beacon_heartbeat___health_endpoint.c)
-- [`src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/94b4574e80569d10bce57a6a83c676846cbcf3c0/src/beacon_heartbeat___health_endpoint.c)
+- [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_heartbeat___health_endpoint.h)
+- [`mutants/src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/beacon_heartbeat___health_endpoint.c)
+- [`src/beacon_heartbeat___health_endpoint.c`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/beacon_heartbeat___health_endpoint.c)
