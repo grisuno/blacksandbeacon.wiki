@@ -1,6 +1,6 @@
 # mutants/src: pre-commit_+_ci_hardening
 
-*Community 18 | 3 files | cohesion 1.00*
+*Community 20 | 3 files | cohesion 1.00*
 
 ## Definition
 
@@ -25,7 +25,7 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Connections
 
-- [INFERRED] shares_context community 0 <-> 18 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 0 (legacy) and community 18 (mutants/src: pre-commit_+_ci_hardening).
+- [INFERRED] shares_context community 0 <-> 20 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 0 (include: cJSON) and community 20 (mutants/src: pre-commit_+_ci_hardening).
 
 ## Risks
 

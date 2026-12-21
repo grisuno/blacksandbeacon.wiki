@@ -6,7 +6,7 @@
 - Symbols:
   - `user_in_member_list` (function, line 67) `static int user_in_member_list(const char *username, const char *members)`
   - `go` (function, line 89) `void go(char *args, int alen)`
-- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/bof/include/syscalls.h)
+- Depends on: [`bof/include/beacon_api.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/bof/include/beacon_api.h), [`bof/include/syscalls.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/bof/include/syscalls.h)
 
 ## bof/userenum/userenum.c
 - Doc: — LazyOwn RedTeam BOF (Linux/x64) gcc -c -nostdlib -fPIC -m64 -O2 userenum.c -o userenum.x64.o...

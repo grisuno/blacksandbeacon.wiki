@@ -1,156 +1,303 @@
 # API (page 3 of 3)
 Previous: [API_p2.md](Agent-API_p2)
 
-## legacy/v1_gopher_beacon.c
-- `BeaconPrintf` (function) [`legacy/v1_gopher_beacon.c:193`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L193) `void BeaconPrintf(int type, const char *fmt, ...)` -- === BEACON API ===
-- `BeaconOutput` (function) [`legacy/v1_gopher_beacon.c:210`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L210) `void BeaconOutput(int type, const char *data, int len)`
-- `create_trampoline` (function) [`legacy/v1_gopher_beacon.c:224`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L224) `static void *create_trampoline(void *target)` -- === CRATE TRAPOLINE ===
-- `cleanup_trampolines` (function) [`legacy/v1_gopher_beacon.c:265`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L265) `static void cleanup_trampolines(void)` -- === CLEAN TRAMPOLINE ===
-- `get_or_create_trampoline` (function) [`legacy/v1_gopher_beacon.c:283`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L283) `static void *get_or_create_trampoline(void *target)`
-- `WriteMemoryCallback` (function) [`legacy/v1_gopher_beacon.c:321`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L321) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)` -- === CURL WRITE CALLBACK ===
-- `gopher_request` (function) [`legacy/v1_gopher_beacon.c:339`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L339) `char *gopher_request(const char *host, int port, const char *selector, const char *method,
-      ...` -- === GOPHER REQUEST () ===
-- `base64_encode` (function) [`legacy/v1_gopher_beacon.c:422`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L422) `char *base64_encode(const unsigned char *input, int len)` -- === BASE64 ===
-- `base64_decode` (function) [`legacy/v1_gopher_beacon.c:440`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L440) `unsigned char *base64_decode(const char *input, int *len)`
-- `aes256_cfb_encrypt` (function) [`legacy/v1_gopher_beacon.c:466`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L466) `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv,
+## legacy/beacon3.c
+- `BeaconPrintf` (function) [`legacy/beacon3.c:196`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L196) `void BeaconPrintf(int type, const char *fmt, ...)` -- === BEACON API ===
+- `BeaconOutput` (function) [`legacy/beacon3.c:213`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L213) `void BeaconOutput(int type, const char *data, int len)`
+- `create_trampoline` (function) [`legacy/beacon3.c:227`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L227) `static void *create_trampoline(void *target)` -- === CRATE TRAPOLINE ===
+- `cleanup_trampolines` (function) [`legacy/beacon3.c:268`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L268) `static void cleanup_trampolines(void)` -- === CLEAN TRAMPOLINE ===
+- `get_or_create_trampoline` (function) [`legacy/beacon3.c:286`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L286) `static void *get_or_create_trampoline(void *target)`
+- `WriteMemoryCallback` (function) [`legacy/beacon3.c:324`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L324) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)` -- === CURL WRITE CALLBACK ===
+- `https_request` (function) [`legacy/beacon3.c:342`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L342) `char *https_request(const char *url, const char *method, const char *post_data)` -- === HTTPS REQUEST ===
+- `base64_encode` (function) [`legacy/beacon3.c:436`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L436) `char *base64_encode(const unsigned char *input, int len)` -- === BASE64 ===
+- `base64_decode` (function) [`legacy/beacon3.c:454`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L454) `unsigned char *base64_decode(const char *input, int *len)`
+- `aes256_cfb_encrypt` (function) [`legacy/beacon3.c:480`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L480) `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv,
             ...` -- === AES CFB ===
-- `aes256_cfb_decrypt` (function) [`legacy/v1_gopher_beacon.c:500`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L500) `unsigned char *aes256_cfb_decrypt(const unsigned char *key, const unsigned char *iv,
+- `aes256_cfb_decrypt` (function) [`legacy/beacon3.c:514`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L514) `unsigned char *aes256_cfb_decrypt(const unsigned char *key, const unsigned char *iv,
             ...`
-- `exec_cmd` (function) [`legacy/v1_gopher_beacon.c:536`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L536) `char *exec_cmd(const char *cmd, int *out_len)` -- === EXEC CMD ===
-- `page_align` (function) [`legacy/v1_gopher_beacon.c:573`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L573) `static size_t page_align(size_t size)` -- === Función auxiliar: alinear al tamaño de página ===
-- `RunELF` (function) [`legacy/v1_gopher_beacon.c:581`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L581) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
+- `exec_cmd` (function) [`legacy/beacon3.c:550`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L550) `char *exec_cmd(const char *cmd, int *out_len)` -- === EXEC CMD ===
+- `page_align` (function) [`legacy/beacon3.c:576`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L576) `static size_t page_align(size_t size)` -- === Función auxiliar: alinear al tamaño de página ===
+- `RunELF` (function) [`legacy/beacon3.c:584`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L584) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
            unsig...`
-- `get_local_ips` (function) [`legacy/v1_gopher_beacon.c:1080`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L1080) `char *get_local_ips()` -- === GET LOCAL IPs ===
-- `download_bof` (function) [`legacy/v1_gopher_beacon.c:1115`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L1115) `unsigned char *download_bof(const char *bof_selector, size_t *out_size)` -- === DOWNLOAD BOF ===
-- `run_bof_and_capture` (function) [`legacy/v1_gopher_beacon.c:1147`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L1147) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+- `get_local_ips` (function) [`legacy/beacon3.c:1083`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L1083) `char *get_local_ips()` -- === GET LOCAL IPs ===
+- `download_bof` (function) [`legacy/beacon3.c:1118`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L1118) `unsigned char *download_bof(const char *url, size_t *out_size)` -- === DOWNLOAD BOF ===
+- `run_bof_and_capture` (function) [`legacy/beacon3.c:1141`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L1141) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
    ...` -- === RUN BOF AND CAPTURE ===
-- `main` (function) [`legacy/v1_gopher_beacon.c:1193`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/legacy/v1_gopher_beacon.c#L1193) `int main()` -- === MAIN ===
+- `main` (function) [`legacy/beacon3.c:1187`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon3.c#L1187) `int main()` -- === MAIN ===
+
+## legacy/beacon5.c
+- `BeaconPrintf` (function) [`legacy/beacon5.c:239`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L239) `void BeaconPrintf(int type, const char *fmt, ...)` -- === BEACON API ===
+- `BeaconOutput` (function) [`legacy/beacon5.c:256`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L256) `void BeaconOutput(int type, const char *data, int len)`
+- `create_trampoline` (function) [`legacy/beacon5.c:270`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L270) `static void *create_trampoline(void *target)` -- === CRATE TRAPOLINE ===
+- `cleanup_trampolines` (function) [`legacy/beacon5.c:311`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L311) `static void cleanup_trampolines(void)` -- === CLEAN TRAMPOLINE ===
+- `get_or_create_trampoline` (function) [`legacy/beacon5.c:329`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L329) `static void *get_or_create_trampoline(void *target)`
+- `WriteMemoryCallback` (function) [`legacy/beacon5.c:367`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L367) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)` -- === CURL WRITE CALLBACK ===
+- `https_request` (function) [`legacy/beacon5.c:385`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L385) `char *https_request(const char *url, const char *method, const char *post_data)` -- === HTTPS REQUEST ===
+- `base64_encode` (function) [`legacy/beacon5.c:479`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L479) `char *base64_encode(const unsigned char *input, int len)` -- === BASE64 ===
+- `base64_decode` (function) [`legacy/beacon5.c:497`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L497) `unsigned char *base64_decode(const char *input, int *len)`
+- `aes256_cfb_encrypt` (function) [`legacy/beacon5.c:523`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L523) `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv,
+            ...` -- === AES CFB ===
+- `aes256_cfb_decrypt` (function) [`legacy/beacon5.c:557`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L557) `unsigned char *aes256_cfb_decrypt(const unsigned char *key, const unsigned char *iv,
+            ...`
+- `exec_cmd` (function) [`legacy/beacon5.c:593`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L593) `char *exec_cmd(const char *cmd, int *out_len)` -- === EXEC CMD ===
+- `page_align` (function) [`legacy/beacon5.c:619`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L619) `static size_t page_align(size_t size)` -- === Función auxiliar: alinear al tamaño de página ===
+- `RunELF` (function) [`legacy/beacon5.c:627`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L627) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
+           unsig...`
+- `get_local_ips` (function) [`legacy/beacon5.c:1126`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1126) `char *get_local_ips()` -- === GET LOCAL IPs ===
+- `download_bof` (function) [`legacy/beacon5.c:1161`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1161) `unsigned char *download_bof(const char *url, size_t *out_size)` -- === DOWNLOAD BOF ===
+- `run_bof_and_capture` (function) [`legacy/beacon5.c:1184`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1184) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+   ...` -- === RUN BOF AND CAPTURE ===
+- `mesh_mark_seen` (function) [`legacy/beacon5.c:1231`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1231) `void mesh_mark_seen(const char *msg_id)`
+- `mesh_is_seen` (function) [`legacy/beacon5.c:1240`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1240) `int mesh_is_seen(const char *msg_id)`
+- `mesh_add_peer` (function) [`legacy/beacon5.c:1255`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1255) `void mesh_add_peer(const char *ip, int port)`
+- `mesh_cleanup_peers` (function) [`legacy/beacon5.c:1283`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1283) `void mesh_cleanup_peers()`
+- `mesh_send_to_peer` (function) [`legacy/beacon5.c:1300`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1300) `int mesh_send_to_peer(const char *ip, int port, const mesh_msg_t *msg)`
+- `mesh_propagate` (function) [`legacy/beacon5.c:1324`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1324) `void mesh_propagate(const char *command)`
+- `mesh_discovery_thread` (function) [`legacy/beacon5.c:1356`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1356) `void *mesh_discovery_thread(void *arg)`
+- `mesh_listener_thread` (function) [`legacy/beacon5.c:1447`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1447) `void *mesh_listener_thread(void *arg)`
+- `mesh_send_message` (function) [`legacy/beacon5.c:1667`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1667) `void mesh_send_message(int type, const char *target, const char *payload)`
+- `main` (function) [`legacy/beacon5.c:1702`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon5.c#L1702) `int main(int argc, char **argv)` -- === MAIN ===
+
+## legacy/beacon6.c
+- `delay_ms` (function) [`legacy/beacon6.c:197`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L197) `static void delay_ms(int ms)` -- sleep ofuscated using poll
+- `is_prime` (function) [`legacy/beacon6.c:204`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L204) `static unsigned int is_prime(unsigned int x)` -- -- Lógica de números primos (sin cambios esenciales) ---
+- `get_nth_prime_limited` (function) [`legacy/beacon6.c:224`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L224) `static unsigned int get_nth_prime_limited(unsigned int n)` -- if ((x & 1) == 0) return 0; /* even > 2 unsigned int d = 3; while (d * d <= x) { if (x % d == 0) return 0; d += 2; }...
+- `portable_rand_19k_29k` (function) [`legacy/beacon6.c:253`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L253) `static unsigned int portable_rand_19k_29k(void)`
+- `BeaconPrintf` (function) [`legacy/beacon6.c:266`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L266) `void BeaconPrintf(int type, const char *fmt, ...)` -- === BEACON API ===
+- `BeaconOutput` (function) [`legacy/beacon6.c:283`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L283) `void BeaconOutput(int type, const char *data, int len)`
+- `create_trampoline` (function) [`legacy/beacon6.c:297`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L297) `static void *create_trampoline(void *target)` -- === CRATE TRAPOLINE ===
+- `cleanup_trampolines` (function) [`legacy/beacon6.c:338`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L338) `static void cleanup_trampolines(void)` -- === CLEAN TRAMPOLINE ===
+- `get_or_create_trampoline` (function) [`legacy/beacon6.c:356`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L356) `static void *get_or_create_trampoline(void *target)`
+- `WriteMemoryCallback` (function) [`legacy/beacon6.c:394`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L394) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)` -- === CURL WRITE CALLBACK ===
+- `https_request` (function) [`legacy/beacon6.c:412`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L412) `char *https_request(const char *url, const char *method, const char *post_data)` -- === HTTPS REQUEST ===
+- `base64_encode` (function) [`legacy/beacon6.c:506`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L506) `char *base64_encode(const unsigned char *input, int len)` -- === BASE64 ===
+- `base64_decode` (function) [`legacy/beacon6.c:524`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L524) `unsigned char *base64_decode(const char *input, int *len)`
+- `aes256_cfb_encrypt` (function) [`legacy/beacon6.c:550`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L550) `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv,
+            ...` -- === AES CFB ===
+- `aes256_cfb_decrypt` (function) [`legacy/beacon6.c:584`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L584) `unsigned char *aes256_cfb_decrypt(const unsigned char *key, const unsigned char *iv,
+            ...`
+- `exec_cmd` (function) [`legacy/beacon6.c:620`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L620) `char *exec_cmd(const char *cmd, int *out_len)` -- === EXEC CMD ===
+- `page_align` (function) [`legacy/beacon6.c:646`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L646) `static size_t page_align(size_t size)` -- === Función auxiliar: alinear al tamaño de página ===
+- `RunELF` (function) [`legacy/beacon6.c:654`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L654) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
+           unsig...`
+- `get_local_ips` (function) [`legacy/beacon6.c:1153`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L1153) `char *get_local_ips()` -- === GET LOCAL IPs ===
+- `download_bof` (function) [`legacy/beacon6.c:1188`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L1188) `unsigned char *download_bof(const char *url, size_t *out_size)` -- === DOWNLOAD BOF ===
+- `run_bof_and_capture` (function) [`legacy/beacon6.c:1211`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L1211) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+   ...` -- === RUN BOF AND CAPTURE ===
+- `main` (function) [`legacy/beacon6.c:1257`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon6.c#L1257) `int main()` -- === MAIN ===
+
+## legacy/beacon_p2p.c
+- `BeaconDataParse` (function) [`legacy/beacon_p2p.c:93`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L93) `void BeaconDataParse(datap *parser, char *buffer, int size)`
+- `BeaconDataPtr` (function) [`legacy/beacon_p2p.c:100`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L100) `char *BeaconDataPtr(datap *parser, int size)`
+- `BeaconDataInt` (function) [`legacy/beacon_p2p.c:110`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L110) `int BeaconDataInt(datap *parser)`
+- `BeaconDataShort` (function) [`legacy/beacon_p2p.c:118`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L118) `short BeaconDataShort(datap *parser)`
+- `BeaconDataLength` (function) [`legacy/beacon_p2p.c:126`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L126) `int BeaconDataLength(datap *parser)`
+- `BeaconDataExtract` (function) [`legacy/beacon_p2p.c:131`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L131) `char *BeaconDataExtract(datap *parser, int *size)`
+- `BeaconPrintf` (function) [`legacy/beacon_p2p.c:142`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L142) `void BeaconPrintf(int type, const char *fmt, ...)`
+- `BeaconOutput` (function) [`legacy/beacon_p2p.c:159`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L159) `void BeaconOutput(int type, const char *data, int len)`
+- `create_trampoline` (function) [`legacy/beacon_p2p.c:278`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L278) `static void *create_trampoline(void *target)`
+- `cleanup_trampolines` (function) [`legacy/beacon_p2p.c:309`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L309) `static void cleanup_trampolines(void)`
+- `get_or_create_trampoline` (function) [`legacy/beacon_p2p.c:323`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L323) `static void *get_or_create_trampoline(void *target)`
+- `page_align` (function) [`legacy/beacon_p2p.c:350`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L350) `static size_t page_align(size_t size)`
+- `RunELF` (function) [`legacy/beacon_p2p.c:358`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L358) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
+           unsig...`
+- `WriteMemoryCallback` (function) [`legacy/beacon_p2p.c:683`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L683) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)`
+- `https_request` (function) [`legacy/beacon_p2p.c:707`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L707) `char *https_request(const char *url, const char *method, const char *post_data)`
+- `base64_encode` (function) [`legacy/beacon_p2p.c:763`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L763) `char *base64_encode(const unsigned char *input, int len)`
+- `base64_decode` (function) [`legacy/beacon_p2p.c:780`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L780) `unsigned char *base64_decode(const char *input, int *len)`
+- `aes256_cfb_encrypt` (function) [`legacy/beacon_p2p.c:802`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L802) `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv,
+            ...`
+- `aes256_cfb_decrypt` (function) [`legacy/beacon_p2p.c:832`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L832) `unsigned char *aes256_cfb_decrypt(const unsigned char *key, const unsigned char *iv,
+            ...`
+- `exec_cmd` (function) [`legacy/beacon_p2p.c:866`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L866) `char *exec_cmd(const char *cmd, int *out_len)`
+- `get_local_ips` (function) [`legacy/beacon_p2p.c:891`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L891) `char *get_local_ips()`
+- `download_bof` (function) [`legacy/beacon_p2p.c:925`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L925) `unsigned char *download_bof(const char *url, size_t *out_size)`
+- `run_bof_and_capture` (function) [`legacy/beacon_p2p.c:939`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L939) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+   ...`
+- `add_peer` (function) [`legacy/beacon_p2p.c:965`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L965) `void add_peer(struct in_addr ip, int port, const char *id)`
+- `peer_discovery_thread` (function) [`legacy/beacon_p2p.c:992`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L992) `void *peer_discovery_thread(void *arg)`
+- `handle_peer_connection` (function) [`legacy/beacon_p2p.c:1032`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L1032) `void *handle_peer_connection(void *arg)`
+- `peer_server_thread` (function) [`legacy/beacon_p2p.c:1130`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L1130) `void *peer_server_thread(void *arg)`
+- `send_to_peer` (function) [`legacy/beacon_p2p.c:1153`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L1153) `char *send_to_peer(peer_t *peer, const char *data, int *out_len)`
+- `send_to_c2_or_peer` (function) [`legacy/beacon_p2p.c:1197`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L1197) `char *send_to_c2_or_peer(const char *url, const char *method, const char *data, int *out_len)`
+- `execute_generic_command` (function) [`legacy/beacon_p2p.c:1231`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L1231) `char *execute_generic_command(const char *cmd, int *out_len)`
+- `main` (function) [`legacy/beacon_p2p.c:1276`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/beacon_p2p.c#L1276) `int main()`
+
+## legacy/gopher_beacon.c
+- `BeaconPrintf` (function) [`legacy/gopher_beacon.c:193`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L193) `void BeaconPrintf(int type, const char *fmt, ...)` -- === BEACON API ===
+- `BeaconOutput` (function) [`legacy/gopher_beacon.c:210`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L210) `void BeaconOutput(int type, const char *data, int len)`
+- `create_trampoline` (function) [`legacy/gopher_beacon.c:224`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L224) `static void *create_trampoline(void *target)` -- === CRATE TRAPOLINE ===
+- `cleanup_trampolines` (function) [`legacy/gopher_beacon.c:265`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L265) `static void cleanup_trampolines(void)` -- === CLEAN TRAMPOLINE ===
+- `get_or_create_trampoline` (function) [`legacy/gopher_beacon.c:283`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L283) `static void *get_or_create_trampoline(void *target)`
+- `WriteMemoryCallback` (function) [`legacy/gopher_beacon.c:321`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L321) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)` -- === CURL WRITE CALLBACK ===
+- `gopher_request` (function) [`legacy/gopher_beacon.c:339`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L339) `char *gopher_request(const char *host, int port, const char *selector, const char *method,
+      ...` -- === GOPHER REQUEST () ===
+- `base64_encode` (function) [`legacy/gopher_beacon.c:422`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L422) `char *base64_encode(const unsigned char *input, int len)` -- === BASE64 ===
+- `base64_decode` (function) [`legacy/gopher_beacon.c:440`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L440) `unsigned char *base64_decode(const char *input, int *len)`
+- `aes256_cfb_encrypt` (function) [`legacy/gopher_beacon.c:466`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L466) `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv,
+            ...` -- === AES CFB ===
+- `aes256_cfb_decrypt` (function) [`legacy/gopher_beacon.c:500`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L500) `unsigned char *aes256_cfb_decrypt(const unsigned char *key, const unsigned char *iv,
+            ...`
+- `exec_cmd` (function) [`legacy/gopher_beacon.c:536`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L536) `char *exec_cmd(const char *cmd, int *out_len)` -- === EXEC CMD ===
+- `page_align` (function) [`legacy/gopher_beacon.c:573`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L573) `static size_t page_align(size_t size)` -- === Función auxiliar: alinear al tamaño de página ===
+- `RunELF` (function) [`legacy/gopher_beacon.c:581`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L581) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
+           unsig...`
+- `get_local_ips` (function) [`legacy/gopher_beacon.c:1080`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L1080) `char *get_local_ips()` -- === GET LOCAL IPs ===
+- `download_bof` (function) [`legacy/gopher_beacon.c:1115`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L1115) `unsigned char *download_bof(const char *bof_selector, size_t *out_size)` -- === DOWNLOAD BOF ===
+- `run_bof_and_capture` (function) [`legacy/gopher_beacon.c:1147`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L1147) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+   ...` -- === RUN BOF AND CAPTURE ===
+- `main` (function) [`legacy/gopher_beacon.c:1193`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/gopher_beacon.c#L1193) `int main()` -- === MAIN ===
+
+## legacy/v1_gopher_beacon.c
+- `BeaconPrintf` (function) [`legacy/v1_gopher_beacon.c:193`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L193) `void BeaconPrintf(int type, const char *fmt, ...)` -- === BEACON API ===
+- `BeaconOutput` (function) [`legacy/v1_gopher_beacon.c:210`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L210) `void BeaconOutput(int type, const char *data, int len)`
+- `create_trampoline` (function) [`legacy/v1_gopher_beacon.c:224`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L224) `static void *create_trampoline(void *target)` -- === CRATE TRAPOLINE ===
+- `cleanup_trampolines` (function) [`legacy/v1_gopher_beacon.c:265`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L265) `static void cleanup_trampolines(void)` -- === CLEAN TRAMPOLINE ===
+- `get_or_create_trampoline` (function) [`legacy/v1_gopher_beacon.c:283`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L283) `static void *get_or_create_trampoline(void *target)`
+- `WriteMemoryCallback` (function) [`legacy/v1_gopher_beacon.c:321`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L321) `static size_t WriteMemoryCallback(void *contents, size_t size, size_t nmemb, void *userp)` -- === CURL WRITE CALLBACK ===
+- `gopher_request` (function) [`legacy/v1_gopher_beacon.c:339`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L339) `char *gopher_request(const char *host, int port, const char *selector, const char *method,
+      ...` -- === GOPHER REQUEST () ===
+- `base64_encode` (function) [`legacy/v1_gopher_beacon.c:422`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L422) `char *base64_encode(const unsigned char *input, int len)` -- === BASE64 ===
+- `base64_decode` (function) [`legacy/v1_gopher_beacon.c:440`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L440) `unsigned char *base64_decode(const char *input, int *len)`
+- `aes256_cfb_encrypt` (function) [`legacy/v1_gopher_beacon.c:466`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L466) `unsigned char *aes256_cfb_encrypt(const unsigned char *key, const unsigned char *iv,
+            ...` -- === AES CFB ===
+- `aes256_cfb_decrypt` (function) [`legacy/v1_gopher_beacon.c:500`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L500) `unsigned char *aes256_cfb_decrypt(const unsigned char *key, const unsigned char *iv,
+            ...`
+- `exec_cmd` (function) [`legacy/v1_gopher_beacon.c:536`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L536) `char *exec_cmd(const char *cmd, int *out_len)` -- === EXEC CMD ===
+- `page_align` (function) [`legacy/v1_gopher_beacon.c:573`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L573) `static size_t page_align(size_t size)` -- === Función auxiliar: alinear al tamaño de página ===
+- `RunELF` (function) [`legacy/v1_gopher_beacon.c:581`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L581) `int RunELF(const char *functionname, unsigned char *elf_data, uint32_t filesize,
+           unsig...`
+- `get_local_ips` (function) [`legacy/v1_gopher_beacon.c:1080`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L1080) `char *get_local_ips()` -- === GET LOCAL IPs ===
+- `download_bof` (function) [`legacy/v1_gopher_beacon.c:1115`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L1115) `unsigned char *download_bof(const char *bof_selector, size_t *out_size)` -- === DOWNLOAD BOF ===
+- `run_bof_and_capture` (function) [`legacy/v1_gopher_beacon.c:1147`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L1147) `char *run_bof_and_capture(unsigned char *elf_data, uint32_t filesize, char *args, int arglen,
+   ...` -- === RUN BOF AND CAPTURE ===
+- `main` (function) [`legacy/v1_gopher_beacon.c:1193`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/legacy/v1_gopher_beacon.c#L1193) `int main()` -- === MAIN ===
 
 ## mutants/src/async_i_o_for_beacon.c
-Depends on: [`include/async_i_o_for_beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/async_i_o_for_beacon.h)
-- `async_i_o_for_beacon_process` (function) [`mutants/src/async_i_o_for_beacon.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/async_i_o_for_beacon.c#L6) `bool async_i_o_for_beacon_process(void)`
+Depends on: [`include/async_i_o_for_beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/async_i_o_for_beacon.h)
+- `async_i_o_for_beacon_process` (function) [`mutants/src/async_i_o_for_beacon.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/async_i_o_for_beacon.c#L6) `bool async_i_o_for_beacon_process(void)`
 
 ## mutants/src/beacon_heartbeat___health_endpoint.c
-Depends on: [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_heartbeat___health_endpoint.h)
-- `beacon_heartbeat___health_endpoint_process` (function) [`mutants/src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/beacon_heartbeat___health_endpoint.c#L6) `bool beacon_heartbeat___health_endpoint_process(void)`
+Depends on: [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/beacon_heartbeat___health_endpoint.h)
+- `beacon_heartbeat___health_endpoint_process` (function) [`mutants/src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/beacon_heartbeat___health_endpoint.c#L6) `bool beacon_heartbeat___health_endpoint_process(void)`
 
 ## mutants/src/bof_api_versioning.c
-Depends on: [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/bof_api_versioning.h)
-- `bof_api_versioning_process` (function) [`mutants/src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/bof_api_versioning.c#L6) `bool bof_api_versioning_process(void)`
+Depends on: [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/bof_api_versioning.h)
+- `bof_api_versioning_process` (function) [`mutants/src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/bof_api_versioning.c#L6) `bool bof_api_versioning_process(void)`
 
 ## mutants/src/bof_path_traversal_hardening.c
-Depends on: [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/bof_path_traversal_hardening.h)
-- `bof_path_traversal_hardening_process` (function) [`mutants/src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/bof_path_traversal_hardening.c#L6) `bool bof_path_traversal_hardening_process(void)`
+Depends on: [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/bof_path_traversal_hardening.h)
+- `bof_path_traversal_hardening_process` (function) [`mutants/src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/bof_path_traversal_hardening.c#L6) `bool bof_path_traversal_hardening_process(void)`
 
 ## mutants/src/bof_streaming_(large_outputs).c
 Depends on: `include/bof_streaming_(large_outputs).h`
 - `bof_streaming_` (function) `mutants/src/bof_streaming_(large_outputs).c:6` `bool bof_streaming_(large_outputs)_process(void)`
 
 ## mutants/src/c2_rest_api.c
-Depends on: [`include/c2_rest_api.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/c2_rest_api.h)
-- `c2_rest_api_process` (function) [`mutants/src/c2_rest_api.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/c2_rest_api.c#L6) `bool c2_rest_api_process(void)`
+Depends on: [`include/c2_rest_api.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/c2_rest_api.h)
+- `c2_rest_api_process` (function) [`mutants/src/c2_rest_api.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/c2_rest_api.c#L6) `bool c2_rest_api_process(void)`
 
 ## mutants/src/certificate_pinning___tofu.c
-Depends on: [`include/certificate_pinning___tofu.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/certificate_pinning___tofu.h)
-- `certificate_pinning___tofu_process` (function) [`mutants/src/certificate_pinning___tofu.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/certificate_pinning___tofu.c#L6) `bool certificate_pinning___tofu_process(void)`
+Depends on: [`include/certificate_pinning___tofu.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/certificate_pinning___tofu.h)
+- `certificate_pinning___tofu_process` (function) [`mutants/src/certificate_pinning___tofu.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/certificate_pinning___tofu.c#L6) `bool certificate_pinning___tofu_process(void)`
 
 ## mutants/src/command_execution_via_execve.c
-Depends on: [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/command_execution_via_execve.h)
-- `command_execution_via_execve_process` (function) [`mutants/src/command_execution_via_execve.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/command_execution_via_execve.c#L6) `bool command_execution_via_execve_process(void)`
+Depends on: [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/command_execution_via_execve.h)
+- `command_execution_via_execve_process` (function) [`mutants/src/command_execution_via_execve.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/command_execution_via_execve.c#L6) `bool command_execution_via_execve_process(void)`
 
 ## mutants/src/hkdf_key_derivation.c
-Depends on: [`include/hkdf_key_derivation.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/hkdf_key_derivation.h)
-- `hkdf_key_derivation_process` (function) [`mutants/src/hkdf_key_derivation.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/hkdf_key_derivation.c#L6) `bool hkdf_key_derivation_process(void)`
+Depends on: [`include/hkdf_key_derivation.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/hkdf_key_derivation.h)
+- `hkdf_key_derivation_process` (function) [`mutants/src/hkdf_key_derivation.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/hkdf_key_derivation.c#L6) `bool hkdf_key_derivation_process(void)`
 
 ## mutants/src/iv_generation_with_entropy_verification.c
-Depends on: [`include/iv_generation_with_entropy_verification.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/iv_generation_with_entropy_verification.h)
-- `iv_generation_with_entropy_verification_process` (function) [`mutants/src/iv_generation_with_entropy_verification.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/iv_generation_with_entropy_verification.c#L6) `bool iv_generation_with_entropy_verification_process(void)`
+Depends on: [`include/iv_generation_with_entropy_verification.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/iv_generation_with_entropy_verification.h)
+- `iv_generation_with_entropy_verification_process` (function) [`mutants/src/iv_generation_with_entropy_verification.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/iv_generation_with_entropy_verification.c#L6) `bool iv_generation_with_entropy_verification_process(void)`
 
 ## mutants/src/replay_protection.c
-Depends on: [`include/replay_protection.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/replay_protection.h)
-- `replay_protection_process` (function) [`mutants/src/replay_protection.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/replay_protection.c#L6) `bool replay_protection_process(void)`
+Depends on: [`include/replay_protection.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/replay_protection.h)
+- `replay_protection_process` (function) [`mutants/src/replay_protection.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/replay_protection.c#L6) `bool replay_protection_process(void)`
 
 ## mutants/src/socks5___http_proxy_support.c
-Depends on: [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/socks5___http_proxy_support.h)
-- `socks5___http_proxy_support_process` (function) [`mutants/src/socks5___http_proxy_support.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/socks5___http_proxy_support.c#L6) `bool socks5___http_proxy_support_process(void)`
+Depends on: [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/socks5___http_proxy_support.h)
+- `socks5___http_proxy_support_process` (function) [`mutants/src/socks5___http_proxy_support.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/socks5___http_proxy_support.c#L6) `bool socks5___http_proxy_support_process(void)`
 
 ## mutants/src/structured_jsonl_logging.c
-Depends on: [`include/structured_jsonl_logging.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/structured_jsonl_logging.h)
-- `structured_jsonl_logging_process` (function) [`mutants/src/structured_jsonl_logging.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/structured_jsonl_logging.c#L6) `bool structured_jsonl_logging_process(void)`
+Depends on: [`include/structured_jsonl_logging.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/structured_jsonl_logging.h)
+- `structured_jsonl_logging_process` (function) [`mutants/src/structured_jsonl_logging.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/structured_jsonl_logging.c#L6) `bool structured_jsonl_logging_process(void)`
 
 ## mutants/src/tls_client_certificate_authentication.c
-Depends on: [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/tls_client_certificate_authentication.h)
-- `tls_client_certificate_authentication_process` (function) [`mutants/src/tls_client_certificate_authentication.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/tls_client_certificate_authentication.c#L6) `bool tls_client_certificate_authentication_process(void)`
+Depends on: [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/tls_client_certificate_authentication.h)
+- `tls_client_certificate_authentication_process` (function) [`mutants/src/tls_client_certificate_authentication.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/tls_client_certificate_authentication.c#L6) `bool tls_client_certificate_authentication_process(void)`
 
 ## mutants/src/unified_config_schema.c
-Depends on: [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/unified_config_schema.h)
-- `unified_config_schema_process` (function) [`mutants/src/unified_config_schema.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/src/unified_config_schema.c#L6) `bool unified_config_schema_process(void)`
+Depends on: [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/unified_config_schema.h)
+- `unified_config_schema_process` (function) [`mutants/src/unified_config_schema.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/src/unified_config_schema.c#L6) `bool unified_config_schema_process(void)`
 
 ## mutants/tests/config_harness.c
-Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/config.h)
-- `main` (function) [`mutants/tests/config_harness.c:22`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/mutants/tests/config_harness.c#L22) `int main(void)`
+Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/config.h)
+- `main` (function) [`mutants/tests/config_harness.c:22`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/mutants/tests/config_harness.c#L22) `int main(void)`
 
 ## src/async_i_o_for_beacon.c
-Depends on: [`include/async_i_o_for_beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/async_i_o_for_beacon.h)
-- `async_i_o_for_beacon_process` (function) [`src/async_i_o_for_beacon.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/async_i_o_for_beacon.c#L6) `bool async_i_o_for_beacon_process(void)`
+Depends on: [`include/async_i_o_for_beacon.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/async_i_o_for_beacon.h)
+- `async_i_o_for_beacon_process` (function) [`src/async_i_o_for_beacon.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/async_i_o_for_beacon.c#L6) `bool async_i_o_for_beacon_process(void)`
 
 ## src/beacon_heartbeat___health_endpoint.c
-Depends on: [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/beacon_heartbeat___health_endpoint.h)
-- `beacon_heartbeat___health_endpoint_process` (function) [`src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/beacon_heartbeat___health_endpoint.c#L6) `bool beacon_heartbeat___health_endpoint_process(void)`
+Depends on: [`include/beacon_heartbeat___health_endpoint.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/beacon_heartbeat___health_endpoint.h)
+- `beacon_heartbeat___health_endpoint_process` (function) [`src/beacon_heartbeat___health_endpoint.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/beacon_heartbeat___health_endpoint.c#L6) `bool beacon_heartbeat___health_endpoint_process(void)`
 
 ## src/bof_api_versioning.c
-Depends on: [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/bof_api_versioning.h)
-- `bof_api_versioning_process` (function) [`src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/bof_api_versioning.c#L6) `bool bof_api_versioning_process(void)`
+Depends on: [`include/bof_api_versioning.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/bof_api_versioning.h)
+- `bof_api_versioning_process` (function) [`src/bof_api_versioning.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/bof_api_versioning.c#L6) `bool bof_api_versioning_process(void)`
 
 ## src/bof_path_traversal_hardening.c
-Depends on: [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/bof_path_traversal_hardening.h)
-- `bof_path_traversal_hardening_process` (function) [`src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/bof_path_traversal_hardening.c#L6) `bool bof_path_traversal_hardening_process(void)`
+Depends on: [`include/bof_path_traversal_hardening.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/bof_path_traversal_hardening.h)
+- `bof_path_traversal_hardening_process` (function) [`src/bof_path_traversal_hardening.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/bof_path_traversal_hardening.c#L6) `bool bof_path_traversal_hardening_process(void)`
 
 ## src/bof_streaming_(large_outputs).c
 Depends on: `include/bof_streaming_(large_outputs).h`
 - `bof_streaming_` (function) `src/bof_streaming_(large_outputs).c:6` `bool bof_streaming_(large_outputs)_process(void)`
 
 ## src/c2_rest_api.c
-Depends on: [`include/c2_rest_api.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/c2_rest_api.h)
-- `c2_rest_api_process` (function) [`src/c2_rest_api.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/c2_rest_api.c#L6) `bool c2_rest_api_process(void)`
+Depends on: [`include/c2_rest_api.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/c2_rest_api.h)
+- `c2_rest_api_process` (function) [`src/c2_rest_api.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/c2_rest_api.c#L6) `bool c2_rest_api_process(void)`
 
 ## src/certificate_pinning___tofu.c
-Depends on: [`include/certificate_pinning___tofu.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/certificate_pinning___tofu.h)
-- `certificate_pinning___tofu_process` (function) [`src/certificate_pinning___tofu.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/certificate_pinning___tofu.c#L6) `bool certificate_pinning___tofu_process(void)`
+Depends on: [`include/certificate_pinning___tofu.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/certificate_pinning___tofu.h)
+- `certificate_pinning___tofu_process` (function) [`src/certificate_pinning___tofu.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/certificate_pinning___tofu.c#L6) `bool certificate_pinning___tofu_process(void)`
 
 ## src/command_execution_via_execve.c
-Depends on: [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/command_execution_via_execve.h)
-- `command_execution_via_execve_process` (function) [`src/command_execution_via_execve.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/command_execution_via_execve.c#L6) `bool command_execution_via_execve_process(void)`
+Depends on: [`include/command_execution_via_execve.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/command_execution_via_execve.h)
+- `command_execution_via_execve_process` (function) [`src/command_execution_via_execve.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/command_execution_via_execve.c#L6) `bool command_execution_via_execve_process(void)`
 
 ## src/hkdf_key_derivation.c
-Depends on: [`include/hkdf_key_derivation.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/hkdf_key_derivation.h)
-- `hkdf_key_derivation_process` (function) [`src/hkdf_key_derivation.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/hkdf_key_derivation.c#L6) `bool hkdf_key_derivation_process(void)`
+Depends on: [`include/hkdf_key_derivation.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/hkdf_key_derivation.h)
+- `hkdf_key_derivation_process` (function) [`src/hkdf_key_derivation.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/hkdf_key_derivation.c#L6) `bool hkdf_key_derivation_process(void)`
 
 ## src/iv_generation_with_entropy_verification.c
-Depends on: [`include/iv_generation_with_entropy_verification.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/iv_generation_with_entropy_verification.h)
-- `iv_generation_with_entropy_verification_process` (function) [`src/iv_generation_with_entropy_verification.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/iv_generation_with_entropy_verification.c#L6) `bool iv_generation_with_entropy_verification_process(void)`
+Depends on: [`include/iv_generation_with_entropy_verification.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/iv_generation_with_entropy_verification.h)
+- `iv_generation_with_entropy_verification_process` (function) [`src/iv_generation_with_entropy_verification.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/iv_generation_with_entropy_verification.c#L6) `bool iv_generation_with_entropy_verification_process(void)`
 
 ## src/replay_protection.c
-Depends on: [`include/replay_protection.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/replay_protection.h)
-- `replay_protection_process` (function) [`src/replay_protection.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/replay_protection.c#L6) `bool replay_protection_process(void)`
+Depends on: [`include/replay_protection.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/replay_protection.h)
+- `replay_protection_process` (function) [`src/replay_protection.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/replay_protection.c#L6) `bool replay_protection_process(void)`
 
 ## src/socks5___http_proxy_support.c
-Depends on: [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/socks5___http_proxy_support.h)
-- `socks5___http_proxy_support_process` (function) [`src/socks5___http_proxy_support.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/socks5___http_proxy_support.c#L6) `bool socks5___http_proxy_support_process(void)`
+Depends on: [`include/socks5___http_proxy_support.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/socks5___http_proxy_support.h)
+- `socks5___http_proxy_support_process` (function) [`src/socks5___http_proxy_support.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/socks5___http_proxy_support.c#L6) `bool socks5___http_proxy_support_process(void)`
 
 ## src/structured_jsonl_logging.c
-Depends on: [`include/structured_jsonl_logging.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/structured_jsonl_logging.h)
-- `structured_jsonl_logging_process` (function) [`src/structured_jsonl_logging.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/structured_jsonl_logging.c#L6) `bool structured_jsonl_logging_process(void)`
+Depends on: [`include/structured_jsonl_logging.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/structured_jsonl_logging.h)
+- `structured_jsonl_logging_process` (function) [`src/structured_jsonl_logging.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/structured_jsonl_logging.c#L6) `bool structured_jsonl_logging_process(void)`
 
 ## src/tls_client_certificate_authentication.c
-Depends on: [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/tls_client_certificate_authentication.h)
-- `tls_client_certificate_authentication_process` (function) [`src/tls_client_certificate_authentication.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/tls_client_certificate_authentication.c#L6) `bool tls_client_certificate_authentication_process(void)`
+Depends on: [`include/tls_client_certificate_authentication.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/tls_client_certificate_authentication.h)
+- `tls_client_certificate_authentication_process` (function) [`src/tls_client_certificate_authentication.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/tls_client_certificate_authentication.c#L6) `bool tls_client_certificate_authentication_process(void)`
 
 ## src/unified_config_schema.c
-Depends on: [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/unified_config_schema.h)
-- `unified_config_schema_process` (function) [`src/unified_config_schema.c:6`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/src/unified_config_schema.c#L6) `bool unified_config_schema_process(void)`
+Depends on: [`include/unified_config_schema.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/unified_config_schema.h)
+- `unified_config_schema_process` (function) [`src/unified_config_schema.c:6`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/src/unified_config_schema.c#L6) `bool unified_config_schema_process(void)`
 
 ## tests/config_harness.c
-Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/include/config.h)
-- `main` (function) [`tests/config_harness.c:24`](https://github.com/grisuno/blacksandbeacon/blob/7f844d638f21ba8e309038a481dea9cba9313c41/tests/config_harness.c#L24) `int main(void)`
+Depends on: [`include/config.h`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/include/config.h)
+- `main` (function) [`tests/config_harness.c:24`](https://github.com/grisuno/blacksandbeacon/blob/335af700a6d98a6a7d0e11c9f2f3a0048426c29a/tests/config_harness.c#L24) `int main(void)`
 

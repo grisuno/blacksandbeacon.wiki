@@ -1,6 +1,6 @@
 # mutants/src: containerized_build_+_sbom
 
-*Community 14 | 3 files | cohesion 1.00*
+*Community 16 | 3 files | cohesion 1.00*
 
 ## Definition
 
@@ -25,7 +25,7 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Connections
 
-- [INFERRED] shares_context community 0 <-> 14 (strength 0.5): Inferred shared context (language c) with no import path between community 0 (legacy) and community 14 (mutants/src: containerized_build_+_sbom).
+- [INFERRED] shares_context community 0 <-> 16 (strength 0.5): Inferred shared context (language c) with no import path between community 0 (include: cJSON) and community 16 (mutants/src: containerized_build_+_sbom).
 
 ## Risks
 

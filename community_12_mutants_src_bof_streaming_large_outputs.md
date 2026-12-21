@@ -1,6 +1,6 @@
 # mutants/src: bof_streaming_(large_outputs)
 
-*Community 10 | 3 files | cohesion 1.00*
+*Community 12 | 3 files | cohesion 1.00*
 
 ## Definition
 
@@ -28,7 +28,7 @@ This community groups 3 file(s) rooted at `mutants/src` with dominant language c
 
 ## Connections
 
-- [INFERRED] shares_context community 0 <-> 10 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 0 (legacy) and community 10 (mutants/src: bof_streaming_(large_outputs)).
+- [INFERRED] shares_context community 0 <-> 12 (strength 0.5): Inferred shared context (language c and layer utility) with no import path between community 0 (include: cJSON) and community 12 (mutants/src: bof_streaming_(large_outputs)).
 
 ## Risks
 
